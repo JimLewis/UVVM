@@ -17,9 +17,7 @@ ChangeWorkingDirectory ../tb/maintenance_tb
 library tb_uvvm_util
 analyze methods_tb_ent.vhd
 
-# log_arch
-TestSuite uvvm_util.clock_arch
-analyze methods_tb_clock_arch.vhd
-simulate methods_tb [TestName clock_generators] [generic GC_TESTCASE clock_generators]
-puts "Status is $::osvvm::TestCaseStatus"
-KnownStatus ANY "This test case is unstable and may pass or fail due to different ordering of outputs in transcript file"
+# await
+TestSuite uvvm_util.await_arch
+analyze methods_tb_await_arch.vhd
+simulate methods_tb [TestName await_change_to_value]       [generic GC_TESTCASE await_change_to_value]
