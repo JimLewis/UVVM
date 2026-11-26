@@ -41,7 +41,7 @@ library osvvm ;
 
 package methods_pkg is
 
-  constant C_UVVM_VERSION : string := "v2 2026.02.14";
+  constant C_UVVM_VERSION : string := "v2 2026.10.27";
 
   -- ============================================================================
   -- Initialization
@@ -3398,7 +3398,7 @@ package body methods_pkg is
   --O OSVVM tracks handles transcript closing
   --O set_alert_file_name is aliased to set_log_file_name
   procedure set_log_file_name(
-    constant file_name : string   := C_LOG_FILE_NAME
+    constant file_name : string := C_LOG_FILE_NAME
   ) is
   begin
     shared_log_file_name_is_set := true;
@@ -3991,7 +3991,7 @@ package body methods_pkg is
   -- - order = FINAL : print out Simulation Success/Fail
   --O  Rewritten to use with OSVVM test reporting and finalization
   procedure report_alert_counters(
-    constant order     : in t_order
+    constant order : in t_order
   ) is
     variable buf : line ;
     constant C_PREFIX : string := C_LOG_PREFIX ;

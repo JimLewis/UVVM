@@ -571,6 +571,7 @@ package body axi_bfm_pkg is
     variable v_time_of_falling_edge : time                                                                      := C_UNDEFINED_TIME; -- time stamp for clk period checking
     variable v_wready               : std_logic;
     variable v_awready              : std_logic;
+    variable v_aw_cycle             : natural                                                                   := 0;
   begin
     -- Setting default values
     if awid_value'length = 0 then
@@ -620,7 +621,7 @@ package body axi_bfm_pkg is
           end if;
         end if;
 
-        if cycle = config.num_aw_pipe_stages and write_transfer_num = 0 then
+        if v_aw_cycle = config.num_aw_pipe_stages then
           axi_if.write_address_channel.awid     <= v_awid_value;
           axi_if.write_address_channel.awaddr   <= v_normalized_addr;
           axi_if.write_address_channel.awlen    <= std_logic_vector(awlen_value);
@@ -647,7 +648,7 @@ package body axi_bfm_pkg is
         -- Wait according to config.bfm_sync setup
         wait_on_bfm_exit(clk, config.bfm_sync, config.hold_time, v_time_of_falling_edge, v_time_of_rising_edge);
 
-        if v_wready = '1' and cycle >= config.num_w_pipe_stages then
+        if v_await_wready and v_wready = '1' and cycle >= config.num_w_pipe_stages then
           axi_if.write_data_channel.wdata  <= (axi_if.write_data_channel.wdata'range => '0');
           axi_if.write_data_channel.wstrb  <= (axi_if.write_data_channel.wstrb'range => '0');
           axi_if.write_data_channel.wlast  <= '0';
@@ -656,7 +657,7 @@ package body axi_bfm_pkg is
           v_await_wready                   := false;
         end if;
 
-        if v_awready = '1' and cycle >= config.num_aw_pipe_stages then
+        if v_await_awready and v_awready = '1' and v_aw_cycle >= config.num_aw_pipe_stages then
           axi_if.write_address_channel.awid     <= (axi_if.write_address_channel.awid'range => '0');
           axi_if.write_address_channel.awaddr   <= (axi_if.write_address_channel.awaddr'range => '0');
           axi_if.write_address_channel.awlen    <= (others => '0');
@@ -672,16 +673,44 @@ package body axi_bfm_pkg is
           v_await_awready                       := false;
         end if;
 
-        if not v_await_awready and not v_await_wready then
+        -- Track AW across the burst while each W beat advances independently.
+        if v_aw_cycle = config.max_wait_cycles then
+          check_value(not v_await_awready, config.max_wait_cycles_severity, "=> Failed. Timeout waiting for AWREADY during " & to_string(config.max_wait_cycles) & " clock cycles." & add_msg_delimiter(msg), scope, ID_NEVER, msg_id_panel, C_PROC_CALL);
+        end if;
+        v_aw_cycle := v_aw_cycle + 1;
+
+        if not v_await_wready and (write_transfer_num < to_integer(awlen_value) or not v_await_awready) then
           exit;
         end if;
       end loop;
 
       check_value(not v_await_wready, config.max_wait_cycles_severity, "=> Failed. Timeout waiting for WREADY during " & to_string(config.max_wait_cycles) & " clock cycles." & add_msg_delimiter(msg), scope, ID_NEVER, msg_id_panel, C_PROC_CALL);
-      check_value(not v_await_awready, config.max_wait_cycles_severity, "=> Failed. Timeout waiting for AWREADY during " & to_string(config.max_wait_cycles) & " clock cycles." & add_msg_delimiter(msg), scope, ID_NEVER, msg_id_panel, C_PROC_CALL);
+
+      if v_await_wready then
+        axi_if.write_data_channel.wdata  <= (axi_if.write_data_channel.wdata'range => '0');
+        axi_if.write_data_channel.wstrb  <= (axi_if.write_data_channel.wstrb'range => '0');
+        axi_if.write_data_channel.wlast  <= '0';
+        axi_if.write_data_channel.wuser  <= (axi_if.write_data_channel.wuser'range => '0');
+        axi_if.write_data_channel.wvalid <= '0';
+      end if;
 
       v_await_wready := true;
     end loop;
+
+    if v_await_awready then
+      axi_if.write_address_channel.awid     <= (axi_if.write_address_channel.awid'range => '0');
+      axi_if.write_address_channel.awaddr   <= (axi_if.write_address_channel.awaddr'range => '0');
+      axi_if.write_address_channel.awlen    <= (others => '0');
+      axi_if.write_address_channel.awsize   <= (others => '0');
+      axi_if.write_address_channel.awburst  <= (others => '0');
+      axi_if.write_address_channel.awlock   <= '0';
+      axi_if.write_address_channel.awcache  <= (others => '0');
+      axi_if.write_address_channel.awprot   <= (others => '0');
+      axi_if.write_address_channel.awqos    <= (others => '0');
+      axi_if.write_address_channel.awregion <= (others => '0');
+      axi_if.write_address_channel.awuser   <= (axi_if.write_address_channel.awuser'range => '0');
+      axi_if.write_address_channel.awvalid  <= '0';
+    end if;
 
     for cycle in 0 to config.max_wait_cycles loop
 
@@ -713,6 +742,9 @@ package body axi_bfm_pkg is
     end loop;
 
     check_value(not v_await_bvalid, config.max_wait_cycles_severity, "=> Failed. Timeout waiting for BVALID during " & to_string(config.max_wait_cycles) & " clock cycles." & add_msg_delimiter(msg), scope, ID_NEVER, msg_id_panel, C_PROC_CALL);
+    if v_await_bvalid then
+      axi_if.write_response_channel.bready <= '0';
+    end if;
 
     log(config.id_for_bfm, C_PROC_CALL & " completed." & add_msg_delimiter(msg), scope, msg_id_panel);
   end procedure axi_write;
@@ -832,6 +864,20 @@ package body axi_bfm_pkg is
     end loop;
 
     check_value(not v_await_arready, config.max_wait_cycles_severity, "=> Failed. Timeout waiting for ARREADY during " & to_string(config.max_wait_cycles) & " clock cycles." & add_msg_delimiter(msg), scope, ID_NEVER, msg_id_panel, v_proc_call.all);
+    if v_await_arready then
+      axi_if.read_address_channel.arid     <= (axi_if.read_address_channel.arid'range => '0');
+      axi_if.read_address_channel.araddr   <= (axi_if.read_address_channel.araddr'range => '0');
+      axi_if.read_address_channel.arlen    <= (others => '0');
+      axi_if.read_address_channel.arsize   <= (others => '0');
+      axi_if.read_address_channel.arburst  <= (others => '0');
+      axi_if.read_address_channel.arlock   <= '0';
+      axi_if.read_address_channel.arcache  <= (others => '0');
+      axi_if.read_address_channel.arprot   <= (others => '0');
+      axi_if.read_address_channel.arqos    <= (others => '0');
+      axi_if.read_address_channel.arregion <= (others => '0');
+      axi_if.read_address_channel.aruser   <= (axi_if.read_address_channel.aruser'range => '0');
+      axi_if.read_address_channel.arvalid  <= '0';
+    end if;
 
     for read_transfer_num in 0 to to_integer(unsigned(arlen_value)) loop
       for cycle in 0 to config.max_wait_cycles loop
@@ -862,6 +908,10 @@ package body axi_bfm_pkg is
         end if;
       end loop;
       check_value(not v_await_rvalid, config.max_wait_cycles_severity, "=> Failed. Timeout waiting for RVALID during " & to_string(config.max_wait_cycles) & " clock cycles." & add_msg_delimiter(msg), scope, ID_NEVER, msg_id_panel, v_proc_call.all);
+      if v_await_rvalid then
+        axi_if.read_data_channel.rready <= '0';
+        exit;
+      end if;
       v_await_rvalid := true;
     end loop;
 

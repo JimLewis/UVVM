@@ -10,6 +10,7 @@
 --================================================================================================================================
 -- Note : Any functionality not explicitly described in the documentation is subject to change at any time
 ----------------------------------------------------------------------------------------------------------------------------------
+
 ------------------------------------------------------------------------------------------
 -- Description   : See library quick reference (under 'doc') and README-file(s)
 ------------------------------------------------------------------------------------------
@@ -47,6 +48,11 @@ package string_methods_pkg is
     severeness : severity_level;
     msg        : string;
     scope      : string
+  );
+
+  -- Issues a VHDL report with the severity corresponding to the alert level, if enabled by C_REPORT_ALERTS_TO_SIMULATOR
+  procedure report_alert_to_simulator(
+    alert_level : t_alert_level
   );
 
   -- DEPRECATED: will be removed in v3
