@@ -1562,16 +1562,7 @@ package body string_methods_pkg is
   return string is
     variable v_significant_value : integer ;
   begin
-    if value = real'left then
-      return "real'low" ;
-    else
-      v_significant_value := integer (abs (value * (10.0 ** C_REAL_NUM_FRACTION_DIGITS)));
-      if value = 0.0 or v_significant_value > 0 then
-        return to_string(value, C_REAL_NUM_FRACTION_DIGITS);
-      else
-        return to_string(value, "%0.4e");
-      end if;
-    end if;
+    return osvvm.TextUtilPkg.format(value, C_REAL_NUM_FRACTION_DIGITS);
   end function;
 
   function to_string(
@@ -1613,7 +1604,6 @@ package body string_methods_pkg is
   function format_time(
     val : time
   ) return string is
-    constant C_RES : time := std.env.resolution_limit ;
   begin
     if val = time'low then
       return "time'low" ;
@@ -1924,42 +1914,13 @@ package body string_methods_pkg is
   function get_time_unit(
     constant value : time
   ) return time is
-    variable v_time_unit : time;
   begin
     if (value = 0 sec) then
-      v_time_unit := C_LOG_TIME_BASE ;
-    elsif (value >= 1 hr) then
-      v_time_unit := hr;
-    elsif (value >= 1 min) then
-      v_time_unit := min;
-    elsif (value >= 1 sec) then
-      v_time_unit := sec;
-    elsif (value >= 1 ms) then
-      v_time_unit := ms;
-    elsif (value >= 1 us) then
-      v_time_unit := us;
-    elsif (value >= 1 ns) then
-      v_time_unit := ns;
-    elsif (value >= 1 ps) then
-      v_time_unit := ps;
-    elsif (value > -1 ps) then
-      v_time_unit := fs;
-    elsif (value > -1 ns) then
-      v_time_unit := ps;
-    elsif (value > -1 us) then
-      v_time_unit := ns;
-    elsif (value > -1 ms) then
-      v_time_unit := us;
-    elsif (value > -1 sec) then
-      v_time_unit := ms;
-    elsif (value > -1 min) then
-      v_time_unit := sec;
-    elsif (value > -1 hr) then
-      v_time_unit := min;
+      return C_LOG_TIME_BASE ;
     else
-      v_time_unit := hr;
+      -- UVVM version generates warning in Questa due to using time units smaller than resolution limit
+      return osvvm.TextUtilPkg.GetMaxWholeTimeUnits(value) ;
     end if;
-    return v_time_unit;
   end function;
 
   -- Return the time unit of the lowest value in the range

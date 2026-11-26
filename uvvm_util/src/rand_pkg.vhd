@@ -6490,7 +6490,7 @@ package body rand_pkg is
         check_and_initialize_vendor_varid(void);
         vendor_add_exclude_range_int(v_vendor_var_id, min, max, 0);
       else
-        alert(TB_ERROR, "Procedure excl_range() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Procedure excl_range() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
       end if;
     end procedure;
@@ -6554,7 +6554,7 @@ package body rand_pkg is
         check_and_initialize_vendor_varid(void);
         vendor_add_vector_sum_max(v_vendor_var_id, max);
       else
-        alert(TB_ERROR, "Procedure vector_sum_max() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Procedure vector_sum_max() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
       end if;
     end procedure;
@@ -6568,7 +6568,7 @@ package body rand_pkg is
         check_and_initialize_vendor_varid(void);
         vendor_add_vector_sum_min(v_vendor_var_id, min);
       else
-        alert(TB_ERROR, "Procedure vector_sum_min() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Procedure vector_sum_min() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
       end if;
     end procedure;
@@ -6678,7 +6678,7 @@ package body rand_pkg is
         check_and_initialize_vendor_varid(void);
         vendor_add_exclude_range_real(v_vendor_var_id, min, max, 0);
       else
-        alert(TB_ERROR, "Procedure excl_range_real() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Procedure excl_range_real() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
       end if;
     end procedure;
@@ -6844,7 +6844,7 @@ package body rand_pkg is
         check_and_initialize_vendor_varid(void);
         vendor_add_exclude_range_time(v_vendor_var_id, min, max, 0);
       else
-        alert(TB_ERROR, "Procedure excl_range_time() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Procedure excl_range_time() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
       end if;
     end procedure;
@@ -7991,7 +7991,7 @@ package body rand_pkg is
         check_and_initialize_vendor_varid(VOID);
         return vendor_randvar_get_value_int(v_vendor_var_id);
       else
-        alert(TB_ERROR, "Function get_value() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Function get_value() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
         return 0;
       end if;
@@ -8006,7 +8006,7 @@ package body rand_pkg is
         check_and_initialize_vendor_varid(VOID);
         return vendor_randvar_get_value_real(v_vendor_var_id);
       else
-        alert(TB_ERROR, "Function get_value() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Function get_value() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
         return 0.0;
       end if;
@@ -8021,7 +8021,7 @@ package body rand_pkg is
         check_and_initialize_vendor_varid(VOID);
         return vendor_randvar_get_value_time(v_vendor_var_id);
       else
-        alert(TB_ERROR, "Function get_value() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Function get_value() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
         return 0 ns;
       end if;
@@ -8036,7 +8036,7 @@ package body rand_pkg is
         check_and_initialize_vendor_varid(VOID);
         return v_vendor_var_id;
       else
-        alert(TB_ERROR, "Function create_rand() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Function create_rand() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
         return 0;
       end if;
@@ -8052,7 +8052,7 @@ package body rand_pkg is
         vendor_randvar_add_link(v_vendor_var_id, var2, t_relational_operator'pos(op));
         return;
       else
-        alert(TB_ERROR, "Procedure link() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Procedure link() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
         return;
       end if;
@@ -8082,7 +8082,7 @@ package body rand_pkg is
         vendor_randvar_delete_link(v_vendor_var_id, var2);
         return;
       else
-        alert(TB_ERROR, "Procedure link() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Procedure link() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
         return;
       end if;
@@ -8097,7 +8097,7 @@ package body rand_pkg is
         vendor_randvar_delete_link(v_vendor_var_id, -1);
         return;
       else
-        alert(TB_ERROR, "Procedure unlink() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Procedure unlink() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
         return;
       end if;
@@ -8112,7 +8112,7 @@ package body rand_pkg is
         vendor_randvar_nonzero_bitwise_and(v_vendor_var_id, mask);
         return;
       else
-        alert(TB_ERROR, "Procedure nonzero_bitwise_and() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Procedure nonzero_bitwise_and() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
         return;
       end if;
@@ -8127,7 +8127,7 @@ package body rand_pkg is
         vendor_randvar_zero_bitwise_and(v_vendor_var_id, mask);
         return;
       else
-        alert(TB_ERROR, "Procedure zero_bitwise_and() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Procedure zero_bitwise_and() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
         return;
       end if;
@@ -8142,7 +8142,7 @@ package body rand_pkg is
         vendor_randvar_force_bits_to(v_vendor_var_id, mask);
         return;
       else
-        alert(TB_ERROR, "Procedure force_bits_to() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Procedure force_bits_to() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
         return;
       end if;
@@ -8157,7 +8157,7 @@ package body rand_pkg is
         vendor_randvar_one_hot(v_vendor_var_id);
         return;
       else
-        alert(TB_ERROR, "Procedure one_hot() is only supported in Questa One 2026.1 and newer. " & 
+        alert(TB_ERROR, "Procedure one_hot() is only supported in Questa One 2026.1 and newer. " &
                         "If you are running Questa One, see UVVM documentation for instructions on how to enable support for this procedure", C_SCOPE);
         return;
       end if;

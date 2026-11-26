@@ -54,8 +54,8 @@ package adaptations_pkg is
   --------------------------------------------------------------------------------------------------------------------------------
   -- Log format
   --------------------------------------------------------------------------------------------------------------------------------
-  --UVVM: [<ID>]  <time>  <Scope>        Msg
-  --PPPPPPPPIIIIII TTTTTTTT  SSSSSSSSSSSSSS MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+  --<prefix> <time>  <ID>  <Scope>  <Msg>
+  --PPPPPPPP TTTTTT  IIII  SSSSSSS  MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
 --O  constant C_LOG_PREFIX        : string := "UVVM: "; -- Note: ': ' is recommended as final characters
   constant C_LOG_PREFIX               : string   := osvvm.OsvvmSettingsPkg.OSVVM_PRINT_PREFIX ;  --O use OSVVM settings
   constant C_LOG_SECONDARY_PREFIX     : string   := osvvm.OsvvmSettingsPkg.OSVVM_SECONDARY_PREFIX ;  --O use OSVVM settings
