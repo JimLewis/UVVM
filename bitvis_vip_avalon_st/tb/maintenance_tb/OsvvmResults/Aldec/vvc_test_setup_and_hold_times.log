@@ -10,10 +10,18 @@
 %%           0.0 ns  Log    ID_CONSTRUCTOR      AVALON_ST_VVC,3     VVC instantiated.
 %%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  AVALON_ST_VVC,3     Command queue instantiated and will give a warning when reaching 1000 elements in queue.
 %%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  AVALON_ST_VVC,3     Result queue instantiated and will give a warning when reaching 1000 elements in queue.
+%%           0.0 ns  Log    ID_CONSTRUCTOR      AVALON_ST_VVC,4     VVC instantiated.
+%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  AVALON_ST_VVC,4     Command queue instantiated and will give a warning when reaching 1000 elements in queue.
+%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  AVALON_ST_VVC,4     Result queue instantiated and will give a warning when reaching 1000 elements in queue.
+%%           0.0 ns  Log    ID_CONSTRUCTOR      AVALON_ST_VVC,5     VVC instantiated.
+%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  AVALON_ST_VVC,5     Command queue instantiated and will give a warning when reaching 1000 elements in queue.
+%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  AVALON_ST_VVC,5     Result queue instantiated and will give a warning when reaching 1000 elements in queue.
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,0     Interpreter: Waiting for command
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,1     Interpreter: Waiting for command
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,2     Interpreter: Waiting for command
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,3     Interpreter: Waiting for command
+%%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,4     Interpreter: Waiting for command
+%%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,5     Interpreter: Waiting for command
 %%      
 %%      -----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 %%      ***  REPORT OF GLOBAL CTRL ***
@@ -129,6 +137,8 @@
 %%           0.0 ns  Log    ID_CMD_EXECUTOR_WA  AVALON_ST_VVC,1     Executor: Waiting for command
 %%           0.0 ns  Log    ID_CMD_EXECUTOR_WA  AVALON_ST_VVC,2     Executor: Waiting for command
 %%           0.0 ns  Log    ID_CMD_EXECUTOR_WA  AVALON_ST_VVC,3     Executor: Waiting for command
+%%           0.0 ns  Log    ID_CMD_EXECUTOR_WA  AVALON_ST_VVC,4     Executor: Waiting for command
+%%           0.0 ns  Log    ID_CMD_EXECUTOR_WA  AVALON_ST_VVC,5     Executor: Waiting for command
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,0     disable_log_msg(AVALON_ST_VVC,ALL_INSTANCES, ID_CMD_INTERPRETER). Command received  [1]
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,0     disable_log_msg(ID_CMD_INTERPRETER). ' [1]'
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,1     disable_log_msg(AVALON_ST_VVC,ALL_INSTANCES, ID_CMD_INTERPRETER). Command received  [1]
@@ -137,35 +147,51 @@
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,2     disable_log_msg(ID_CMD_INTERPRETER). ' [1]'
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,3     disable_log_msg(AVALON_ST_VVC,ALL_INSTANCES, ID_CMD_INTERPRETER). Command received  [1]
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,3     disable_log_msg(ID_CMD_INTERPRETER). ' [1]'
+%%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,4     disable_log_msg(AVALON_ST_VVC,ALL_INSTANCES, ID_CMD_INTERPRETER). Command received  [1]
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,4     disable_log_msg(ID_CMD_INTERPRETER). ' [1]'
+%%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,5     disable_log_msg(AVALON_ST_VVC,ALL_INSTANCES, ID_CMD_INTERPRETER). Command received  [1]
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,5     disable_log_msg(ID_CMD_INTERPRETER). ' [1]'
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,0     Interpreter: Waiting for command
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,1     Interpreter: Waiting for command
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,2     Interpreter: Waiting for command
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,3     Interpreter: Waiting for command
+%%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,4     Interpreter: Waiting for command
+%%           0.0 ns  Log    ID_CMD_INTERPRETER  AVALON_ST_VVC,5     Interpreter: Waiting for command
 %%           0.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       disable_log_msg(AVALON_ST_VVC,ALL_INSTANCES, ID_CMD_INTERPRETER_WAIT):. [2]
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,0     disable_log_msg(ID_CMD_INTERPRETER_WAIT). ' [2]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,1     disable_log_msg(ID_CMD_INTERPRETER_WAIT). ' [2]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,2     disable_log_msg(ID_CMD_INTERPRETER_WAIT). ' [2]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,3     disable_log_msg(ID_CMD_INTERPRETER_WAIT). ' [2]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,4     disable_log_msg(ID_CMD_INTERPRETER_WAIT). ' [2]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,5     disable_log_msg(ID_CMD_INTERPRETER_WAIT). ' [2]'
 %%           0.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       disable_log_msg(AVALON_ST_VVC,ALL_INSTANCES, ID_CMD_EXECUTOR):. [3]
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,0     disable_log_msg(ID_CMD_EXECUTOR). ' [3]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,1     disable_log_msg(ID_CMD_EXECUTOR). ' [3]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,2     disable_log_msg(ID_CMD_EXECUTOR). ' [3]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,3     disable_log_msg(ID_CMD_EXECUTOR). ' [3]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,4     disable_log_msg(ID_CMD_EXECUTOR). ' [3]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,5     disable_log_msg(ID_CMD_EXECUTOR). ' [3]'
 %%           0.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       disable_log_msg(AVALON_ST_VVC,ALL_INSTANCES, ID_CMD_EXECUTOR_WAIT):. [4]
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,0     disable_log_msg(ID_CMD_EXECUTOR_WAIT). ' [4]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,1     disable_log_msg(ID_CMD_EXECUTOR_WAIT). ' [4]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,2     disable_log_msg(ID_CMD_EXECUTOR_WAIT). ' [4]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,3     disable_log_msg(ID_CMD_EXECUTOR_WAIT). ' [4]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,4     disable_log_msg(ID_CMD_EXECUTOR_WAIT). ' [4]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,5     disable_log_msg(ID_CMD_EXECUTOR_WAIT). ' [4]'
 %%           0.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       disable_log_msg(AVALON_ST_VVC,ALL_INSTANCES, ID_IMMEDIATE_CMD_WAIT):. [5]
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,0     disable_log_msg(ID_IMMEDIATE_CMD_WAIT). ' [5]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,1     disable_log_msg(ID_IMMEDIATE_CMD_WAIT). ' [5]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,2     disable_log_msg(ID_IMMEDIATE_CMD_WAIT). ' [5]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,3     disable_log_msg(ID_IMMEDIATE_CMD_WAIT). ' [5]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,4     disable_log_msg(ID_IMMEDIATE_CMD_WAIT). ' [5]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,5     disable_log_msg(ID_IMMEDIATE_CMD_WAIT). ' [5]'
 %%           0.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       disable_log_msg(AVALON_ST_VVC,ALL_INSTANCES, ID_PACKET_DATA):. [6]
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,0     disable_log_msg(ID_PACKET_DATA). ' [6]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,1     disable_log_msg(ID_PACKET_DATA). ' [6]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,2     disable_log_msg(ID_PACKET_DATA). ' [6]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,3     disable_log_msg(ID_PACKET_DATA). ' [6]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,4     disable_log_msg(ID_PACKET_DATA). ' [6]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     AVALON_ST_VVC,5     disable_log_msg(ID_PACKET_DATA). ' [6]'
 %% 
 %% 
 %% ============================================================================================================================================================================
@@ -173,7 +199,6 @@
 %% ============================================================================================================================================================================
 %%           0.0 ns  Log    ID_CLOCK_GEN        TB seq.             Starting clock Avalon-ST CLK
 %%         100.0 ns  Log    ID_GEN_PULSE        TB seq.             Pulsed to 1 for 100000 ps. 'Pulsing reset for 10 clock periods'
-%%         100.0 ns  Alert  ERROR               AVALON_ST_VVC,1     Unwanted activity detected. data_error changed from x"X" to x"0"
 %% 
 %% 
 %%         200.0 ns  Log    ID_LOG_HDR          TB seq.             Testing setup and hold times: VVC->DUT->VVC
@@ -185,299 +210,299 @@
 %%         207.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [7]'
 %%         207.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [8]'
 %%         212.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [7]'
-%%         232.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [8]'
-%%         232.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns)=> AVALON_ST_VVC,1 finished. [9]
-%%         232.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [10]
-%%         232.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [11]
-%%         232.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [12]
-%%         232.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [13]
-%%         232.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns):. [14]
-%%         232.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns) - Pending completion. [14]
-%%         237.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [10]'
-%%         237.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [12]'
-%%         242.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [10]'
-%%         247.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [11]'
-%%         252.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [11]'
-%%         262.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [12]'
-%%         267.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [13]'
-%%         272.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [13]'
-%%         272.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns)=> AVALON_ST_VVC,1 finished. [14]
-%%         272.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [15]
-%%         272.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [16]
-%%         272.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [17]
-%%         272.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [18]
-%%         272.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [19]
-%%         272.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [20]
-%%         272.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns):. [21]
-%%         272.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns) - Pending completion. [21]
-%%         277.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [15]'
-%%         277.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [18]'
-%%         282.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [15]'
-%%         287.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [16]'
-%%         292.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [16]'
-%%         297.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [17]'
-%%         302.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [18]'
-%%         302.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [17]'
-%%         307.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [19]'
-%%         312.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [19]'
-%%         317.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [20]'
-%%         322.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [20]'
-%%         322.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns)=> AVALON_ST_VVC,1 finished. [21]
-%%         322.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [22]
-%%         322.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [23]
-%%         322.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [24]
-%%         322.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [25]
-%%         322.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [26]
-%%         322.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [27]
-%%         322.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [28]
-%%         322.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [29]
-%%         322.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns):. [30]
-%%         322.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns) - Pending completion. [30]
-%%         327.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [22]'
-%%         327.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [26]'
-%%         332.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [22]'
-%%         337.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [23]'
-%%         342.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [23]'
-%%         347.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [24]'
-%%         352.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [26]'
-%%         352.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [24]'
-%%         357.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [25]'
-%%         357.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [27]'
-%%         362.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [25]'
-%%         362.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [27]'
-%%         367.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [28]'
-%%         372.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [28]'
-%%         377.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [29]'
-%%         382.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [29]'
-%%         382.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns)=> AVALON_ST_VVC,1 finished. [30]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [31]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 2 words, ch:1):. [32]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 3 words, ch:2):. [33]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 4 words, ch:3):. [34]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 5 words, ch:4):. [35]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 6 words, ch:5):. [36]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 7 words, ch:6):. [37]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 8 words, ch:7):. [38]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 9 words, ch:8):. [39]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 10 words, ch:9):. [40]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 11 words, ch:10):. [41]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [42]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 2 words, ch:1):. [43]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 3 words, ch:2):. [44]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 4 words, ch:3):. [45]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 5 words, ch:4):. [46]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 6 words, ch:5):. [47]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 7 words, ch:6):. [48]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 8 words, ch:7):. [49]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 9 words, ch:8):. [50]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 10 words, ch:9):. [51]
-%%         382.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 11 words, ch:10):. [52]
-%%         382.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns):. [53]
-%%         382.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns) - Pending completion. [53]
-%%         387.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [31]'
-%%         387.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [42]'
-%%         392.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [31]'
-%%         397.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(2 words/8 sym, ch:1)=> '  [32]'
-%%         402.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(2 words/8 sym, ch:1) DONE. '  [32]'
-%%         407.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(3 words/12 sym, ch:2)=> '  [33]'
-%%         412.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [42]'
-%%         412.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(3 words/12 sym, ch:2) DONE. '  [33]'
-%%         417.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(4 words/16 sym, ch:3)=> '  [34]'
-%%         417.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(2 words/8 sym, ch:1) while executing avalon_st_receive=> '  [43]'
-%%         422.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(4 words/16 sym, ch:3) DONE. '  [34]'
-%%         422.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(2 words/8 sym, ch:1)=> OK, received 2 symbols. '  [43]'
-%%         427.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(3 words/12 sym, ch:2) while executing avalon_st_receive=> '  [44]'
-%%         427.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(5 words/20 sym, ch:4)=> '  [35]'
-%%         432.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(3 words/12 sym, ch:2)=> OK, received 3 symbols. '  [44]'
-%%         437.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(4 words/16 sym, ch:3) while executing avalon_st_receive=> '  [45]'
-%%         442.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(5 words/20 sym, ch:4) DONE. '  [35]'
-%%         442.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(4 words/16 sym, ch:3)=> OK, received 4 symbols. '  [45]'
-%%         447.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(5 words/20 sym, ch:4) while executing avalon_st_receive=> '  [46]'
-%%         447.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(6 words/24 sym, ch:5)=> '  [36]'
-%%         462.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(6 words/24 sym, ch:5) DONE. '  [36]'
-%%         462.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(5 words/20 sym, ch:4)=> OK, received 5 symbols. '  [46]'
-%%         467.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(6 words/24 sym, ch:5) while executing avalon_st_receive=> '  [47]'
-%%         467.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(7 words/28 sym, ch:6)=> '  [37]'
-%%         482.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(7 words/28 sym, ch:6) DONE. '  [37]'
-%%         482.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(6 words/24 sym, ch:5)=> OK, received 6 symbols. '  [47]'
-%%         487.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(7 words/28 sym, ch:6) while executing avalon_st_receive=> '  [48]'
-%%         487.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(8 words/32 sym, ch:7)=> '  [38]'
-%%         502.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(8 words/32 sym, ch:7) DONE. '  [38]'
-%%         502.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(7 words/28 sym, ch:6)=> OK, received 7 symbols. '  [48]'
-%%         507.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(8 words/32 sym, ch:7) while executing avalon_st_receive=> '  [49]'
-%%         507.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(9 words/36 sym, ch:8)=> '  [39]'
-%%         522.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(8 words/32 sym, ch:7)=> OK, received 8 symbols. '  [49]'
-%%         527.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(9 words/36 sym, ch:8) while executing avalon_st_receive=> '  [50]'
-%%         532.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(9 words/36 sym, ch:8) DONE. '  [39]'
-%%         537.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(10 words/40 sym, ch:9)=> '  [40]'
-%%         552.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(9 words/36 sym, ch:8)=> OK, received 9 symbols. '  [50]'
-%%         557.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(10 words/40 sym, ch:9) while executing avalon_st_receive=> '  [51]'
-%%         562.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(10 words/40 sym, ch:9) DONE. '  [40]'
-%%         567.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(11 words/44 sym, ch:10)=> '  [41]'
-%%         582.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(10 words/40 sym, ch:9)=> OK, received 10 symbols. '  [51]'
-%%         587.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(11 words/44 sym, ch:10) while executing avalon_st_receive=> '  [52]'
-%%         592.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(11 words/44 sym, ch:10) DONE. '  [41]'
-%%         612.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(11 words/44 sym, ch:10)=> OK, received 11 symbols. '  [52]'
-%%         612.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns)=> AVALON_ST_VVC,1 finished. [53]
+%%         222.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [8]'
+%%         222.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns)=> AVALON_ST_VVC,1 finished. [9]
+%%         222.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [10]
+%%         222.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [11]
+%%         222.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [12]
+%%         222.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [13]
+%%         222.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns):. [14]
+%%         222.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns) - Pending completion. [14]
+%%         227.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [10]'
+%%         227.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [12]'
+%%         232.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [10]'
+%%         237.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [11]'
+%%         242.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [12]'
+%%         242.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [11]'
+%%         247.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [13]'
+%%         252.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [13]'
+%%         252.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns)=> AVALON_ST_VVC,1 finished. [14]
+%%         252.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [15]
+%%         252.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [16]
+%%         252.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [17]
+%%         252.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [18]
+%%         252.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [19]
+%%         252.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [20]
+%%         252.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns):. [21]
+%%         252.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns) - Pending completion. [21]
+%%         257.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [15]'
+%%         257.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [18]'
+%%         262.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [15]'
+%%         267.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [16]'
+%%         272.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [18]'
+%%         272.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [16]'
+%%         277.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [17]'
+%%         277.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [19]'
+%%         282.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [17]'
+%%         282.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [19]'
+%%         287.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [20]'
+%%         292.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [20]'
+%%         292.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns)=> AVALON_ST_VVC,1 finished. [21]
+%%         292.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [22]
+%%         292.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [23]
+%%         292.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [24]
+%%         292.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [25]
+%%         292.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [26]
+%%         292.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [27]
+%%         292.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [28]
+%%         292.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [29]
+%%         292.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns):. [30]
+%%         292.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns) - Pending completion. [30]
+%%         297.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [22]'
+%%         297.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [26]'
+%%         302.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [22]'
+%%         307.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [23]'
+%%         312.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [26]'
+%%         312.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [23]'
+%%         317.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [24]'
+%%         317.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [27]'
+%%         322.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [24]'
+%%         322.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [27]'
+%%         327.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [28]'
+%%         327.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [25]'
+%%         332.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [28]'
+%%         332.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [25]'
+%%         337.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [29]'
+%%         342.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [29]'
+%%         342.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns)=> AVALON_ST_VVC,1 finished. [30]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 1 words, ch:0):. [31]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 2 words, ch:1):. [32]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 3 words, ch:2):. [33]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 4 words, ch:3):. [34]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 5 words, ch:4):. [35]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 6 words, ch:5):. [36]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 7 words, ch:6):. [37]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 8 words, ch:7):. [38]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 9 words, ch:8):. [39]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 10 words, ch:9):. [40]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,0, 11 words, ch:10):. [41]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 1 words, ch:0):. [42]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 2 words, ch:1):. [43]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 3 words, ch:2):. [44]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 4 words, ch:3):. [45]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 5 words, ch:4):. [46]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 6 words, ch:5):. [47]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 7 words, ch:6):. [48]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 8 words, ch:7):. [49]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 9 words, ch:8):. [50]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 10 words, ch:9):. [51]
+%%         342.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,1, 11 words, ch:10):. [52]
+%%         342.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns):. [53]
+%%         342.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns) - Pending completion. [53]
+%%         347.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [31]'
+%%         347.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [42]'
+%%         352.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [31]'
+%%         357.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(2 words/8 sym, ch:1)=> '  [32]'
+%%         362.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [42]'
+%%         362.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(2 words/8 sym, ch:1) DONE. '  [32]'
+%%         367.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(3 words/12 sym, ch:2)=> '  [33]'
+%%         367.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(2 words/8 sym, ch:1) while executing avalon_st_receive=> '  [43]'
+%%         372.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(3 words/12 sym, ch:2) DONE. '  [33]'
+%%         372.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(2 words/8 sym, ch:1)=> OK, received 2 symbols. '  [43]'
+%%         377.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(3 words/12 sym, ch:2) while executing avalon_st_receive=> '  [44]'
+%%         377.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(4 words/16 sym, ch:3)=> '  [34]'
+%%         382.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(3 words/12 sym, ch:2)=> OK, received 3 symbols. '  [44]'
+%%         382.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(4 words/16 sym, ch:3) DONE. '  [34]'
+%%         387.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(5 words/20 sym, ch:4)=> '  [35]'
+%%         387.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(4 words/16 sym, ch:3) while executing avalon_st_receive=> '  [45]'
+%%         392.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(4 words/16 sym, ch:3)=> OK, received 4 symbols. '  [45]'
+%%         397.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(5 words/20 sym, ch:4) while executing avalon_st_receive=> '  [46]'
+%%         402.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(5 words/20 sym, ch:4) DONE. '  [35]'
+%%         407.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(6 words/24 sym, ch:5)=> '  [36]'
+%%         412.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(5 words/20 sym, ch:4)=> OK, received 5 symbols. '  [46]'
+%%         417.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(6 words/24 sym, ch:5) while executing avalon_st_receive=> '  [47]'
+%%         422.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(6 words/24 sym, ch:5) DONE. '  [36]'
+%%         427.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(7 words/28 sym, ch:6)=> '  [37]'
+%%         432.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(6 words/24 sym, ch:5)=> OK, received 6 symbols. '  [47]'
+%%         437.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(7 words/28 sym, ch:6) while executing avalon_st_receive=> '  [48]'
+%%         442.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(7 words/28 sym, ch:6) DONE. '  [37]'
+%%         447.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(8 words/32 sym, ch:7)=> '  [38]'
+%%         452.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(7 words/28 sym, ch:6)=> OK, received 7 symbols. '  [48]'
+%%         457.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(8 words/32 sym, ch:7) while executing avalon_st_receive=> '  [49]'
+%%         462.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(8 words/32 sym, ch:7) DONE. '  [38]'
+%%         467.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(9 words/36 sym, ch:8)=> '  [39]'
+%%         472.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(8 words/32 sym, ch:7)=> OK, received 8 symbols. '  [49]'
+%%         477.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(9 words/36 sym, ch:8) while executing avalon_st_receive=> '  [50]'
+%%         492.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(9 words/36 sym, ch:8) DONE. '  [39]'
+%%         497.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(10 words/40 sym, ch:9)=> '  [40]'
+%%         502.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(9 words/36 sym, ch:8)=> OK, received 9 symbols. '  [50]'
+%%         507.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(10 words/40 sym, ch:9) while executing avalon_st_receive=> '  [51]'
+%%         522.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(10 words/40 sym, ch:9) DONE. '  [40]'
+%%         527.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,0     avalon_st_transmit(11 words/44 sym, ch:10)=> '  [41]'
+%%         532.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(10 words/40 sym, ch:9)=> OK, received 10 symbols. '  [51]'
+%%         537.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,1     avalon_st_expect(11 words/44 sym, ch:10) while executing avalon_st_receive=> '  [52]'
+%%         552.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,0     avalon_st_transmit(11 words/44 sym, ch:10) DONE. '  [41]'
+%%         562.5 ns  Log    ID_BFM              AVALON_ST_VVC,1     avalon_st_expect(11 words/44 sym, ch:10)=> OK, received 11 symbols. '  [52]'
+%%         562.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,1, 10000 ns)=> AVALON_ST_VVC,1 finished. [53]
 %% 
 %% 
-%%         612.5 ns  Log    ID_LOG_HDR          TB seq.             Testing setup and hold times: VVC->VVC
+%%         562.5 ns  Log    ID_LOG_HDR          TB seq.             Testing setup and hold times: VVC->VVC
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-%%         612.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 1 words, ch:0):. [54]
-%%         612.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 1 words, ch:0):. [55]
-%%         612.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,3, 10000 ns):. [56]
-%%         612.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,3, 10000 ns) - Pending completion. [56]
-%%         617.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [54]'
-%%         617.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [55]'
-%%         632.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [54]'
-%%         632.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [55]'
-%%         632.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,3, 10000 ns)=> AVALON_ST_VVC,3 finished. [56]
-%%         632.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 1 words, ch:0):. [57]
-%%         632.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 1 words, ch:0):. [58]
-%%         632.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 1 words, ch:0):. [59]
-%%         632.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 1 words, ch:0):. [60]
-%%         632.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,3, 10000 ns):. [61]
-%%         632.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,3, 10000 ns) - Pending completion. [61]
-%%         637.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [57]'
-%%         637.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [59]'
-%%         652.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [57]'
-%%         652.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [59]'
-%%         657.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [60]'
-%%         657.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [58]'
-%%         672.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [58]'
-%%         672.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [60]'
-%%         672.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,3, 10000 ns)=> AVALON_ST_VVC,3 finished. [61]
-%%         672.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 1 words, ch:0):. [62]
-%%         672.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 1 words, ch:0):. [63]
-%%         672.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 1 words, ch:0):. [64]
-%%         672.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 1 words, ch:0):. [65]
-%%         672.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 1 words, ch:0):. [66]
-%%         672.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 1 words, ch:0):. [67]
-%%         672.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,3, 10000 ns):. [68]
-%%         672.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,3, 10000 ns) - Pending completion. [68]
-%%         677.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [62]'
-%%         677.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [65]'
-%%         692.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [62]'
-%%         692.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [65]'
-%%         697.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [66]'
-%%         697.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [63]'
-%%         712.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [63]'
-%%         712.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [66]'
-%%         717.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [67]'
-%%         717.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [64]'
-%%         732.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [64]'
-%%         732.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [67]'
-%%         732.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,3, 10000 ns)=> AVALON_ST_VVC,3 finished. [68]
-%%         732.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 1 words, ch:0):. [69]
-%%         732.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 1 words, ch:0):. [70]
-%%         732.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 1 words, ch:0):. [71]
-%%         732.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 1 words, ch:0):. [72]
-%%         732.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 1 words, ch:0):. [73]
-%%         732.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 1 words, ch:0):. [74]
-%%         732.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 1 words, ch:0):. [75]
-%%         732.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 1 words, ch:0):. [76]
-%%         732.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,3, 10000 ns):. [77]
-%%         732.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,3, 10000 ns) - Pending completion. [77]
-%%         737.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [69]'
-%%         737.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [73]'
-%%         752.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [69]'
-%%         752.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [73]'
-%%         757.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [74]'
-%%         757.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [70]'
-%%         772.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [70]'
-%%         772.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [74]'
-%%         777.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [75]'
-%%         777.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [71]'
-%%         792.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [71]'
-%%         792.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [75]'
-%%         797.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [76]'
-%%         797.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [72]'
-%%         812.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [72]'
-%%         812.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [76]'
-%%         812.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,3, 10000 ns)=> AVALON_ST_VVC,3 finished. [77]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 1 words, ch:0):. [78]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 2 words, ch:1):. [79]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 3 words, ch:2):. [80]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 4 words, ch:3):. [81]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 5 words, ch:4):. [82]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 6 words, ch:5):. [83]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 7 words, ch:6):. [84]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 8 words, ch:7):. [85]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 9 words, ch:8):. [86]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 10 words, ch:9):. [87]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,2, 11 words, ch:10):. [88]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 1 words, ch:0):. [89]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 2 words, ch:1):. [90]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 3 words, ch:2):. [91]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 4 words, ch:3):. [92]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 5 words, ch:4):. [93]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 6 words, ch:5):. [94]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 7 words, ch:6):. [95]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 8 words, ch:7):. [96]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 9 words, ch:8):. [97]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 10 words, ch:9):. [98]
-%%         812.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,3, 11 words, ch:10):. [99]
-%%         812.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,3, 10000 ns):. [100]
-%%         812.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,3, 10000 ns) - Pending completion. [100]
-%%         817.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [78]'
-%%         817.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [89]'
-%%         832.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [78]'
-%%         832.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [89]'
-%%         837.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(2 words/8 sym, ch:1) while executing avalon_st_receive=> '  [90]'
-%%         837.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(2 words/8 sym, ch:1)=> '  [79]'
-%%         852.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(2 words/8 sym, ch:1) DONE. '  [79]'
-%%         852.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(2 words/8 sym, ch:1)=> OK, received 2 symbols. '  [90]'
-%%         857.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(3 words/12 sym, ch:2) while executing avalon_st_receive=> '  [91]'
-%%         857.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(3 words/12 sym, ch:2)=> '  [80]'
-%%         872.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(3 words/12 sym, ch:2) DONE. '  [80]'
-%%         872.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(3 words/12 sym, ch:2)=> OK, received 3 symbols. '  [91]'
-%%         877.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(4 words/16 sym, ch:3) while executing avalon_st_receive=> '  [92]'
-%%         877.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(4 words/16 sym, ch:3)=> '  [81]'
-%%         892.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(4 words/16 sym, ch:3) DONE. '  [81]'
-%%         892.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(4 words/16 sym, ch:3)=> OK, received 4 symbols. '  [92]'
-%%         897.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(5 words/20 sym, ch:4) while executing avalon_st_receive=> '  [93]'
-%%         897.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(5 words/20 sym, ch:4)=> '  [82]'
-%%         922.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(5 words/20 sym, ch:4) DONE. '  [82]'
-%%         922.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(5 words/20 sym, ch:4)=> OK, received 5 symbols. '  [93]'
-%%         927.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(6 words/24 sym, ch:5) while executing avalon_st_receive=> '  [94]'
-%%         927.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(6 words/24 sym, ch:5)=> '  [83]'
-%%         952.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(6 words/24 sym, ch:5) DONE. '  [83]'
-%%         952.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(6 words/24 sym, ch:5)=> OK, received 6 symbols. '  [94]'
-%%         957.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(7 words/28 sym, ch:6) while executing avalon_st_receive=> '  [95]'
-%%         957.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(7 words/28 sym, ch:6)=> '  [84]'
-%%         982.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(7 words/28 sym, ch:6) DONE. '  [84]'
-%%         982.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(7 words/28 sym, ch:6)=> OK, received 7 symbols. '  [95]'
-%%         987.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(8 words/32 sym, ch:7) while executing avalon_st_receive=> '  [96]'
-%%         987.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(8 words/32 sym, ch:7)=> '  [85]'
-%%        1012.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(8 words/32 sym, ch:7) DONE. '  [85]'
-%%        1012.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(8 words/32 sym, ch:7)=> OK, received 8 symbols. '  [96]'
-%%        1017.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(9 words/36 sym, ch:8) while executing avalon_st_receive=> '  [97]'
-%%        1017.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(9 words/36 sym, ch:8)=> '  [86]'
-%%        1052.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(9 words/36 sym, ch:8) DONE. '  [86]'
-%%        1052.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(9 words/36 sym, ch:8)=> OK, received 9 symbols. '  [97]'
-%%        1057.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(10 words/40 sym, ch:9) while executing avalon_st_receive=> '  [98]'
-%%        1057.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(10 words/40 sym, ch:9)=> '  [87]'
-%%        1092.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(10 words/40 sym, ch:9) DONE. '  [87]'
-%%        1092.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(10 words/40 sym, ch:9)=> OK, received 10 symbols. '  [98]'
-%%        1097.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,3     avalon_st_expect(11 words/44 sym, ch:10) while executing avalon_st_receive=> '  [99]'
-%%        1097.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,2     avalon_st_transmit(11 words/44 sym, ch:10)=> '  [88]'
-%%        1132.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,2     avalon_st_transmit(11 words/44 sym, ch:10) DONE. '  [88]'
-%%        1132.5 ns  Log    ID_BFM              AVALON_ST_VVC,3     avalon_st_expect(11 words/44 sym, ch:10)=> OK, received 11 symbols. '  [99]'
-%%        1132.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,3, 10000 ns)=> AVALON_ST_VVC,3 finished. [100]
-%%        1133.5 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.             await_uvvm_completion() => OK. All VVCs are inactive. Condition occurred after 1 ns
-%%        1133.5 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.             await_uvvm_completion()() => OK. There are no UVVM scoreboards enabled.
+%%         562.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 1 words, ch:0):. [54]
+%%         562.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 1 words, ch:0):. [55]
+%%         562.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,5, 10000 ns):. [56]
+%%         562.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,5, 10000 ns) - Pending completion. [56]
+%%         567.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [54]'
+%%         567.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [55]'
+%%         582.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [54]'
+%%         582.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [55]'
+%%         582.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,5, 10000 ns)=> AVALON_ST_VVC,5 finished. [56]
+%%         582.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 1 words, ch:0):. [57]
+%%         582.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 1 words, ch:0):. [58]
+%%         582.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 1 words, ch:0):. [59]
+%%         582.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 1 words, ch:0):. [60]
+%%         582.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,5, 10000 ns):. [61]
+%%         582.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,5, 10000 ns) - Pending completion. [61]
+%%         587.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [57]'
+%%         587.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [59]'
+%%         602.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [57]'
+%%         602.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [59]'
+%%         607.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [60]'
+%%         607.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [58]'
+%%         622.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [58]'
+%%         622.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [60]'
+%%         622.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,5, 10000 ns)=> AVALON_ST_VVC,5 finished. [61]
+%%         622.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 1 words, ch:0):. [62]
+%%         622.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 1 words, ch:0):. [63]
+%%         622.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 1 words, ch:0):. [64]
+%%         622.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 1 words, ch:0):. [65]
+%%         622.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 1 words, ch:0):. [66]
+%%         622.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 1 words, ch:0):. [67]
+%%         622.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,5, 10000 ns):. [68]
+%%         622.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,5, 10000 ns) - Pending completion. [68]
+%%         627.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [62]'
+%%         627.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [65]'
+%%         642.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [62]'
+%%         642.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [65]'
+%%         647.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [66]'
+%%         647.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [63]'
+%%         662.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [63]'
+%%         662.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [66]'
+%%         667.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [67]'
+%%         667.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [64]'
+%%         682.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [64]'
+%%         682.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [67]'
+%%         682.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,5, 10000 ns)=> AVALON_ST_VVC,5 finished. [68]
+%%         682.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 1 words, ch:0):. [69]
+%%         682.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 1 words, ch:0):. [70]
+%%         682.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 1 words, ch:0):. [71]
+%%         682.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 1 words, ch:0):. [72]
+%%         682.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 1 words, ch:0):. [73]
+%%         682.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 1 words, ch:0):. [74]
+%%         682.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 1 words, ch:0):. [75]
+%%         682.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 1 words, ch:0):. [76]
+%%         682.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,5, 10000 ns):. [77]
+%%         682.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,5, 10000 ns) - Pending completion. [77]
+%%         687.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [69]'
+%%         687.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [73]'
+%%         702.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [69]'
+%%         702.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [73]'
+%%         707.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [74]'
+%%         707.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [70]'
+%%         722.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [70]'
+%%         722.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [74]'
+%%         727.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [75]'
+%%         727.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [71]'
+%%         742.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [71]'
+%%         742.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [75]'
+%%         747.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [76]'
+%%         747.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [72]'
+%%         762.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [72]'
+%%         762.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [76]'
+%%         762.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,5, 10000 ns)=> AVALON_ST_VVC,5 finished. [77]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 1 words, ch:0):. [78]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 2 words, ch:1):. [79]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 3 words, ch:2):. [80]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 4 words, ch:3):. [81]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 5 words, ch:4):. [82]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 6 words, ch:5):. [83]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 7 words, ch:6):. [84]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 8 words, ch:7):. [85]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 9 words, ch:8):. [86]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 10 words, ch:9):. [87]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_transmit(AVALON_ST_VVC,4, 11 words, ch:10):. [88]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 1 words, ch:0):. [89]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 2 words, ch:1):. [90]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 3 words, ch:2):. [91]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 4 words, ch:3):. [92]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 5 words, ch:4):. [93]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 6 words, ch:5):. [94]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 7 words, ch:6):. [95]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 8 words, ch:7):. [96]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 9 words, ch:8):. [97]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 10 words, ch:9):. [98]
+%%         762.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       avalon_st_expect(AVALON_ST_VVC,5, 11 words, ch:10):. [99]
+%%         762.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,5, 10000 ns):. [100]
+%%         762.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,5, 10000 ns) - Pending completion. [100]
+%%         767.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0)=> '  [78]'
+%%         767.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0) while executing avalon_st_receive=> '  [89]'
+%%         782.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(1 words/4 sym, ch:0) DONE. '  [78]'
+%%         782.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(1 words/4 sym, ch:0)=> OK, received 1 symbols. '  [89]'
+%%         787.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(2 words/8 sym, ch:1) while executing avalon_st_receive=> '  [90]'
+%%         787.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(2 words/8 sym, ch:1)=> '  [79]'
+%%         802.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(2 words/8 sym, ch:1) DONE. '  [79]'
+%%         802.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(2 words/8 sym, ch:1)=> OK, received 2 symbols. '  [90]'
+%%         807.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(3 words/12 sym, ch:2) while executing avalon_st_receive=> '  [91]'
+%%         807.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(3 words/12 sym, ch:2)=> '  [80]'
+%%         822.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(3 words/12 sym, ch:2) DONE. '  [80]'
+%%         822.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(3 words/12 sym, ch:2)=> OK, received 3 symbols. '  [91]'
+%%         827.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(4 words/16 sym, ch:3) while executing avalon_st_receive=> '  [92]'
+%%         827.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(4 words/16 sym, ch:3)=> '  [81]'
+%%         842.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(4 words/16 sym, ch:3) DONE. '  [81]'
+%%         842.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(4 words/16 sym, ch:3)=> OK, received 4 symbols. '  [92]'
+%%         847.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(5 words/20 sym, ch:4) while executing avalon_st_receive=> '  [93]'
+%%         847.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(5 words/20 sym, ch:4)=> '  [82]'
+%%         872.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(5 words/20 sym, ch:4) DONE. '  [82]'
+%%         872.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(5 words/20 sym, ch:4)=> OK, received 5 symbols. '  [93]'
+%%         877.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(6 words/24 sym, ch:5) while executing avalon_st_receive=> '  [94]'
+%%         877.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(6 words/24 sym, ch:5)=> '  [83]'
+%%         902.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(6 words/24 sym, ch:5) DONE. '  [83]'
+%%         902.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(6 words/24 sym, ch:5)=> OK, received 6 symbols. '  [94]'
+%%         907.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(7 words/28 sym, ch:6) while executing avalon_st_receive=> '  [95]'
+%%         907.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(7 words/28 sym, ch:6)=> '  [84]'
+%%         932.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(7 words/28 sym, ch:6) DONE. '  [84]'
+%%         932.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(7 words/28 sym, ch:6)=> OK, received 7 symbols. '  [95]'
+%%         937.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(8 words/32 sym, ch:7) while executing avalon_st_receive=> '  [96]'
+%%         937.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(8 words/32 sym, ch:7)=> '  [85]'
+%%         962.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(8 words/32 sym, ch:7) DONE. '  [85]'
+%%         962.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(8 words/32 sym, ch:7)=> OK, received 8 symbols. '  [96]'
+%%         967.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(9 words/36 sym, ch:8) while executing avalon_st_receive=> '  [97]'
+%%         967.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(9 words/36 sym, ch:8)=> '  [86]'
+%%        1002.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(9 words/36 sym, ch:8) DONE. '  [86]'
+%%        1002.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(9 words/36 sym, ch:8)=> OK, received 9 symbols. '  [97]'
+%%        1007.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(10 words/40 sym, ch:9) while executing avalon_st_receive=> '  [98]'
+%%        1007.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(10 words/40 sym, ch:9)=> '  [87]'
+%%        1042.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(10 words/40 sym, ch:9) DONE. '  [87]'
+%%        1042.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(10 words/40 sym, ch:9)=> OK, received 10 symbols. '  [98]'
+%%        1047.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,5     avalon_st_expect(11 words/44 sym, ch:10) while executing avalon_st_receive=> '  [99]'
+%%        1047.5 ns  Log    ID_PACKET_INITIATE  AVALON_ST_VVC,4     avalon_st_transmit(11 words/44 sym, ch:10)=> '  [88]'
+%%        1082.5 ns  Log    ID_PACKET_COMPLETE  AVALON_ST_VVC,4     avalon_st_transmit(11 words/44 sym, ch:10) DONE. '  [88]'
+%%        1082.5 ns  Log    ID_BFM              AVALON_ST_VVC,5     avalon_st_expect(11 words/44 sym, ch:10)=> OK, received 11 symbols. '  [99]'
+%%        1082.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AVALON_ST_VVC,5, 10000 ns)=> AVALON_ST_VVC,5 finished. [100]
+%%        1083.5 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.             await_uvvm_completion() => OK. All VVCs are inactive. Condition occurred after 1 ns
+%%        1083.5 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.             await_uvvm_completion()() => OK. There are no UVVM scoreboards enabled.
 %% 
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%        1133.5 ns  DONE   FAILED  vvc_test_setup_and_hold_times  Total Error(s) = 1  Failures: 0  Errors: 1  Warnings: 0  Passed: 0
+%%        1083.5 ns  DONE   NOCHECKS  vvc_test_setup_and_hold_times  Passed: 0
 %%    Expected      Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
-%%    Default       Failures: 0  Errors: 1  Warnings: 0  Passed: 0
+%%    Default       Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %%    OSVVM         Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %% ============================================================================================================================================================================
 %% 
 %% 
 %% 
-%%        1133.5 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
+%%        1083.5 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

@@ -1732,10 +1732,51 @@
 %%:                                                                 100000006, 1000..., "")
 %% 
 %% 
+%%         100.0 ns  Log    ID_LOG_HDR          TB seq.             Testing bins with very large ranges of values
+%% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+%%         100.0 ns  Log    ID_FUNC_COV_CONFIG  TB seq.             [Covpt_21] delete_coverpoint()
+%%         100.0 ns  Log    ID_LOG_MSG_CTRL     TB seq.             enable_log_msg(ID_FUNC_COV_BINS_INFO).
+%%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_22] add_bins(bin_range(-2147483648, 2147483647), "")
+%%         100.0 ns  Log    ID_FUNC_COV_BINS_I  TB seq.             [Covpt_22] Adding bins: (-2147483648 to 2147483647), min_hits:1, rand_weight:1, ""
+%%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_22] add_bins(bin_range(-2147483647, 2147483646), "")
+%%         100.0 ns  Log    ID_FUNC_COV_BINS_I  TB seq.             [Covpt_22] Adding bins: (-2147483647 to 2147483646), min_hits:1, rand_weight:1, ""
+%%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_22] add_bins(bin_range(-2147483648, 2147483647, num_bins:4), "")
+%%         100.0 ns  Log    ID_FUNC_COV_BINS_I  TB seq.             [Covpt_22] Adding bins: (-2147483648 to -1073741825),(-1073741824 to -1),(0 to 1073741823),(1073741824 to
+%%:                                                                 2147483647), min_hits:1, rand_weight:1, ""
+%%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_22] add_bins(bin_range(-2147483647, 2147483646, num_bins:3), "")
+%%         100.0 ns  Log    ID_FUNC_COV_BINS_I  TB seq.             [Covpt_22] Adding bins: (-2147483647 to -715827884),(-715827883 to 715827881),(715827882 to 2147483646),
+%%:                                                                 min_hits:1, rand_weight:1, ""
+%%         100.0 ns  Alert  ERROR               TB seq.             bin_range(-2147483648, 2147483647, num_bins:0)=> Failed. Number of bins (>2147483647) added in a single
+%%:                                                                 procedure call exceeds C_FC_MAX_NUM_NEW_BINS.
+%%:                                                                  Increase C_FC_MAX_NUM_NEW_BINS in adaptations package.
+%%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_22] add_bins(, "")
+%%         100.0 ns  Log    ID_FUNC_COV_BINS_I  TB seq.             [Covpt_22] Adding bins: , min_hits:1, rand_weight:1, ""
+%%         100.0 ns  Log    PASSED              TB seq.             check_value(int, -2147483648) => OK. Value was -2147483648. 'Checking bin_1 min value'
+%%         100.0 ns  Log    PASSED              TB seq.             check_value(int, 2147483647) => OK. Value was 2147483647. 'Checking bin_1 max value'
+%%         100.0 ns  Log    ID_POS_ACK          TB seq.             check_bin => OK, for bin_2
+%%         100.0 ns  Log    PASSED              TB seq.             check_value(int, -2147483648) => OK. Value was -2147483648. 'Checking bin_3[1] min value'
+%%         100.0 ns  Log    PASSED              TB seq.             check_value(int, -1073741825) => OK. Value was -1073741825. 'Checking bin_3[1] max value'
+%%         100.0 ns  Log    ID_POS_ACK          TB seq.             check_bin => OK, for bin_3[2]
+%%         100.0 ns  Log    ID_POS_ACK          TB seq.             check_bin => OK, for bin_3[3]
+%%         100.0 ns  Log    ID_POS_ACK          TB seq.             check_bin => OK, for bin_3[4]
+%%         100.0 ns  Log    ID_POS_ACK          TB seq.             check_bin => OK, for bin_4[1]
+%%         100.0 ns  Log    ID_POS_ACK          TB seq.             check_bin => OK, for bin_4[2]
+%%         100.0 ns  Log    ID_POS_ACK          TB seq.             check_bin => OK, for bin_4[3]
+%%         100.0 ns  Log    PASSED              TB seq.             check_value(int, 9) => OK. Value was 9. 'Checking number of valid bins'
+%%         100.0 ns  Log    ID_FUNC_COV_CONFIG  TB seq.             [Covpt_22] delete_coverpoint()
+%%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_23] add_bins(ignore_bin_range(-2147483648,2147483647), "")
+%%         100.0 ns  Log    ID_FUNC_COV_BINS_I  TB seq.             [Covpt_23] Adding bins: IGN(-2147483648 to 2147483647), min_hits:1, rand_weight:1, ""
+%%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_23] add_bins(illegal_bin_range(-2147483647,2147483646), "")
+%%         100.0 ns  Log    ID_FUNC_COV_BINS_I  TB seq.             [Covpt_23] Adding bins: ILL(-2147483647 to 2147483646), min_hits:1, rand_weight:1, ""
+%%         100.0 ns  Log    PASSED              TB seq.             check_value(bool, true) => OK. Value was true. 'Checking ignore bin type'
+%%         100.0 ns  Log    PASSED              TB seq.             check_value(int, -2147483648) => OK. Value was -2147483648. 'Checking ignore bin min value'
+%%         100.0 ns  Log    PASSED              TB seq.             check_value(int, 2147483647) => OK. Value was 2147483647. 'Checking ignore bin max value'
+%%         100.0 ns  Log    ID_POS_ACK          TB seq.             check_invalid_bin => OK, for bin_2
+%%         100.0 ns  Log    ID_LOG_MSG_CTRL     TB seq.             disable_log_msg(ID_FUNC_COV_BINS_INFO).
+%% 
+%% 
 %%         100.0 ns  Log    ID_LOG_HDR          TB seq.             Testing C_FC_MAX_NUM_COVERPOINTS limit
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-%%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_21] add_bins(bin(0), "")
-%%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_22] add_bins(bin(0), "")
 %%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_23] add_bins(bin(0), "")
 %%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_24] add_bins(bin(0), "")
 %%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_25] add_bins(bin(0), "")
@@ -1754,16 +1795,18 @@
 %%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_38] add_bins(bin(0), "")
 %%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_39] add_bins(bin(0), "")
 %%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_40] add_bins(bin(0), "")
+%%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_41] add_bins(bin(0), "")
+%%         100.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_42] add_bins(bin(0), "")
 %%         100.0 ns  Alert  FAILURE             TB seq.             set_scope(scope)=> Number of coverpoints exceeds C_FC_MAX_NUM_COVERPOINTS.
 %%:                                                                  Increase C_FC_MAX_NUM_COVERPOINTS in adaptations package.
 %% 
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%        1100.0 ns  DONE   PASSED  fc_bins  Passed: 12  Affirmations Checked: 12
-%%    Expected      Failures: -1  Errors: -10  Warnings: -67  Passed: 0
+%%        1100.0 ns  DONE   PASSED  fc_bins  Passed: 20  Affirmations Checked: 20
+%%    Expected      Failures: -1  Errors: -11  Warnings: -67  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
-%%    Default       Failures: 1  Errors: 10  Warnings: 67  Passed: 0
+%%    Default       Failures: 1  Errors: 11  Warnings: 67  Passed: 0
 %%    OSVVM         Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %% ============================================================================================================================================================================
 %% 

@@ -313,9 +313,9 @@
 %%      
 %% 
 %% 
-%%        1582.5 ns  Log    ID_LOG_HDR          TB seq.(uvvm)       Testing Unwanted Activity Detection in VVC
+%%        1582.5 ns  Log    ID_LOG_HDR          TB seq.(uvvm)       Testing Unwanted Transaction Detection in VVC
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-%%        1582.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Setting unwanted_activity_severity to ERROR
+%%        1582.5 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to default
 %%        1582.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Testing normal data transmission
 %%        1582.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       wishbone_write(WISHBONE_VVC,0, x"0", x"70E3"): 'Writing to FIFO'. [136]
 %%        1592.5 ns  Log    ID_BFM              WISHBONE_VVC,0      wishbone_write(A:x"0", x"70E3") completed. ' 'Writing to FIFO'  [136]'
@@ -325,15 +325,42 @@
 %%        1602.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(WISHBONE_VVC,0, 1000 ns)=> WISHBONE_VVC,0 finished. 'Awaiting execution' [139]
 %%        1602.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Wait 100 ns
 %%        1702.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Testing unexpected data transmission
-%%        1702.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted activity detected. dat_i changed from x"70E3" to x"8F1C"
-%%        1702.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted activity detected. ack_i changed from 0 to 1
-%%        1712.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted activity detected. dat_i changed from x"8F1C" to x"70E3"
-%%        1712.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted activity detected. ack_i changed from 1 to 0
-%%        1712.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted activity detected. dat_i changed from x"70E3" to x"8F1C"
-%%        1717.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted activity detected. dat_i changed from x"8F1C" to x"70E3"
-%%        1717.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted activity detected. ack_i changed from 0 to 1
-%%        1718.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted activity detected. ack_i changed from 1 to 0
-%%        1718.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Setting unwanted_activity_severity to FAILURE
+%%        1702.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 0 to 1
+%%        1712.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 1. Expected 0. 'Unwanted transaction alert was expected'
+%%        1712.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 1 to 0
+%%        1712.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 1. Expected 0. 'Unwanted transaction alert was expected'
+%%        1712.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 2. Expected 0. 'Unwanted transaction alert was expected'
+%%        1712.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 3. Expected 0. 'Unwanted transaction alert was expected'
+%%        1712.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 4. Expected 0. 'Unwanted transaction alert was expected'
+%%        1712.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 5. Expected 0. 'Unwanted transaction alert was expected'
+%%        1712.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 2. Expected 0. 'Unwanted transaction alert was expected'
+%%        1717.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 7. Expected 0. 'Unwanted transaction alert was expected'
+%%        1717.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 8. Expected 0. 'Unwanted transaction alert was expected'
+%%        1717.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 9. Expected 0. 'Unwanted transaction alert was expected'
+%%        1717.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 10. Expected 0. 'Unwanted transaction alert was expected'
+%%        1717.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 11. Expected 0. 'Unwanted transaction alert was expected'
+%%        1717.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 2. Expected 0. 'Unwanted transaction alert was expected'
+%%        1717.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 13. Expected 0. 'Unwanted transaction alert was expected'
+%%        1717.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 14. Expected 0. 'Unwanted transaction alert was expected'
+%%        1717.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 15. Expected 0. 'Unwanted transaction alert was expected'
+%%        1717.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 16. Expected 0. 'Unwanted transaction alert was expected'
+%%        1717.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 17. Expected 0. 'Unwanted transaction alert was expected'
+%%        1717.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 2. Expected 0. 'Unwanted transaction alert was expected'
+%%        1717.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 0 to 1
+%%        1718.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 19. Expected 0. 'Unwanted transaction alert was expected'
+%%        1718.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 20. Expected 0. 'Unwanted transaction alert was expected'
+%%        1718.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 21. Expected 0. 'Unwanted transaction alert was expected'
+%%        1718.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 22. Expected 0. 'Unwanted transaction alert was expected'
+%%        1718.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 23. Expected 0. 'Unwanted transaction alert was expected'
+%%        1718.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 3. Expected 0. 'Unwanted transaction alert was expected'
+%%        1718.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 1 to 0
+%%        1718.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 25. Expected 0. 'Unwanted transaction alert was expected'
+%%        1718.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 26. Expected 0. 'Unwanted transaction alert was expected'
+%%        1718.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 27. Expected 0. 'Unwanted transaction alert was expected'
+%%        1718.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 28. Expected 0. 'Unwanted transaction alert was expected'
+%%        1718.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 29. Expected 0. 'Unwanted transaction alert was expected'
+%%        1718.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 4. Expected 0. 'Unwanted transaction alert was expected'
+%%        1718.5 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to ERROR
 %%        1718.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Testing normal data transmission
 %%        1718.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       wishbone_write(WISHBONE_VVC,0, x"0", x"2B99"): 'Writing to FIFO'. [140]
 %%        1732.5 ns  Log    ID_BFM              WISHBONE_VVC,0      wishbone_write(A:x"0", x"2B99") completed. ' 'Writing to FIFO'  [140]'
@@ -343,15 +370,46 @@
 %%        1742.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(WISHBONE_VVC,0, 1000 ns)=> WISHBONE_VVC,0 finished. 'Awaiting execution' [143]
 %%        1742.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Wait 1 clock period
 %%        1752.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Testing unexpected data transmission
-%%        1752.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted activity detected. dat_i changed from x"2B99" to x"D466"
-%%        1752.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted activity detected. ack_i changed from 0 to 1
-%%        1762.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted activity detected. dat_i changed from x"D466" to x"2B99"
-%%        1762.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted activity detected. ack_i changed from 1 to 0
-%%        1762.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted activity detected. dat_i changed from x"2B99" to x"D466"
-%%        1767.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted activity detected. dat_i changed from x"D466" to x"2B99"
-%%        1767.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted activity detected. ack_i changed from 0 to 1
-%%        1768.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted activity detected. ack_i changed from 1 to 0
-%%        1768.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Setting unwanted_activity_severity to NO_ALERT
+%%        1752.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. dat_i changed from x"2B99" to x"D466"
+%%        1752.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 0 to 1
+%%        1762.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 4) => Failed. Value was 6. Expected 4. 'Unwanted transaction alert was expected'
+%%        1762.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. dat_i changed from x"D466" to x"2B99"
+%%        1762.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 1 to 0
+%%        1762.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 32. Expected 31. 'Unwanted transaction alert was expected'
+%%        1762.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 33. Expected 31. 'Unwanted transaction alert was expected'
+%%        1762.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 34. Expected 31. 'Unwanted transaction alert was expected'
+%%        1762.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 35. Expected 31. 'Unwanted transaction alert was expected'
+%%        1762.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 36. Expected 31. 'Unwanted transaction alert was expected'
+%%        1762.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 4) => Failed. Value was 8. Expected 4. 'Unwanted transaction alert was expected'
+%%        1762.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. dat_i changed from x"2B99" to x"D466"
+%%        1767.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 38. Expected 31. 'Unwanted transaction alert was expected'
+%%        1767.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 39. Expected 31. 'Unwanted transaction alert was expected'
+%%        1767.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 40. Expected 31. 'Unwanted transaction alert was expected'
+%%        1767.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 41. Expected 31. 'Unwanted transaction alert was expected'
+%%        1767.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 42. Expected 31. 'Unwanted transaction alert was expected'
+%%        1767.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 4) => Failed. Value was 9. Expected 4. 'Unwanted transaction alert was expected'
+%%        1767.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. dat_i changed from x"D466" to x"2B99"
+%%        1767.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 44. Expected 31. 'Unwanted transaction alert was expected'
+%%        1767.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 45. Expected 31. 'Unwanted transaction alert was expected'
+%%        1767.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 46. Expected 31. 'Unwanted transaction alert was expected'
+%%        1767.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 47. Expected 31. 'Unwanted transaction alert was expected'
+%%        1767.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 48. Expected 31. 'Unwanted transaction alert was expected'
+%%        1767.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 4) => Failed. Value was 10. Expected 4. 'Unwanted transaction alert was expected'
+%%        1767.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 0 to 1
+%%        1768.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 50. Expected 31. 'Unwanted transaction alert was expected'
+%%        1768.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 51. Expected 31. 'Unwanted transaction alert was expected'
+%%        1768.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 52. Expected 31. 'Unwanted transaction alert was expected'
+%%        1768.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 53. Expected 31. 'Unwanted transaction alert was expected'
+%%        1768.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 54. Expected 31. 'Unwanted transaction alert was expected'
+%%        1768.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 4) => Failed. Value was 11. Expected 4. 'Unwanted transaction alert was expected'
+%%        1768.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 1 to 0
+%%        1768.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 56. Expected 31. 'Unwanted transaction alert was expected'
+%%        1768.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 57. Expected 31. 'Unwanted transaction alert was expected'
+%%        1768.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 58. Expected 31. 'Unwanted transaction alert was expected'
+%%        1768.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 59. Expected 31. 'Unwanted transaction alert was expected'
+%%        1768.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 31) => Failed. Value was 60. Expected 31. 'Unwanted transaction alert was expected'
+%%        1768.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 4) => Failed. Value was 12. Expected 4. 'Unwanted transaction alert was expected'
+%%        1768.5 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to FAILURE
 %%        1768.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Testing normal data transmission
 %%        1768.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       wishbone_write(WISHBONE_VVC,0, x"0", x"2C11"): 'Writing to FIFO'. [144]
 %%        1782.5 ns  Log    ID_BFM              WISHBONE_VVC,0      wishbone_write(A:x"0", x"2C11") completed. ' 'Writing to FIFO'  [144]'
@@ -361,20 +419,124 @@
 %%        1792.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(WISHBONE_VVC,0, 1000 ns)=> WISHBONE_VVC,0 finished. 'Awaiting execution' [147]
 %%        1792.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Wait 1 clock period
 %%        1802.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Testing unexpected data transmission
-%%        1819.5 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.(uvvm)       await_uvvm_completion() => OK. All VVCs are inactive. Condition occurred after 1 ns
-%%        1819.5 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.(uvvm)       await_uvvm_completion()() => OK. All UVVM scoreboards are empty. Condition occurred after 0 ns
+%%        1802.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted transaction detected. dat_i changed from x"2C11" to x"D3EE"
+%%        1802.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 0 to 1
+%%        1812.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 2. Expected 0. 'Unwanted transaction alert was expected'
+%%        1812.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted transaction detected. dat_i changed from x"D3EE" to x"2C11"
+%%        1812.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 1 to 0
+%%        1812.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 63. Expected 62. 'Unwanted transaction alert was expected'
+%%        1812.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 64. Expected 62. 'Unwanted transaction alert was expected'
+%%        1812.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 65. Expected 62. 'Unwanted transaction alert was expected'
+%%        1812.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 66. Expected 62. 'Unwanted transaction alert was expected'
+%%        1812.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 67. Expected 62. 'Unwanted transaction alert was expected'
+%%        1812.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 4. Expected 0. 'Unwanted transaction alert was expected'
+%%        1812.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted transaction detected. dat_i changed from x"2C11" to x"D3EE"
+%%        1817.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 69. Expected 62. 'Unwanted transaction alert was expected'
+%%        1817.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 70. Expected 62. 'Unwanted transaction alert was expected'
+%%        1817.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 71. Expected 62. 'Unwanted transaction alert was expected'
+%%        1817.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 72. Expected 62. 'Unwanted transaction alert was expected'
+%%        1817.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 73. Expected 62. 'Unwanted transaction alert was expected'
+%%        1817.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 5. Expected 0. 'Unwanted transaction alert was expected'
+%%        1817.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted transaction detected. dat_i changed from x"D3EE" to x"2C11"
+%%        1817.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 75. Expected 62. 'Unwanted transaction alert was expected'
+%%        1817.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 76. Expected 62. 'Unwanted transaction alert was expected'
+%%        1817.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 77. Expected 62. 'Unwanted transaction alert was expected'
+%%        1817.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 78. Expected 62. 'Unwanted transaction alert was expected'
+%%        1817.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 79. Expected 62. 'Unwanted transaction alert was expected'
+%%        1817.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 6. Expected 0. 'Unwanted transaction alert was expected'
+%%        1817.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 0 to 1
+%%        1818.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 81. Expected 62. 'Unwanted transaction alert was expected'
+%%        1818.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 82. Expected 62. 'Unwanted transaction alert was expected'
+%%        1818.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 83. Expected 62. 'Unwanted transaction alert was expected'
+%%        1818.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 84. Expected 62. 'Unwanted transaction alert was expected'
+%%        1818.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 85. Expected 62. 'Unwanted transaction alert was expected'
+%%        1818.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 7. Expected 0. 'Unwanted transaction alert was expected'
+%%        1818.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 1 to 0
+%%        1818.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 87. Expected 62. 'Unwanted transaction alert was expected'
+%%        1818.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 88. Expected 62. 'Unwanted transaction alert was expected'
+%%        1818.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 89. Expected 62. 'Unwanted transaction alert was expected'
+%%        1818.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 90. Expected 62. 'Unwanted transaction alert was expected'
+%%        1818.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 62) => Failed. Value was 91. Expected 62. 'Unwanted transaction alert was expected'
+%%        1818.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 0) => Failed. Value was 8. Expected 0. 'Unwanted transaction alert was expected'
+%%        1818.5 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to NO_ALERT
+%%        1818.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Testing normal data transmission
+%%        1818.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       wishbone_write(WISHBONE_VVC,0, x"0", x"809C"): 'Writing to FIFO'. [148]
+%%        1832.5 ns  Log    ID_BFM              WISHBONE_VVC,0      wishbone_write(A:x"0", x"809C") completed. ' 'Writing to FIFO'  [148]'
+%%        1832.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(WISHBONE_VVC,0, 1000 ns)=> WISHBONE_VVC,0 finished. 'Awaiting execution' [149]
+%%        1832.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       wishbone_check(WISHBONE_VVC,0, x"0", x"809C"): 'Checking data from FIFO'. [150]
+%%        1842.5 ns  Log    ID_BFM              WISHBONE_VVC,0      wishbone_check(A:x"0", x"809C")=> OK, received data = x"809C". ' 'Checking data from FIFO'  [150]'
+%%        1842.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(WISHBONE_VVC,0, 1000 ns)=> WISHBONE_VVC,0 finished. 'Awaiting execution' [151]
+%%        1842.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Wait 1 clock period
+%%        1852.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Testing unexpected data transmission
+%%        1868.5 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to different values
+%%        1868.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Testing normal data transmission
+%%        1868.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       wishbone_write(WISHBONE_VVC,0, x"0", x"64CB"): 'Writing to FIFO'. [152]
+%%        1882.5 ns  Log    ID_BFM              WISHBONE_VVC,0      wishbone_write(A:x"0", x"64CB") completed. ' 'Writing to FIFO'  [152]'
+%%        1882.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(WISHBONE_VVC,0, 1000 ns)=> WISHBONE_VVC,0 finished. 'Awaiting execution' [153]
+%%        1882.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       wishbone_check(WISHBONE_VVC,0, x"0", x"64CB"): 'Checking data from FIFO'. [154]
+%%        1892.5 ns  Log    ID_BFM              WISHBONE_VVC,0      wishbone_check(A:x"0", x"64CB")=> OK, received data = x"64CB". ' 'Checking data from FIFO'  [154]'
+%%        1892.5 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(WISHBONE_VVC,0, 1000 ns)=> WISHBONE_VVC,0 finished. 'Awaiting execution' [155]
+%%        1892.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Wait 1 clock period
+%%        1902.5 ns  Log    ID_SEQUENCER        TB seq.(uvvm)       Testing unexpected data transmission
+%%        1902.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted transaction detected. dat_i changed from x"64CB" to x"9B34"
+%%        1902.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 0 to 1
+%%        1912.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 12) => Failed. Value was 13. Expected 12. 'Unwanted transaction alert was expected'
+%%        1912.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 8) => Failed. Value was 9. Expected 8. 'Unwanted transaction alert was expected'
+%%        1912.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted transaction detected. dat_i changed from x"9B34" to x"64CB"
+%%        1912.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 1 to 0
+%%        1912.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 95. Expected 93. 'Unwanted transaction alert was expected'
+%%        1912.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 96. Expected 93. 'Unwanted transaction alert was expected'
+%%        1912.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 97. Expected 93. 'Unwanted transaction alert was expected'
+%%        1912.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 98. Expected 93. 'Unwanted transaction alert was expected'
+%%        1912.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 99. Expected 93. 'Unwanted transaction alert was expected'
+%%        1912.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 12) => Failed. Value was 14. Expected 12. 'Unwanted transaction alert was expected'
+%%        1912.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 8) => Failed. Value was 10. Expected 8. 'Unwanted transaction alert was expected'
+%%        1912.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted transaction detected. dat_i changed from x"64CB" to x"9B34"
+%%        1917.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 102. Expected 93. 'Unwanted transaction alert was expected'
+%%        1917.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 103. Expected 93. 'Unwanted transaction alert was expected'
+%%        1917.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 104. Expected 93. 'Unwanted transaction alert was expected'
+%%        1917.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 105. Expected 93. 'Unwanted transaction alert was expected'
+%%        1917.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 106. Expected 93. 'Unwanted transaction alert was expected'
+%%        1917.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 12) => Failed. Value was 14. Expected 12. 'Unwanted transaction alert was expected'
+%%        1917.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 8) => Failed. Value was 11. Expected 8. 'Unwanted transaction alert was expected'
+%%        1917.5 ns  Alert  FAILURE             WISHBONE_VVC,0      Unwanted transaction detected. dat_i changed from x"9B34" to x"64CB"
+%%        1917.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 109. Expected 93. 'Unwanted transaction alert was expected'
+%%        1917.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 110. Expected 93. 'Unwanted transaction alert was expected'
+%%        1917.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 111. Expected 93. 'Unwanted transaction alert was expected'
+%%        1917.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 112. Expected 93. 'Unwanted transaction alert was expected'
+%%        1917.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 113. Expected 93. 'Unwanted transaction alert was expected'
+%%        1917.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 12) => Failed. Value was 14. Expected 12. 'Unwanted transaction alert was expected'
+%%        1917.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 8) => Failed. Value was 12. Expected 8. 'Unwanted transaction alert was expected'
+%%        1917.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 0 to 1
+%%        1918.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 116. Expected 93. 'Unwanted transaction alert was expected'
+%%        1918.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 117. Expected 93. 'Unwanted transaction alert was expected'
+%%        1918.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 118. Expected 93. 'Unwanted transaction alert was expected'
+%%        1918.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 119. Expected 93. 'Unwanted transaction alert was expected'
+%%        1918.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 120. Expected 93. 'Unwanted transaction alert was expected'
+%%        1918.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 12) => Failed. Value was 15. Expected 12. 'Unwanted transaction alert was expected'
+%%        1918.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 8) => Failed. Value was 12. Expected 8. 'Unwanted transaction alert was expected'
+%%        1918.5 ns  Alert  ERROR               WISHBONE_VVC,0      Unwanted transaction detected. ack_i changed from 1 to 0
+%%        1918.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 123. Expected 93. 'Unwanted transaction alert was expected'
+%%        1918.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 124. Expected 93. 'Unwanted transaction alert was expected'
+%%        1918.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 125. Expected 93. 'Unwanted transaction alert was expected'
+%%        1918.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 126. Expected 93. 'Unwanted transaction alert was expected'
+%%        1918.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 93) => Failed. Value was 127. Expected 93. 'Unwanted transaction alert was expected'
+%%        1918.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 12) => Failed. Value was 16. Expected 12. 'Unwanted transaction alert was expected'
+%%        1918.5 ns  Alert  WARNING             TB seq.(uvvm)       check_value(int, 8) => Failed. Value was 12. Expected 8. 'Unwanted transaction alert was expected'
+%%        1919.5 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.(uvvm)       await_uvvm_completion() => OK. All VVCs are inactive. Condition occurred after 1 ns
+%%        1919.5 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.(uvvm)       await_uvvm_completion()() => OK. All UVVM scoreboards are empty. Condition occurred after 0 ns
 %% 
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%        1819.5 ns  DONE   PASSED  wishbone_vvc_tb  Passed: 16  Affirmations Checked: 16
-%%    Expected      Failures: -8  Errors: -8  Warnings: 0  Passed: 0
+%%        1919.5 ns  DONE   FAILED  wishbone_vvc_tb  Total Error(s) = 130  Failures: 0  Errors: 0  Warnings: 130  Passed: 16  Affirmations Checked: 16
+%%    Expected      Failures: -12  Errors: -16  Warnings: 0  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
-%%    Default       Failures: 8  Errors: 8  Warnings: 0  Passed: 0
+%%    Default       Failures: 12  Errors: 16  Warnings: 130  Passed: 0
 %%    OSVVM         Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %% ============================================================================================================================================================================
 %% 
 %% 
 %% 
-%%        1819.5 ns  Log    ID_LOG_HDR          TB seq.(uvvm)       SIMULATION COMPLETED
+%%        1919.5 ns  Log    ID_LOG_HDR          TB seq.(uvvm)       SIMULATION COMPLETED
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

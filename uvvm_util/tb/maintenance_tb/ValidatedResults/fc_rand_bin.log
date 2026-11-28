@@ -954,10 +954,20 @@
 %%      
 %%      
 %% 
+%% 
+%%           0.0 ns  Log    ID_LOG_HDR          TB seq.             Testing randomization of a bin with a very large range of values
+%% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+%%           0.0 ns  Log    ID_FUNC_COV_CONFIG  TB seq.             [Covpt_3] delete_coverpoint()
+%%           0.0 ns  Log    ID_FUNC_COV_BINS    TB seq.             [Covpt_17] add_bins(bin_range(-2147483647, 2147483646), "large_range")
+%%           0.0 ns  Log    ID_FUNC_COV_BINS_I  TB seq.             [Covpt_17] Adding bins: (-2147483647 to 2147483646), min_hits:1, rand_weight:1, "large_range"
+%%           0.0 ns  Log    PASSED              TB seq.             check_value(bool, true) => OK. Value was true. 'Checking randomized values cover the lower part of the range'
+%%           0.0 ns  Log    PASSED              TB seq.             check_value(bool, true) => OK. Value was true. 'Checking randomized values cover the upper part of the range'
+%%           0.0 ns  Log    PASSED              TB seq.             check_value(bool, true) => OK. Value was true. 'Checking large range bin is covered'
+%% 
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%        1000.0 ns  DONE   PASSED  fc_rand_bin  Passed: 227  Affirmations Checked: 227
+%%        1000.0 ns  DONE   PASSED  fc_rand_bin  Passed: 230  Affirmations Checked: 230
 %%    Expected      Failures: 0  Errors: 0  Warnings: -19  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %%    Default       Failures: 0  Errors: 0  Warnings: 19  Passed: 0

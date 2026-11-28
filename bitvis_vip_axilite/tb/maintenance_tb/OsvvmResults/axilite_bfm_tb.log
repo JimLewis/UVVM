@@ -169,17 +169,44 @@
 %%        2700.0 ns  Alert  WARNING             TB seq.             axilite_write(A:x"0000040", x"AFAF1191")(slv, b"11") => Failed. Value was b"00". Expected b"11". ': BRESP detected'
 %%        2702.5 ns  Log    ID_BFM              TB seq.             axilite_write(A:x"0000040", x"AFAF1191") completed.
 %% 
+%% 
+%%        2702.5 ns  Log    ID_LOG_HDR          TB seq.             Testing that the channels are released after a timeout
+%% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+%%        2702.5 ns  Log    ID_SEQUENCER        TB seq.             Timeout waiting for AWREADY
+%%        2812.5 ns  Alert  ERROR               TB seq.             axilite_write(A:x"0006000", x"11111111")(bool, true) => Failed. Value was false. Expected true. '=> Failed.
+%%:                                                                 Timeout waiting for AWREADY during 10 clock cycles.'
+%%        2842.5 ns  Log    ID_BFM              TB seq.             axilite_write(A:x"0006000", x"11111111") completed.
+%%        2850.0 ns  Log    ID_SEQUENCER        TB seq.             Timeout waiting for WREADY
+%%        2962.5 ns  Alert  ERROR               TB seq.             axilite_write(A:x"0006000", x"11111111")(bool, true) => Failed. Value was false. Expected true. '=> Failed.
+%%:                                                                 Timeout waiting for WREADY during 10 clock cycles.'
+%%        2992.5 ns  Log    ID_BFM              TB seq.             axilite_write(A:x"0006000", x"11111111") completed.
+%%        3000.0 ns  Log    ID_SEQUENCER        TB seq.             Timeout waiting for BVALID
+%%        3160.0 ns  Alert  ERROR               TB seq.             axilite_write(A:x"0006000", x"11111111")(bool, true) => Failed. Value was false. Expected true. '=> Failed.
+%%:                                                                 Timeout waiting for BVALID during 10 clock cycles.'
+%%        3160.0 ns  Log    ID_BFM              TB seq.             axilite_write(A:x"0006000", x"11111111") completed.
+%%        3170.0 ns  Log    ID_SEQUENCER        TB seq.             Timeout waiting for ARREADY
+%%        3280.0 ns  Alert  ERROR               TB seq.             axilite_read(A:x"0006000")(bool, true) => Failed. Value was false. Expected true. '=> Failed. Timeout
+%%:                                                                 waiting for ARREADY during 10 clock cycles. '
+%%        3302.5 ns  Log    ID_BFM              TB seq.             axilite_read(A:x"0006000")=> x"11111111".
+%%        3310.0 ns  Log    ID_SEQUENCER        TB seq.             Timeout waiting for RVALID
+%%        3460.0 ns  Alert  ERROR               TB seq.             axilite_read(A:x"0006000")(bool, true) => Failed. Value was false. Expected true. '=> Failed. Timeout
+%%:                                                                 waiting for RVALID during 10 clock cycles. '
+%%        3460.0 ns  Log    ID_BFM              TB seq.             axilite_read(A:x"0006000")=> x"XXXXXXXX".
+%%        3470.0 ns  Log    ID_SEQUENCER        TB seq.             Checking that the bus works after the timeouts
+%%        3552.5 ns  Log    ID_BFM              TB seq.             axilite_write(A:x"0006000", x"22222222") completed.
+%%        3612.5 ns  Log    ID_BFM              TB seq.             axilite_check(A:x"0006000", x"22222222")=> OK, received data = x"22222222".
+%% 
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%        3702.5 ns  DONE   PASSED  axilite_bfm_tb  Passed: 2  Affirmations Checked: 2
-%%    Expected      Failures: 0  Errors: 0  Warnings: -4  Passed: 0
+%%        4612.5 ns  DONE   PASSED  axilite_bfm_tb  Passed: 7  Affirmations Checked: 7
+%%    Expected      Failures: 0  Errors: -5  Warnings: -4  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
-%%    Default       Failures: 0  Errors: 0  Warnings: 4  Passed: 0
+%%    Default       Failures: 0  Errors: 5  Warnings: 4  Passed: 0
 %%    OSVVM         Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %% ============================================================================================================================================================================
 %% 
 %% 
 %% 
-%%        3702.5 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
+%%        4612.5 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

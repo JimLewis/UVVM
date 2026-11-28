@@ -23,4 +23,4 @@ simulate  spi_vvc_tb  [TestName spi_slave_vvc_to_master_dut]   [generic GC_TESTC
 simulate  spi_vvc_tb  [TestName spi_master_vvc_to_slave_dut]   [generic GC_TESTCASE spi_master_vvc_to_slave_dut]
 simulate  spi_vvc_tb  [TestName spi_slave_dut_to_master_vvc]   [generic GC_TESTCASE spi_slave_dut_to_master_vvc]
 simulate  spi_vvc_tb  [TestName scoreboard_test]               [generic GC_TESTCASE scoreboard_test]
-simulate  spi_vvc_tb  [TestName test_unwanted_activity]        [generic GC_TESTCASE test_unwanted_activity]
+simulate  spi_vvc_tb  [TestName test_unwanted_transaction]     [generic GC_TESTCASE test_unwanted_transaction]

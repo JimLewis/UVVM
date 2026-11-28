@@ -1569,17 +1569,66 @@
 %%        8142.5 ns  Log    PASSED              AXI TB              check_value(bool, true) => OK. Value was true. 'Checking rresp value'
 %%        8142.5 ns  Log    PASSED              AXI TB              check_value(slv, x"000") => OK. Value was x"0000". 'Checking ruser value'
 %% 
+%% 
+%%        8142.5 ns  Log    ID_LOG_HDR          TB seq.             Testing that the channels are released after a timeout
+%% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+%%        8142.5 ns  Log    ID_SEQUENCER        AXI TB              Timeout waiting for AWREADY
+%%        8150.0 ns  Log    PASSED              AXI SLAVE MODEL     check_value(bool, true) => OK. Value was true. 'Checking if the memory address is within the memory size'
+%%        8150.0 ns  Log    PASSED              AXI SLAVE MODEL     check_value(sl, 1) => OK. Value was 1. 'Checking WLAST on the last word'
+%%        8252.5 ns  Alert  ERROR               AXI TB              axi_write(A:x"00000600", (x"AAAAAAAA"))(bool, true) => Failed. Value was false. Expected true. '=> Failed.
+%%:                                                                 Timeout waiting for AWREADY during 10 clock cycles. 'Write with AWREADY held low''
+%%        8262.5 ns  Log    ID_BFM              AXI TB              axi_write(A:x"00000600", (x"AAAAAAAA")) completed. 'Write with AWREADY held low'
+%%        8270.0 ns  Log    PASSED              AXI TB              check_value(sl, 0) => OK. Value was 0. 'Checking that AWVALID is released'
+%%        8270.0 ns  Log    ID_SEQUENCER        AXI TB              Timeout waiting for WREADY
+%%        8280.0 ns  Log    PASSED              AXI SLAVE MODEL     check_value(bool, true) => OK. Value was true. 'Checking if the memory address is within the memory size'
+%%        8280.0 ns  Log    PASSED              AXI SLAVE MODEL     check_value(sl, 1) => OK. Value was 1. 'Checking WLAST on the last word'
+%%        8382.5 ns  Alert  ERROR               AXI TB              axi_write(A:x"00000600", (x"AAAAAAAA"))(bool, true) => Failed. Value was false. Expected true. '=> Failed.
+%%:                                                                 Timeout waiting for WREADY during 10 clock cycles. 'Write with WREADY held low''
+%%        8392.5 ns  Log    ID_BFM              AXI TB              axi_write(A:x"00000600", (x"AAAAAAAA")) completed. 'Write with WREADY held low'
+%%        8400.0 ns  Log    PASSED              AXI TB              check_value(sl, 0) => OK. Value was 0. 'Checking that WVALID is released'
+%%        8400.0 ns  Log    ID_SEQUENCER        AXI TB              Timeout waiting for BVALID
+%%        8410.0 ns  Log    PASSED              AXI SLAVE MODEL     check_value(bool, true) => OK. Value was true. 'Checking if the memory address is within the memory size'
+%%        8410.0 ns  Log    PASSED              AXI SLAVE MODEL     check_value(sl, 1) => OK. Value was 1. 'Checking WLAST on the last word'
+%%        8520.0 ns  Alert  ERROR               AXI TB              axi_write(A:x"00000600", (x"AAAAAAAA"))(bool, true) => Failed. Value was false. Expected true. '=> Failed.
+%%:                                                                 Timeout waiting for BVALID during 10 clock cycles. 'Write with BVALID held low''
+%%        8520.0 ns  Log    ID_BFM              AXI TB              axi_write(A:x"00000600", (x"AAAAAAAA")) completed. 'Write with BVALID held low'
+%%        8530.0 ns  Log    PASSED              AXI TB              check_value(sl, 0) => OK. Value was 0. 'Checking that BREADY is released'
+%%        8530.0 ns  Log    ID_SEQUENCER        AXI TB              Timeout waiting for ARREADY
+%%        8540.0 ns  Log    PASSED              AXI SLAVE MODEL     check_value(bool, true) => OK. Value was true. 'Checking if the memory address is within the memory size'
+%%        8640.0 ns  Alert  ERROR               AXI TB              axi_read(A:x"00000600")(bool, true) => Failed. Value was false. Expected true. '=> Failed. Timeout waiting
+%%:                                                                 for ARREADY during 10 clock cycles. 'Read with ARREADY held low''
+%%        8650.0 ns  Log    PASSED              AXI TB              check_value(slv, x"00") => OK. Value was x"00". 'Checking RID'
+%%        8660.0 ns  Log    PASSED              AXI TB              check_value(slv, x"00") => OK. Value was x"00". 'Checking RID'
+%%        8662.5 ns  Log    ID_BFM              AXI TB              axi_read(A:x"00000600")=> (x"AAAAAAAA", x"00000000"). 'Read with ARREADY held low'
+%%        8670.0 ns  Log    PASSED              AXI TB              check_value(sl, 0) => OK. Value was 0. 'Checking that ARVALID is released'
+%%        8670.0 ns  Log    ID_SEQUENCER        AXI TB              Timeout waiting for RVALID
+%%        8680.0 ns  Log    PASSED              AXI SLAVE MODEL     check_value(bool, true) => OK. Value was true. 'Checking if the memory address is within the memory size'
+%%        8790.0 ns  Alert  ERROR               AXI TB              axi_read(A:x"00000600")(bool, true) => Failed. Value was false. Expected true. '=> Failed. Timeout waiting
+%%:                                                                 for RVALID during 10 clock cycles. 'Read with RVALID held low''
+%%        8790.0 ns  Log    ID_BFM              AXI TB              axi_read(A:x"00000600")=> (x"AAAAAAAA", x"00000000"). 'Read with RVALID held low'
+%%        8800.0 ns  Log    PASSED              AXI TB              check_value(sl, 0) => OK. Value was 0. 'Checking that RREADY is released'
+%%        8800.0 ns  Log    ID_SEQUENCER        AXI TB              Checking that the bus works after the timeouts
+%%        8810.0 ns  Log    PASSED              AXI SLAVE MODEL     check_value(bool, true) => OK. Value was true. 'Checking if the memory address is within the memory size'
+%%        8810.0 ns  Log    PASSED              AXI SLAVE MODEL     check_value(sl, 1) => OK. Value was 1. 'Checking WLAST on the last word'
+%%        8822.5 ns  Log    ID_BFM              AXI TB              axi_write(A:x"00000610", (x"CCCCCCCC")) completed. 'Write after the timeouts'
+%%        8830.0 ns  Log    PASSED              AXI SLAVE MODEL     check_value(bool, true) => OK. Value was true. 'Checking if the memory address is within the memory size'
+%%        8840.0 ns  Log    PASSED              AXI TB              check_value(slv, x"00") => OK. Value was x"00". 'Checking RID'
+%%        8842.5 ns  Log    PASSED              AXI TB              check_value(t_slv_array, x"CCCCCCCC") => OK. Value was x"CCCCCCCC". 'Checking RDATA'
+%%        8842.5 ns  Log    PASSED              AXI TB              check_value(bool, true) => OK. Value was true. 'Checking RRESP'
+%%        8842.5 ns  Log    PASSED              AXI TB              check_value(t_slv_array, x"00") => OK. Value was x"00". 'Checking RUSER '
+%%        8842.5 ns  Log    ID_BFM              AXI TB              axi_check(A:x"00000610")=> OK. 'Check after the timeouts'
+%% 
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%        9142.5 ns  DONE   PASSED  axi_bfm_tb  Passed: 1364  Affirmations Checked: 1364
-%%    Expected      Failures: 0  Errors: 0  Warnings: 0  Passed: 0
+%%        9842.5 ns  DONE   PASSED  axi_bfm_tb  Passed: 1386  Affirmations Checked: 1386
+%%    Expected      Failures: 0  Errors: -5  Warnings: 0  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
-%%    Default       Failures: 0  Errors: 0  Warnings: 0  Passed: 0
+%%    Default       Failures: 0  Errors: 5  Warnings: 0  Passed: 0
 %%    OSVVM         Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %% ============================================================================================================================================================================
 %% 
 %% 
 %% 
-%%        9142.5 ns  Log    ID_LOG_HDR          AXI TB              SIMULATION COMPLETED
+%%        9842.5 ns  Log    ID_LOG_HDR          AXI TB              SIMULATION COMPLETED
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
