@@ -419,6 +419,21 @@ package body string_methods_pkg is
     severity severeness;
   end procedure;
 
+  procedure report_alert_to_simulator(
+    alert_level : t_alert_level
+  ) is
+    constant C_MSG : string := "UVVM " & to_upper(to_string(alert_level)) & " - see the UVVM alert message above";
+  begin
+    if C_REPORT_ALERTS_TO_SIMULATOR then
+      case alert_level is
+        when WARNING | TB_WARNING => report C_MSG severity warning;
+        when ERROR | TB_ERROR     => report C_MSG severity error;
+        when FAILURE | TB_FAILURE => report C_MSG severity failure;
+        when others               => null;
+      end case;
+    end if;
+  end procedure;
+
 --O  function to_upper(
 --O    val : string
 --O  ) return string is

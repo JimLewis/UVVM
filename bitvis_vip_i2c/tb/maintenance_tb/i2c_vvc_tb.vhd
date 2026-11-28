@@ -100,7 +100,7 @@ architecture behav of i2c_vvc_tb is
     max_wait_sda_change             => 10 ms,
     max_wait_sda_change_severity    => failure,
     i2c_bit_time                    => 1100 ns, -- approx. 1 MHz
-    data_hold_time                  => C_UNDEFINED_TIME,
+    data_hold_time                  => 275 ns,  --O to remove warnings  was C_UNDEFINED_TIME,
     i2c_bit_time_severity           => failure,
     acknowledge_severity            => failure,
     slave_mode_address              => "000" & C_I2C_SLAVE_DUT_ADDR_0,
@@ -123,7 +123,7 @@ architecture behav of i2c_vvc_tb is
     max_wait_sda_change             => 10 ms,
     max_wait_sda_change_severity    => failure,
     i2c_bit_time                    => 1100 ns, -- approx. 1 MHz
-    data_hold_time                  => C_UNDEFINED_TIME,
+    data_hold_time                  => 275 ns,  --O to remove warnings  was C_UNDEFINED_TIME,
     i2c_bit_time_severity           => failure,
     acknowledge_severity            => failure,
     slave_mode_address              => "101" & C_I2C_SLAVE_DUT_ADDR_0,
@@ -750,7 +750,7 @@ begin
     ) is
       -- Alert counter array including NO_ALERT (ignored in checks) for easier indexing
       type t_alert_counters_arr is array(t_alert_level) of natural;
-      variable v_expected_alert_counters : t_alert_counters_arr;  
+      variable v_expected_alert_counters : t_alert_counters_arr;
       variable v_rand                    : t_rand;
     begin
       -- Populate local alert counters
@@ -1227,7 +1227,7 @@ begin
     ------------------------------------------------------------------------------------------------------------------------------
     elsif GC_TESTCASE = "test_unwanted_transaction" then
     ------------------------------------------------------------------------------------------------------------------------------
-      shared_i2c_vvc_config(0).unwanted_transaction_checking_enabled := true;  
+      shared_i2c_vvc_config(0).unwanted_transaction_checking_enabled := true;
       shared_i2c_vvc_config(1).unwanted_transaction_checking_enabled := true;
       shared_i2c_vvc_config(4).unwanted_transaction_checking_enabled := false; -- Unwanted transaction errors in other VVCs using common i2c_vvc_if_1 interface
       shared_i2c_vvc_config(5).unwanted_transaction_checking_enabled := false; -- Unwanted transaction errors in other VVCs using common i2c_vvc_if_1 interface
@@ -1249,7 +1249,7 @@ begin
           v_alert_config := (others => NO_ALERT);
         else
           log(ID_SEQUENCER, "Setting unwanted_transaction_severity to different values");
-          v_alert_config := (FAILURE, others => ERROR);  
+          v_alert_config := (FAILURE, others => ERROR);
         end if;
         shared_i2c_vvc_config(0).unwanted_transaction_severity := v_alert_config;
         shared_i2c_vvc_config(1).unwanted_transaction_severity := v_alert_config;
@@ -1359,4 +1359,4 @@ begin
     std.env.stop;
     wait;                               -- to stop completely
   end process p_main;
-end architecture behave;
+end architecture ;

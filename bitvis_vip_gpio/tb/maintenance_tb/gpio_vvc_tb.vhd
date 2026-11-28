@@ -212,7 +212,7 @@ begin
     variable v_data_exp_1024 : std_logic_vector(1023 downto 0);
     variable v_cmd_idx       : natural;
     variable v_alert_config  : t_gpio_unwanted_transaction;
-    
+
     --------------------------------------------------------------------------------------------------
     -- Toggles all the signals in the VVC interface and checks that the expected alerts are generated
     --------------------------------------------------------------------------------------------------
@@ -412,7 +412,7 @@ begin
       v_prev_value := vvc_output;
       v_data_normalised := normalize_and_check(data, v_data_normalised, ALLOW_NARROWER, "data", "vvc_output", C_PROC_CALL & " called with too wide data.");
       log(ID_SEQUENCER_SUB, "Testing pulse on GPIO VVC " & to_string(vvc_instance_idx));
-      
+
       gpio_pulse(GPIO_VVCT, vvc_instance_idx, v_data_normalised, pulse_duration, "Pulsing gpio " & to_string(vvc_instance_idx) & " to 0x" & to_string(data, HEX) & ") for " & to_string(pulse_duration));
       await_value(vvc_output, v_data_normalised, C_AWAIT_TOGGLE_MIN_TIME, C_AWAIT_TOGGLE_MAX_TIME, "Waiting for toggle");
       await_value(vvc_output, v_prev_value, pulse_duration, pulse_duration + 1 ps, "Waiting for return to original value");
@@ -439,8 +439,8 @@ begin
 
     await_uvvm_initialization(VOID);
 
-    set_alert_stop_limit(error, 2);
-    set_alert_stop_limit(TB_WARNING, 5);
+--    set_alert_stop_limit(error, 2);
+--    set_alert_stop_limit(TB_WARNING, 5);
 
     -- Print the configuration to the log
     report_global_ctrl(VOID);
@@ -736,12 +736,12 @@ begin
     -- Repeat the pulse sequence, to verify toggling of all bits, when starting from all 1's.
     pulse_and_verify_gpio(7, gpio_7_output, 7x"55", 20 ns);
     pulse_and_verify_gpio(8, gpio_8_output, x"5555", 40 ns);
-    wait for 10*C_CLK_PERIOD;   
+    wait for 10*C_CLK_PERIOD;
     -- Repeat the second pulse pattern.
     pulse_and_verify_gpio(7, gpio_7_output, x"2A", 20 ns);
     pulse_and_verify_gpio(8, gpio_8_output, x"AAAA", 40 ns);
     wait for 50*C_CLK_PERIOD;
-    
+
 
     ------------------------------------------------------------------------------------------------------------------------------
     log(ID_LOG_HDR, "Testing Unwanted Transaction Detection in VVC", C_SCOPE);

@@ -81,10 +81,10 @@ begin
   -- PROCESS: p_main
   ------------------------------------------------
   p_main : process
-    variable v_data        : std_logic_vector(GC_DATA_WIDTH - 1 downto 0);
-    variable v_cmd_idx     : natural;
-    variable v_result      : bitvis_vip_wishbone.vvc_cmd_pkg.t_vvc_result;
-    variable v_alert_level : t_alert_level;
+    variable v_data         : std_logic_vector(GC_DATA_WIDTH - 1 downto 0);
+    variable v_cmd_idx      : natural;
+    variable v_result       : bitvis_vip_wishbone.vvc_cmd_pkg.t_vvc_result;
+    variable v_alert_config : t_wishbone_unwanted_transaction;
 
     -- DUT ports towards VVC interface
     constant C_NUM_VVC_SIGNALS : natural := 2;
