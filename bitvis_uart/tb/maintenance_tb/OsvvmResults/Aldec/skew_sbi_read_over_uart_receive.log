@@ -167,624 +167,626 @@
 %% 
 %%           0.0 ns  Log    ID_LOG_HDR          TB seq.             Starting simulation of TB for UART using VVCs
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_write(SBI_VVC,1, x"4", x"008"): 'NUM_DATA_BITS = 8'. [9]
+%%         112.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_write(A:x"4", x"008") completed. ' 'NUM_DATA_BITS = 8'  [9]'
 %% 
 %% 
-%%         100.0 ns  Log    ID_LOG_HDR          TB seq.             Skew SBI read over UART receive 
+%%         112.5 ns  Log    ID_LOG_HDR          TB seq.             Skew SBI read over UART receive 
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"81"): 'Set up new data. Now byte # 3'. [9]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"82"): 'Set up new data. Now byte # 4'. [10]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"83"): 'Set up new data. Now byte # 5'. [11]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"84"): 'Set up new data. Now byte # 6'. [12]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"85"): 'Set up new data. Now byte # 7'. [13]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"86"): 'Set up new data. Now byte # 8'. [14]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"87"): 'Set up new data. Now byte # 9'. [15]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"88"): 'Set up new data. Now byte # 10'. [16]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"89"): 'Set up new data. Now byte # 11'. [17]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"8A"): 'Set up new data. Now byte # 12'. [18]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"8B"): 'Set up new data. Now byte # 13'. [19]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"8C"): 'Set up new data. Now byte # 14'. [20]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"8D"): 'Set up new data. Now byte # 15'. [21]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"8E"): 'Set up new data. Now byte # 16'. [22]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"8F"): 'Set up new data. Now byte # 17'. [23]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"90"): 'Set up new data. Now byte # 18'. [24]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"91"): 'Set up new data. Now byte # 19'. [25]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"92"): 'Set up new data. Now byte # 20'. [26]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"93"): 'Set up new data. Now byte # 21'. [27]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"94"): 'Set up new data. Now byte # 22'. [28]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"95"): 'Set up new data. Now byte # 23'. [29]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"96"): 'Set up new data. Now byte # 24'. [30]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"97"): 'Set up new data. Now byte # 25'. [31]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"98"): 'Set up new data. Now byte # 26'. [32]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"99"): 'Set up new data. Now byte # 27'. [33]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"9A"): 'Set up new data. Now byte # 28'. [34]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"9B"): 'Set up new data. Now byte # 29'. [35]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"9C"): 'Set up new data. Now byte # 30'. [36]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"9D"): 'Set up new data. Now byte # 31'. [37]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"9E"): 'Set up new data. Now byte # 32'. [38]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"9F"): 'Set up new data. Now byte # 33'. [39]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A0"): 'Set up new data. Now byte # 34'. [40]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A1"): 'Set up new data. Now byte # 35'. [41]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A2"): 'Set up new data. Now byte # 36'. [42]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A3"): 'Set up new data. Now byte # 37'. [43]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A4"): 'Set up new data. Now byte # 38'. [44]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A5"): 'Set up new data. Now byte # 39'. [45]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A6"): 'Set up new data. Now byte # 40'. [46]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A7"): 'Set up new data. Now byte # 41'. [47]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A8"): 'Set up new data. Now byte # 42'. [48]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A9"): 'Set up new data. Now byte # 43'. [49]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"AA"): 'Set up new data. Now byte # 44'. [50]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"AB"): 'Set up new data. Now byte # 45'. [51]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"AC"): 'Set up new data. Now byte # 46'. [52]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"AD"): 'Set up new data. Now byte # 47'. [53]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"AE"): 'Set up new data. Now byte # 48'. [54]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"AF"): 'Set up new data. Now byte # 49'. [55]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B0"): 'Set up new data. Now byte # 50'. [56]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B1"): 'Set up new data. Now byte # 51'. [57]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B2"): 'Set up new data. Now byte # 52'. [58]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B3"): 'Set up new data. Now byte # 53'. [59]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B4"): 'Set up new data. Now byte # 54'. [60]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B5"): 'Set up new data. Now byte # 55'. [61]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B6"): 'Set up new data. Now byte # 56'. [62]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B7"): 'Set up new data. Now byte # 57'. [63]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B8"): 'Set up new data. Now byte # 58'. [64]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B9"): 'Set up new data. Now byte # 59'. [65]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"BA"): 'Set up new data. Now byte # 60'. [66]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"BB"): 'Set up new data. Now byte # 61'. [67]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"BC"): 'Set up new data. Now byte # 62'. [68]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"BD"): 'Set up new data. Now byte # 63'. [69]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"BE"): 'Set up new data. Now byte # 64'. [70]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"BF"): 'Set up new data. Now byte # 65'. [71]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C0"): 'Set up new data. Now byte # 66'. [72]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C1"): 'Set up new data. Now byte # 67'. [73]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C2"): 'Set up new data. Now byte # 68'. [74]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C3"): 'Set up new data. Now byte # 69'. [75]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C4"): 'Set up new data. Now byte # 70'. [76]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C5"): 'Set up new data. Now byte # 71'. [77]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C6"): 'Set up new data. Now byte # 72'. [78]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C7"): 'Set up new data. Now byte # 73'. [79]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C8"): 'Set up new data. Now byte # 74'. [80]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C9"): 'Set up new data. Now byte # 75'. [81]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"CA"): 'Set up new data. Now byte # 76'. [82]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"CB"): 'Set up new data. Now byte # 77'. [83]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"CC"): 'Set up new data. Now byte # 78'. [84]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"CD"): 'Set up new data. Now byte # 79'. [85]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"CE"): 'Set up new data. Now byte # 80'. [86]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"CF"): 'Set up new data. Now byte # 81'. [87]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D0"): 'Set up new data. Now byte # 82'. [88]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D1"): 'Set up new data. Now byte # 83'. [89]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D2"): 'Set up new data. Now byte # 84'. [90]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D3"): 'Set up new data. Now byte # 85'. [91]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D4"): 'Set up new data. Now byte # 86'. [92]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D5"): 'Set up new data. Now byte # 87'. [93]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D6"): 'Set up new data. Now byte # 88'. [94]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D7"): 'Set up new data. Now byte # 89'. [95]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D8"): 'Set up new data. Now byte # 90'. [96]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D9"): 'Set up new data. Now byte # 91'. [97]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"DA"): 'Set up new data. Now byte # 92'. [98]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"DB"): 'Set up new data. Now byte # 93'. [99]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"DC"): 'Set up new data. Now byte # 94'. [100]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"DD"): 'Set up new data. Now byte # 95'. [101]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"DE"): 'Set up new data. Now byte # 96'. [102]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"DF"): 'Set up new data. Now byte # 97'. [103]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"E0"): 'Set up new data. Now byte # 98'. [104]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"E1"): 'Set up new data. Now byte # 99'. [105]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"E2"): 'Set up new data. Now byte # 100'. [106]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"E3"): 'Set up new data. Now byte # 101'. [107]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"E4"): 'Set up new data. Now byte # 102'. [108]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"E5"): 'Set up new data. Now byte # 103'. [109]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"E6"): 'Set up new data. Now byte # 104'. [110]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1260000 ps): 'Inserting delay in SBI VVC to wait for first byte to complete'. [111]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [112]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [113]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"81"): 'Reading data number 1'. [114]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [115]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [116]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"82"): 'Reading data number 2'. [117]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [118]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [119]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"83"): 'Reading data number 3'. [120]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [121]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [122]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"84"): 'Reading data number 4'. [123]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [124]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [125]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"85"): 'Reading data number 5'. [126]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [127]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [128]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"86"): 'Reading data number 6'. [129]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [130]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [131]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"87"): 'Reading data number 7'. [132]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [133]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [134]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"88"): 'Reading data number 8'. [135]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [136]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [137]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"89"): 'Reading data number 9'. [138]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [139]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [140]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"8A"): 'Reading data number 10'. [141]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [142]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [143]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"8B"): 'Reading data number 11'. [144]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [145]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [146]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"8C"): 'Reading data number 12'. [147]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [148]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [149]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"8D"): 'Reading data number 13'. [150]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [151]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [152]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"8E"): 'Reading data number 14'. [153]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [154]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [155]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"8F"): 'Reading data number 15'. [156]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [157]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [158]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"90"): 'Reading data number 16'. [159]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [160]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [161]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"91"): 'Reading data number 17'. [162]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [163]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [164]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"92"): 'Reading data number 18'. [165]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [166]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [167]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"93"): 'Reading data number 19'. [168]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [169]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [170]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"94"): 'Reading data number 20'. [171]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [172]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [173]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"95"): 'Reading data number 21'. [174]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [175]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [176]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"96"): 'Reading data number 22'. [177]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [178]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [179]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"97"): 'Reading data number 23'. [180]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [181]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [182]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"98"): 'Reading data number 24'. [183]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [184]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [185]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"99"): 'Reading data number 25'. [186]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [187]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [188]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"9A"): 'Reading data number 26'. [189]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [190]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [191]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"9B"): 'Reading data number 27'. [192]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [193]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [194]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"9C"): 'Reading data number 28'. [195]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [196]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [197]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"9D"): 'Reading data number 29'. [198]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [199]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [200]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"9E"): 'Reading data number 30'. [201]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [202]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [203]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"9F"): 'Reading data number 31'. [204]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [205]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [206]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"A0"): 'Reading data number 32'. [207]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [208]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [209]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"A1"): 'Reading data number 33'. [210]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [211]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [212]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"A2"): 'Reading data number 34'. [213]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [214]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [215]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"A3"): 'Reading data number 35'. [216]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [217]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [218]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"A4"): 'Reading data number 36'. [219]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [220]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [221]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"A5"): 'Reading data number 37'. [222]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [223]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [224]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"A6"): 'Reading data number 38'. [225]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [226]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [227]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"A7"): 'Reading data number 39'. [228]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [229]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [230]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"A8"): 'Reading data number 40'. [231]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [232]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [233]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"A9"): 'Reading data number 41'. [234]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [235]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [236]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"AA"): 'Reading data number 42'. [237]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [238]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [239]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"AB"): 'Reading data number 43'. [240]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [241]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [242]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"AC"): 'Reading data number 44'. [243]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [244]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [245]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"AD"): 'Reading data number 45'. [246]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [247]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [248]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"AE"): 'Reading data number 46'. [249]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [250]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [251]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"AF"): 'Reading data number 47'. [252]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [253]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [254]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"B0"): 'Reading data number 48'. [255]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [256]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [257]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"B1"): 'Reading data number 49'. [258]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [259]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [260]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"B2"): 'Reading data number 50'. [261]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [262]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [263]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"B3"): 'Reading data number 51'. [264]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [265]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [266]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"B4"): 'Reading data number 52'. [267]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [268]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [269]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"B5"): 'Reading data number 53'. [270]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [271]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [272]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"B6"): 'Reading data number 54'. [273]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [274]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [275]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"B7"): 'Reading data number 55'. [276]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [277]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [278]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"B8"): 'Reading data number 56'. [279]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [280]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [281]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"B9"): 'Reading data number 57'. [282]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [283]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [284]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"BA"): 'Reading data number 58'. [285]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [286]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [287]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"BB"): 'Reading data number 59'. [288]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [289]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [290]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"BC"): 'Reading data number 60'. [291]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [292]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [293]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"BD"): 'Reading data number 61'. [294]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [295]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [296]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"BE"): 'Reading data number 62'. [297]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [298]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [299]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"BF"): 'Reading data number 63'. [300]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [301]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [302]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"C0"): 'Reading data number 64'. [303]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [304]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [305]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"C1"): 'Reading data number 65'. [306]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [307]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [308]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"C2"): 'Reading data number 66'. [309]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [310]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [311]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"C3"): 'Reading data number 67'. [312]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [313]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [314]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"C4"): 'Reading data number 68'. [315]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [316]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [317]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"C5"): 'Reading data number 69'. [318]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [319]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [320]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"C6"): 'Reading data number 70'. [321]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [322]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [323]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"C7"): 'Reading data number 71'. [324]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [325]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [326]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"C8"): 'Reading data number 72'. [327]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [328]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [329]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"C9"): 'Reading data number 73'. [330]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [331]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [332]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"CA"): 'Reading data number 74'. [333]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [334]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [335]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"CB"): 'Reading data number 75'. [336]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [337]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [338]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"CC"): 'Reading data number 76'. [339]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [340]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [341]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"CD"): 'Reading data number 77'. [342]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [343]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [344]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"CE"): 'Reading data number 78'. [345]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [346]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [347]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"CF"): 'Reading data number 79'. [348]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [349]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [350]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"D0"): 'Reading data number 80'. [351]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [352]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [353]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"D1"): 'Reading data number 81'. [354]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [355]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [356]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"D2"): 'Reading data number 82'. [357]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [358]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [359]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"D3"): 'Reading data number 83'. [360]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [361]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [362]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"D4"): 'Reading data number 84'. [363]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [364]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [365]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"D5"): 'Reading data number 85'. [366]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [367]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [368]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"D6"): 'Reading data number 86'. [369]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [370]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [371]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"D7"): 'Reading data number 87'. [372]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [373]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [374]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"D8"): 'Reading data number 88'. [375]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [376]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [377]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"D9"): 'Reading data number 89'. [378]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [379]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [380]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"DA"): 'Reading data number 90'. [381]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [382]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [383]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"DB"): 'Reading data number 91'. [384]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [385]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [386]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"DC"): 'Reading data number 92'. [387]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [388]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [389]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"DD"): 'Reading data number 93'. [390]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [391]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [392]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"DE"): 'Reading data number 94'. [393]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [394]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [395]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"DF"): 'Reading data number 95'. [396]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [397]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [398]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"E0"): 'Reading data number 96'. [399]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [400]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [401]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"E1"): 'Reading data number 97'. [402]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [403]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [404]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"E2"): 'Reading data number 98'. [405]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [406]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [407]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"E3"): 'Reading data number 99'. [408]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [409]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [410]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"E4"): 'Reading data number 100'. [411]
-%%        1860.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"81") completed. ' 'Set up new data. Now byte # 3'  [9]'
-%%        3142.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"81")=> OK, read data = x"81". ' 'Reading data number 1'  [114]'
-%%        3620.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"82") completed. ' 'Set up new data. Now byte # 4'  [10]'
-%%        4922.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"82")=> OK, read data = x"82". ' 'Reading data number 2'  [117]'
-%%        5380.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"83") completed. ' 'Set up new data. Now byte # 5'  [11]'
-%%        6702.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"83")=> OK, read data = x"83". ' 'Reading data number 3'  [120]'
-%%        7140.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"84") completed. ' 'Set up new data. Now byte # 6'  [12]'
-%%        8482.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"84")=> OK, read data = x"84". ' 'Reading data number 4'  [123]'
-%%        8900.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"85") completed. ' 'Set up new data. Now byte # 7'  [13]'
-%%       10262.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"85")=> OK, read data = x"85". ' 'Reading data number 5'  [126]'
-%%       10660.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"86") completed. ' 'Set up new data. Now byte # 8'  [14]'
-%%       12042.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"86")=> OK, read data = x"86". ' 'Reading data number 6'  [129]'
-%%       12420.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"87") completed. ' 'Set up new data. Now byte # 9'  [15]'
-%%       13822.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"87")=> OK, read data = x"87". ' 'Reading data number 7'  [132]'
-%%       14180.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"88") completed. ' 'Set up new data. Now byte # 10'  [16]'
-%%       15602.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"88")=> OK, read data = x"88". ' 'Reading data number 8'  [135]'
-%%       15940.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"89") completed. ' 'Set up new data. Now byte # 11'  [17]'
-%%       17382.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"89")=> OK, read data = x"89". ' 'Reading data number 9'  [138]'
-%%       17700.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"8A") completed. ' 'Set up new data. Now byte # 12'  [18]'
-%%       19162.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"8A")=> OK, read data = x"8A". ' 'Reading data number 10'  [141]'
-%%       19460.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"8B") completed. ' 'Set up new data. Now byte # 13'  [19]'
-%%       20942.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"8B")=> OK, read data = x"8B". ' 'Reading data number 11'  [144]'
-%%       21220.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"8C") completed. ' 'Set up new data. Now byte # 14'  [20]'
-%%       22722.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"8C")=> OK, read data = x"8C". ' 'Reading data number 12'  [147]'
-%%       22980.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"8D") completed. ' 'Set up new data. Now byte # 15'  [21]'
-%%       24502.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"8D")=> OK, read data = x"8D". ' 'Reading data number 13'  [150]'
-%%       24740.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"8E") completed. ' 'Set up new data. Now byte # 16'  [22]'
-%%       26282.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"8E")=> OK, read data = x"8E". ' 'Reading data number 14'  [153]'
-%%       26500.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"8F") completed. ' 'Set up new data. Now byte # 17'  [23]'
-%%       28062.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"8F")=> OK, read data = x"8F". ' 'Reading data number 15'  [156]'
-%%       28260.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"90") completed. ' 'Set up new data. Now byte # 18'  [24]'
-%%       29842.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"90")=> OK, read data = x"90". ' 'Reading data number 16'  [159]'
-%%       30020.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"91") completed. ' 'Set up new data. Now byte # 19'  [25]'
-%%       31622.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"91")=> OK, read data = x"91". ' 'Reading data number 17'  [162]'
-%%       31780.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"92") completed. ' 'Set up new data. Now byte # 20'  [26]'
-%%       33402.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"92")=> OK, read data = x"92". ' 'Reading data number 18'  [165]'
-%%       33540.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"93") completed. ' 'Set up new data. Now byte # 21'  [27]'
-%%       35182.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"93")=> OK, read data = x"93". ' 'Reading data number 19'  [168]'
-%%       35300.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"94") completed. ' 'Set up new data. Now byte # 22'  [28]'
-%%       36962.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"94")=> OK, read data = x"94". ' 'Reading data number 20'  [171]'
-%%       37060.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"95") completed. ' 'Set up new data. Now byte # 23'  [29]'
-%%       38742.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"95")=> OK, read data = x"95". ' 'Reading data number 21'  [174]'
-%%       38820.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"96") completed. ' 'Set up new data. Now byte # 24'  [30]'
-%%       40522.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"96")=> OK, read data = x"96". ' 'Reading data number 22'  [177]'
-%%       40580.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"97") completed. ' 'Set up new data. Now byte # 25'  [31]'
-%%       42302.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"97")=> OK, read data = x"97". ' 'Reading data number 23'  [180]'
-%%       42340.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"98") completed. ' 'Set up new data. Now byte # 26'  [32]'
-%%       44082.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"98")=> OK, read data = x"98". ' 'Reading data number 24'  [183]'
-%%       44100.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"99") completed. ' 'Set up new data. Now byte # 27'  [33]'
-%%       45860.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"9A") completed. ' 'Set up new data. Now byte # 28'  [34]'
-%%       45862.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"99")=> OK, read data = x"99". ' 'Reading data number 25'  [186]'
-%%       47620.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"9B") completed. ' 'Set up new data. Now byte # 29'  [35]'
-%%       47642.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"9A")=> OK, read data = x"9A". ' 'Reading data number 26'  [189]'
-%%       49380.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"9C") completed. ' 'Set up new data. Now byte # 30'  [36]'
-%%       49422.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"9B")=> OK, read data = x"9B". ' 'Reading data number 27'  [192]'
-%%       51140.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"9D") completed. ' 'Set up new data. Now byte # 31'  [37]'
-%%       51202.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"9C")=> OK, read data = x"9C". ' 'Reading data number 28'  [195]'
-%%       52900.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"9E") completed. ' 'Set up new data. Now byte # 32'  [38]'
-%%       52982.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"9D")=> OK, read data = x"9D". ' 'Reading data number 29'  [198]'
-%%       54660.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"9F") completed. ' 'Set up new data. Now byte # 33'  [39]'
-%%       54762.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"9E")=> OK, read data = x"9E". ' 'Reading data number 30'  [201]'
-%%       56420.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A0") completed. ' 'Set up new data. Now byte # 34'  [40]'
-%%       56542.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"9F")=> OK, read data = x"9F". ' 'Reading data number 31'  [204]'
-%%       58180.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A1") completed. ' 'Set up new data. Now byte # 35'  [41]'
-%%       58322.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"A0")=> OK, read data = x"A0". ' 'Reading data number 32'  [207]'
-%%       59940.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A2") completed. ' 'Set up new data. Now byte # 36'  [42]'
-%%       60102.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"A1")=> OK, read data = x"A1". ' 'Reading data number 33'  [210]'
-%%       61700.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A3") completed. ' 'Set up new data. Now byte # 37'  [43]'
-%%       61882.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"A2")=> OK, read data = x"A2". ' 'Reading data number 34'  [213]'
-%%       63460.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A4") completed. ' 'Set up new data. Now byte # 38'  [44]'
-%%       63662.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"A3")=> OK, read data = x"A3". ' 'Reading data number 35'  [216]'
-%%       65220.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A5") completed. ' 'Set up new data. Now byte # 39'  [45]'
-%%       65442.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"A4")=> OK, read data = x"A4". ' 'Reading data number 36'  [219]'
-%%       66980.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A6") completed. ' 'Set up new data. Now byte # 40'  [46]'
-%%       67222.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"A5")=> OK, read data = x"A5". ' 'Reading data number 37'  [222]'
-%%       68740.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A7") completed. ' 'Set up new data. Now byte # 41'  [47]'
-%%       69002.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"A6")=> OK, read data = x"A6". ' 'Reading data number 38'  [225]'
-%%       70500.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A8") completed. ' 'Set up new data. Now byte # 42'  [48]'
-%%       70782.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"A7")=> OK, read data = x"A7". ' 'Reading data number 39'  [228]'
-%%       72260.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A9") completed. ' 'Set up new data. Now byte # 43'  [49]'
-%%       72562.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"A8")=> OK, read data = x"A8". ' 'Reading data number 40'  [231]'
-%%       74020.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"AA") completed. ' 'Set up new data. Now byte # 44'  [50]'
-%%       74342.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"A9")=> OK, read data = x"A9". ' 'Reading data number 41'  [234]'
-%%       75780.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"AB") completed. ' 'Set up new data. Now byte # 45'  [51]'
-%%       76122.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"AA")=> OK, read data = x"AA". ' 'Reading data number 42'  [237]'
-%%       77540.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"AC") completed. ' 'Set up new data. Now byte # 46'  [52]'
-%%       77902.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"AB")=> OK, read data = x"AB". ' 'Reading data number 43'  [240]'
-%%       79300.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"AD") completed. ' 'Set up new data. Now byte # 47'  [53]'
-%%       79682.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"AC")=> OK, read data = x"AC". ' 'Reading data number 44'  [243]'
-%%       81060.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"AE") completed. ' 'Set up new data. Now byte # 48'  [54]'
-%%       81462.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"AD")=> OK, read data = x"AD". ' 'Reading data number 45'  [246]'
-%%       82820.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"AF") completed. ' 'Set up new data. Now byte # 49'  [55]'
-%%       83242.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"AE")=> OK, read data = x"AE". ' 'Reading data number 46'  [249]'
-%%       84580.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B0") completed. ' 'Set up new data. Now byte # 50'  [56]'
-%%       85022.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"AF")=> OK, read data = x"AF". ' 'Reading data number 47'  [252]'
-%%       86340.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B1") completed. ' 'Set up new data. Now byte # 51'  [57]'
-%%       86802.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"B0")=> OK, read data = x"B0". ' 'Reading data number 48'  [255]'
-%%       88100.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B2") completed. ' 'Set up new data. Now byte # 52'  [58]'
-%%       88582.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"B1")=> OK, read data = x"B1". ' 'Reading data number 49'  [258]'
-%%       89860.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B3") completed. ' 'Set up new data. Now byte # 53'  [59]'
-%%       90362.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"B2")=> OK, read data = x"B2". ' 'Reading data number 50'  [261]'
-%%       91620.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B4") completed. ' 'Set up new data. Now byte # 54'  [60]'
-%%       92142.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"B3")=> OK, read data = x"B3". ' 'Reading data number 51'  [264]'
-%%       93380.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B5") completed. ' 'Set up new data. Now byte # 55'  [61]'
-%%       93922.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"B4")=> OK, read data = x"B4". ' 'Reading data number 52'  [267]'
-%%       95140.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B6") completed. ' 'Set up new data. Now byte # 56'  [62]'
-%%       95702.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"B5")=> OK, read data = x"B5". ' 'Reading data number 53'  [270]'
-%%       96900.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B7") completed. ' 'Set up new data. Now byte # 57'  [63]'
-%%       97482.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"B6")=> OK, read data = x"B6". ' 'Reading data number 54'  [273]'
-%%       98660.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B8") completed. ' 'Set up new data. Now byte # 58'  [64]'
-%%       99262.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"B7")=> OK, read data = x"B7". ' 'Reading data number 55'  [276]'
-%%      100420.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B9") completed. ' 'Set up new data. Now byte # 59'  [65]'
-%%      101042.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"B8")=> OK, read data = x"B8". ' 'Reading data number 56'  [279]'
-%%      102180.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"BA") completed. ' 'Set up new data. Now byte # 60'  [66]'
-%%      102822.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"B9")=> OK, read data = x"B9". ' 'Reading data number 57'  [282]'
-%%      103940.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"BB") completed. ' 'Set up new data. Now byte # 61'  [67]'
-%%      104602.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"BA")=> OK, read data = x"BA". ' 'Reading data number 58'  [285]'
-%%      105700.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"BC") completed. ' 'Set up new data. Now byte # 62'  [68]'
-%%      106382.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"BB")=> OK, read data = x"BB". ' 'Reading data number 59'  [288]'
-%%      107460.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"BD") completed. ' 'Set up new data. Now byte # 63'  [69]'
-%%      108162.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"BC")=> OK, read data = x"BC". ' 'Reading data number 60'  [291]'
-%%      109220.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"BE") completed. ' 'Set up new data. Now byte # 64'  [70]'
-%%      109942.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"BD")=> OK, read data = x"BD". ' 'Reading data number 61'  [294]'
-%%      110980.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"BF") completed. ' 'Set up new data. Now byte # 65'  [71]'
-%%      111722.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"BE")=> OK, read data = x"BE". ' 'Reading data number 62'  [297]'
-%%      112740.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C0") completed. ' 'Set up new data. Now byte # 66'  [72]'
-%%      113502.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"BF")=> OK, read data = x"BF". ' 'Reading data number 63'  [300]'
-%%      114500.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C1") completed. ' 'Set up new data. Now byte # 67'  [73]'
-%%      115282.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"C0")=> OK, read data = x"C0". ' 'Reading data number 64'  [303]'
-%%      116260.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C2") completed. ' 'Set up new data. Now byte # 68'  [74]'
-%%      117062.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"C1")=> OK, read data = x"C1". ' 'Reading data number 65'  [306]'
-%%      118020.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C3") completed. ' 'Set up new data. Now byte # 69'  [75]'
-%%      118842.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"C2")=> OK, read data = x"C2". ' 'Reading data number 66'  [309]'
-%%      119780.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C4") completed. ' 'Set up new data. Now byte # 70'  [76]'
-%%      120622.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"C3")=> OK, read data = x"C3". ' 'Reading data number 67'  [312]'
-%%      121540.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C5") completed. ' 'Set up new data. Now byte # 71'  [77]'
-%%      122402.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"C4")=> OK, read data = x"C4". ' 'Reading data number 68'  [315]'
-%%      123300.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C6") completed. ' 'Set up new data. Now byte # 72'  [78]'
-%%      124182.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"C5")=> OK, read data = x"C5". ' 'Reading data number 69'  [318]'
-%%      125060.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C7") completed. ' 'Set up new data. Now byte # 73'  [79]'
-%%      125962.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"C6")=> OK, read data = x"C6". ' 'Reading data number 70'  [321]'
-%%      126820.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C8") completed. ' 'Set up new data. Now byte # 74'  [80]'
-%%      127742.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"C7")=> OK, read data = x"C7". ' 'Reading data number 71'  [324]'
-%%      128580.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C9") completed. ' 'Set up new data. Now byte # 75'  [81]'
-%%      129522.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"C8")=> OK, read data = x"C8". ' 'Reading data number 72'  [327]'
-%%      130340.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"CA") completed. ' 'Set up new data. Now byte # 76'  [82]'
-%%      131302.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"C9")=> OK, read data = x"C9". ' 'Reading data number 73'  [330]'
-%%      132100.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"CB") completed. ' 'Set up new data. Now byte # 77'  [83]'
-%%      133082.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"CA")=> OK, read data = x"CA". ' 'Reading data number 74'  [333]'
-%%      133860.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"CC") completed. ' 'Set up new data. Now byte # 78'  [84]'
-%%      134862.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"CB")=> OK, read data = x"CB". ' 'Reading data number 75'  [336]'
-%%      135620.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"CD") completed. ' 'Set up new data. Now byte # 79'  [85]'
-%%      136642.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"CC")=> OK, read data = x"CC". ' 'Reading data number 76'  [339]'
-%%      137380.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"CE") completed. ' 'Set up new data. Now byte # 80'  [86]'
-%%      138422.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"CD")=> OK, read data = x"CD". ' 'Reading data number 77'  [342]'
-%%      139140.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"CF") completed. ' 'Set up new data. Now byte # 81'  [87]'
-%%      140202.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"CE")=> OK, read data = x"CE". ' 'Reading data number 78'  [345]'
-%%      140900.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D0") completed. ' 'Set up new data. Now byte # 82'  [88]'
-%%      141982.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"CF")=> OK, read data = x"CF". ' 'Reading data number 79'  [348]'
-%%      142660.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D1") completed. ' 'Set up new data. Now byte # 83'  [89]'
-%%      143762.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"D0")=> OK, read data = x"D0". ' 'Reading data number 80'  [351]'
-%%      144420.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D2") completed. ' 'Set up new data. Now byte # 84'  [90]'
-%%      145542.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"D1")=> OK, read data = x"D1". ' 'Reading data number 81'  [354]'
-%%      146180.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D3") completed. ' 'Set up new data. Now byte # 85'  [91]'
-%%      147322.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"D2")=> OK, read data = x"D2". ' 'Reading data number 82'  [357]'
-%%      147940.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D4") completed. ' 'Set up new data. Now byte # 86'  [92]'
-%%      149102.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"D3")=> OK, read data = x"D3". ' 'Reading data number 83'  [360]'
-%%      149700.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D5") completed. ' 'Set up new data. Now byte # 87'  [93]'
-%%      150882.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"D4")=> OK, read data = x"D4". ' 'Reading data number 84'  [363]'
-%%      151460.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D6") completed. ' 'Set up new data. Now byte # 88'  [94]'
-%%      152662.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"D5")=> OK, read data = x"D5". ' 'Reading data number 85'  [366]'
-%%      153220.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D7") completed. ' 'Set up new data. Now byte # 89'  [95]'
-%%      154442.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"D6")=> OK, read data = x"D6". ' 'Reading data number 86'  [369]'
-%%      154980.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D8") completed. ' 'Set up new data. Now byte # 90'  [96]'
-%%      156222.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"D7")=> OK, read data = x"D7". ' 'Reading data number 87'  [372]'
-%%      156740.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D9") completed. ' 'Set up new data. Now byte # 91'  [97]'
-%%      158002.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"D8")=> OK, read data = x"D8". ' 'Reading data number 88'  [375]'
-%%      158500.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"DA") completed. ' 'Set up new data. Now byte # 92'  [98]'
-%%      159782.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"D9")=> OK, read data = x"D9". ' 'Reading data number 89'  [378]'
-%%      160260.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"DB") completed. ' 'Set up new data. Now byte # 93'  [99]'
-%%      161562.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"DA")=> OK, read data = x"DA". ' 'Reading data number 90'  [381]'
-%%      162020.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"DC") completed. ' 'Set up new data. Now byte # 94'  [100]'
-%%      163342.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"DB")=> OK, read data = x"DB". ' 'Reading data number 91'  [384]'
-%%      163780.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"DD") completed. ' 'Set up new data. Now byte # 95'  [101]'
-%%      165122.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"DC")=> OK, read data = x"DC". ' 'Reading data number 92'  [387]'
-%%      165540.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"DE") completed. ' 'Set up new data. Now byte # 96'  [102]'
-%%      166902.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"DD")=> OK, read data = x"DD". ' 'Reading data number 93'  [390]'
-%%      167300.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"DF") completed. ' 'Set up new data. Now byte # 97'  [103]'
-%%      168682.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"DE")=> OK, read data = x"DE". ' 'Reading data number 94'  [393]'
-%%      169060.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"E0") completed. ' 'Set up new data. Now byte # 98'  [104]'
-%%      170462.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"DF")=> OK, read data = x"DF". ' 'Reading data number 95'  [396]'
-%%      170820.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"E1") completed. ' 'Set up new data. Now byte # 99'  [105]'
-%%      172242.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"E0")=> OK, read data = x"E0". ' 'Reading data number 96'  [399]'
-%%      172580.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"E2") completed. ' 'Set up new data. Now byte # 100'  [106]'
-%%      174022.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"E1")=> OK, read data = x"E1". ' 'Reading data number 97'  [402]'
-%%      174340.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"E3") completed. ' 'Set up new data. Now byte # 101'  [107]'
-%%      175802.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"E2")=> OK, read data = x"E2". ' 'Reading data number 98'  [405]'
-%%      176100.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"E4") completed. ' 'Set up new data. Now byte # 102'  [108]'
-%%      177582.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"E3")=> OK, read data = x"E3". ' 'Reading data number 99'  [408]'
-%%      177860.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"E5") completed. ' 'Set up new data. Now byte # 103'  [109]'
-%%      179362.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"E4")=> OK, read data = x"E4". ' 'Reading data number 100'  [411]'
-%%      179620.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"E6") completed. ' 'Set up new data. Now byte # 104'  [110]'
-%%      179670.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"E5"): 'Reading data number 101'. [413]
-%%      179670.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"E6"): 'Reading data number 102'. [414]
-%%      179682.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"E5")=> OK, read data = x"E5". ' 'Reading data number 101'  [413]'
-%%      179692.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"E6")=> OK, read data = x"E6". ' 'Reading data number 102'  [414]'
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"81"): 'Set up new data. Now byte # 3'. [11]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"82"): 'Set up new data. Now byte # 4'. [12]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"83"): 'Set up new data. Now byte # 5'. [13]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"84"): 'Set up new data. Now byte # 6'. [14]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"85"): 'Set up new data. Now byte # 7'. [15]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"86"): 'Set up new data. Now byte # 8'. [16]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"87"): 'Set up new data. Now byte # 9'. [17]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"88"): 'Set up new data. Now byte # 10'. [18]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"89"): 'Set up new data. Now byte # 11'. [19]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"8A"): 'Set up new data. Now byte # 12'. [20]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"8B"): 'Set up new data. Now byte # 13'. [21]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"8C"): 'Set up new data. Now byte # 14'. [22]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"8D"): 'Set up new data. Now byte # 15'. [23]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"8E"): 'Set up new data. Now byte # 16'. [24]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"8F"): 'Set up new data. Now byte # 17'. [25]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"90"): 'Set up new data. Now byte # 18'. [26]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"91"): 'Set up new data. Now byte # 19'. [27]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"92"): 'Set up new data. Now byte # 20'. [28]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"93"): 'Set up new data. Now byte # 21'. [29]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"94"): 'Set up new data. Now byte # 22'. [30]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"95"): 'Set up new data. Now byte # 23'. [31]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"96"): 'Set up new data. Now byte # 24'. [32]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"97"): 'Set up new data. Now byte # 25'. [33]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"98"): 'Set up new data. Now byte # 26'. [34]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"99"): 'Set up new data. Now byte # 27'. [35]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"9A"): 'Set up new data. Now byte # 28'. [36]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"9B"): 'Set up new data. Now byte # 29'. [37]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"9C"): 'Set up new data. Now byte # 30'. [38]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"9D"): 'Set up new data. Now byte # 31'. [39]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"9E"): 'Set up new data. Now byte # 32'. [40]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"9F"): 'Set up new data. Now byte # 33'. [41]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A0"): 'Set up new data. Now byte # 34'. [42]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A1"): 'Set up new data. Now byte # 35'. [43]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A2"): 'Set up new data. Now byte # 36'. [44]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A3"): 'Set up new data. Now byte # 37'. [45]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A4"): 'Set up new data. Now byte # 38'. [46]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A5"): 'Set up new data. Now byte # 39'. [47]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A6"): 'Set up new data. Now byte # 40'. [48]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A7"): 'Set up new data. Now byte # 41'. [49]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A8"): 'Set up new data. Now byte # 42'. [50]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A9"): 'Set up new data. Now byte # 43'. [51]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"AA"): 'Set up new data. Now byte # 44'. [52]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"AB"): 'Set up new data. Now byte # 45'. [53]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"AC"): 'Set up new data. Now byte # 46'. [54]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"AD"): 'Set up new data. Now byte # 47'. [55]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"AE"): 'Set up new data. Now byte # 48'. [56]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"AF"): 'Set up new data. Now byte # 49'. [57]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B0"): 'Set up new data. Now byte # 50'. [58]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B1"): 'Set up new data. Now byte # 51'. [59]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B2"): 'Set up new data. Now byte # 52'. [60]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B3"): 'Set up new data. Now byte # 53'. [61]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B4"): 'Set up new data. Now byte # 54'. [62]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B5"): 'Set up new data. Now byte # 55'. [63]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B6"): 'Set up new data. Now byte # 56'. [64]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B7"): 'Set up new data. Now byte # 57'. [65]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B8"): 'Set up new data. Now byte # 58'. [66]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"B9"): 'Set up new data. Now byte # 59'. [67]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"BA"): 'Set up new data. Now byte # 60'. [68]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"BB"): 'Set up new data. Now byte # 61'. [69]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"BC"): 'Set up new data. Now byte # 62'. [70]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"BD"): 'Set up new data. Now byte # 63'. [71]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"BE"): 'Set up new data. Now byte # 64'. [72]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"BF"): 'Set up new data. Now byte # 65'. [73]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C0"): 'Set up new data. Now byte # 66'. [74]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C1"): 'Set up new data. Now byte # 67'. [75]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C2"): 'Set up new data. Now byte # 68'. [76]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C3"): 'Set up new data. Now byte # 69'. [77]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C4"): 'Set up new data. Now byte # 70'. [78]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C5"): 'Set up new data. Now byte # 71'. [79]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C6"): 'Set up new data. Now byte # 72'. [80]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C7"): 'Set up new data. Now byte # 73'. [81]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C8"): 'Set up new data. Now byte # 74'. [82]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"C9"): 'Set up new data. Now byte # 75'. [83]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"CA"): 'Set up new data. Now byte # 76'. [84]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"CB"): 'Set up new data. Now byte # 77'. [85]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"CC"): 'Set up new data. Now byte # 78'. [86]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"CD"): 'Set up new data. Now byte # 79'. [87]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"CE"): 'Set up new data. Now byte # 80'. [88]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"CF"): 'Set up new data. Now byte # 81'. [89]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D0"): 'Set up new data. Now byte # 82'. [90]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D1"): 'Set up new data. Now byte # 83'. [91]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D2"): 'Set up new data. Now byte # 84'. [92]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D3"): 'Set up new data. Now byte # 85'. [93]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D4"): 'Set up new data. Now byte # 86'. [94]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D5"): 'Set up new data. Now byte # 87'. [95]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D6"): 'Set up new data. Now byte # 88'. [96]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D7"): 'Set up new data. Now byte # 89'. [97]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D8"): 'Set up new data. Now byte # 90'. [98]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"D9"): 'Set up new data. Now byte # 91'. [99]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"DA"): 'Set up new data. Now byte # 92'. [100]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"DB"): 'Set up new data. Now byte # 93'. [101]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"DC"): 'Set up new data. Now byte # 94'. [102]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"DD"): 'Set up new data. Now byte # 95'. [103]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"DE"): 'Set up new data. Now byte # 96'. [104]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"DF"): 'Set up new data. Now byte # 97'. [105]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"E0"): 'Set up new data. Now byte # 98'. [106]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"E1"): 'Set up new data. Now byte # 99'. [107]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"E2"): 'Set up new data. Now byte # 100'. [108]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"E3"): 'Set up new data. Now byte # 101'. [109]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"E4"): 'Set up new data. Now byte # 102'. [110]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"E5"): 'Set up new data. Now byte # 103'. [111]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"E6"): 'Set up new data. Now byte # 104'. [112]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1260000 ps): 'Inserting delay in SBI VVC to wait for first byte to complete'. [113]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [114]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [115]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"081"): 'Reading data number 1'. [116]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [117]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [118]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"082"): 'Reading data number 2'. [119]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [120]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [121]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"083"): 'Reading data number 3'. [122]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [123]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [124]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"084"): 'Reading data number 4'. [125]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [126]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [127]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"085"): 'Reading data number 5'. [128]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [129]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [130]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"086"): 'Reading data number 6'. [131]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [132]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [133]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"087"): 'Reading data number 7'. [134]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [135]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [136]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"088"): 'Reading data number 8'. [137]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [138]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [139]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"089"): 'Reading data number 9'. [140]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [141]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [142]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"08A"): 'Reading data number 10'. [143]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [144]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [145]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"08B"): 'Reading data number 11'. [146]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [147]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [148]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"08C"): 'Reading data number 12'. [149]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [150]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [151]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"08D"): 'Reading data number 13'. [152]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [153]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [154]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"08E"): 'Reading data number 14'. [155]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [156]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [157]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"08F"): 'Reading data number 15'. [158]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [159]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [160]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"090"): 'Reading data number 16'. [161]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [162]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [163]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"091"): 'Reading data number 17'. [164]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [165]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [166]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"092"): 'Reading data number 18'. [167]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [168]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [169]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"093"): 'Reading data number 19'. [170]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [171]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [172]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"094"): 'Reading data number 20'. [173]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [174]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [175]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"095"): 'Reading data number 21'. [176]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [177]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [178]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"096"): 'Reading data number 22'. [179]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [180]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [181]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"097"): 'Reading data number 23'. [182]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [183]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [184]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"098"): 'Reading data number 24'. [185]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [186]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [187]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"099"): 'Reading data number 25'. [188]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [189]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [190]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"09A"): 'Reading data number 26'. [191]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [192]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [193]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"09B"): 'Reading data number 27'. [194]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [195]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [196]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"09C"): 'Reading data number 28'. [197]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [198]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [199]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"09D"): 'Reading data number 29'. [200]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [201]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [202]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"09E"): 'Reading data number 30'. [203]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [204]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [205]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"09F"): 'Reading data number 31'. [206]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [207]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [208]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0A0"): 'Reading data number 32'. [209]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [210]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [211]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0A1"): 'Reading data number 33'. [212]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [213]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [214]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0A2"): 'Reading data number 34'. [215]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [216]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [217]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0A3"): 'Reading data number 35'. [218]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [219]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [220]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0A4"): 'Reading data number 36'. [221]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [222]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [223]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0A5"): 'Reading data number 37'. [224]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [225]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [226]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0A6"): 'Reading data number 38'. [227]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [228]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [229]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0A7"): 'Reading data number 39'. [230]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [231]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [232]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0A8"): 'Reading data number 40'. [233]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [234]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [235]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0A9"): 'Reading data number 41'. [236]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [237]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [238]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0AA"): 'Reading data number 42'. [239]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [240]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [241]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0AB"): 'Reading data number 43'. [242]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [243]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [244]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0AC"): 'Reading data number 44'. [245]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [246]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [247]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0AD"): 'Reading data number 45'. [248]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [249]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [250]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0AE"): 'Reading data number 46'. [251]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [252]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [253]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0AF"): 'Reading data number 47'. [254]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [255]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [256]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0B0"): 'Reading data number 48'. [257]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [258]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [259]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0B1"): 'Reading data number 49'. [260]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [261]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [262]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0B2"): 'Reading data number 50'. [263]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [264]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [265]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0B3"): 'Reading data number 51'. [266]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [267]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [268]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0B4"): 'Reading data number 52'. [269]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [270]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [271]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0B5"): 'Reading data number 53'. [272]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [273]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [274]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0B6"): 'Reading data number 54'. [275]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [276]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [277]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0B7"): 'Reading data number 55'. [278]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [279]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [280]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0B8"): 'Reading data number 56'. [281]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [282]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [283]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0B9"): 'Reading data number 57'. [284]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [285]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [286]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0BA"): 'Reading data number 58'. [287]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [288]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [289]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0BB"): 'Reading data number 59'. [290]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [291]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [292]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0BC"): 'Reading data number 60'. [293]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [294]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [295]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0BD"): 'Reading data number 61'. [296]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [297]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [298]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0BE"): 'Reading data number 62'. [299]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [300]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [301]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0BF"): 'Reading data number 63'. [302]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [303]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [304]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0C0"): 'Reading data number 64'. [305]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [306]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [307]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0C1"): 'Reading data number 65'. [308]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [309]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [310]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0C2"): 'Reading data number 66'. [311]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [312]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [313]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0C3"): 'Reading data number 67'. [314]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [315]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [316]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0C4"): 'Reading data number 68'. [317]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [318]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [319]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0C5"): 'Reading data number 69'. [320]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [321]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [322]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0C6"): 'Reading data number 70'. [323]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [324]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [325]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0C7"): 'Reading data number 71'. [326]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [327]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [328]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0C8"): 'Reading data number 72'. [329]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [330]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [331]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0C9"): 'Reading data number 73'. [332]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [333]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [334]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0CA"): 'Reading data number 74'. [335]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [336]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [337]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0CB"): 'Reading data number 75'. [338]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [339]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [340]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0CC"): 'Reading data number 76'. [341]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [342]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [343]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0CD"): 'Reading data number 77'. [344]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [345]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [346]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0CE"): 'Reading data number 78'. [347]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [348]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [349]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0CF"): 'Reading data number 79'. [350]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [351]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [352]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0D0"): 'Reading data number 80'. [353]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [354]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [355]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0D1"): 'Reading data number 81'. [356]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [357]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [358]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0D2"): 'Reading data number 82'. [359]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [360]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [361]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0D3"): 'Reading data number 83'. [362]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [363]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [364]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0D4"): 'Reading data number 84'. [365]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [366]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [367]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0D5"): 'Reading data number 85'. [368]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [369]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [370]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0D6"): 'Reading data number 86'. [371]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [372]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [373]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0D7"): 'Reading data number 87'. [374]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [375]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [376]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0D8"): 'Reading data number 88'. [377]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [378]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [379]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0D9"): 'Reading data number 89'. [380]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [381]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [382]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0DA"): 'Reading data number 90'. [383]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [384]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [385]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0DB"): 'Reading data number 91'. [386]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [387]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [388]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0DC"): 'Reading data number 92'. [389]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [390]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [391]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0DD"): 'Reading data number 93'. [392]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [393]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [394]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0DE"): 'Reading data number 94'. [395]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [396]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [397]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0DF"): 'Reading data number 95'. [398]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [399]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [400]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0E0"): 'Reading data number 96'. [401]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [402]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [403]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0E1"): 'Reading data number 97'. [404]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [405]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [406]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0E2"): 'Reading data number 98'. [407]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [408]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [409]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0E3"): 'Reading data number 99'. [410]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 1760000 ps): 'Delaying for the time of one uart transmission'. [411]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       insert_delay(SBI_VVC,1, 10000 ps): 'Skewing the SBI read one clock cycle'. [412]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0E4"): 'Reading data number 100'. [413]
+%%        1872.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"81") completed. ' 'Set up new data. Now byte # 3'  [11]'
+%%        3152.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"081")=> OK, read data = x"81". ' 'Reading data number 1'  [116]'
+%%        3632.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"82") completed. ' 'Set up new data. Now byte # 4'  [12]'
+%%        4932.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"082")=> OK, read data = x"82". ' 'Reading data number 2'  [119]'
+%%        5392.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"83") completed. ' 'Set up new data. Now byte # 5'  [13]'
+%%        6712.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"083")=> OK, read data = x"83". ' 'Reading data number 3'  [122]'
+%%        7152.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"84") completed. ' 'Set up new data. Now byte # 6'  [14]'
+%%        8492.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"084")=> OK, read data = x"84". ' 'Reading data number 4'  [125]'
+%%        8912.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"85") completed. ' 'Set up new data. Now byte # 7'  [15]'
+%%       10272.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"085")=> OK, read data = x"85". ' 'Reading data number 5'  [128]'
+%%       10672.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"86") completed. ' 'Set up new data. Now byte # 8'  [16]'
+%%       12052.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"086")=> OK, read data = x"86". ' 'Reading data number 6'  [131]'
+%%       12432.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"87") completed. ' 'Set up new data. Now byte # 9'  [17]'
+%%       13832.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"087")=> OK, read data = x"87". ' 'Reading data number 7'  [134]'
+%%       14192.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"88") completed. ' 'Set up new data. Now byte # 10'  [18]'
+%%       15612.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"088")=> OK, read data = x"88". ' 'Reading data number 8'  [137]'
+%%       15952.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"89") completed. ' 'Set up new data. Now byte # 11'  [19]'
+%%       17392.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"089")=> OK, read data = x"89". ' 'Reading data number 9'  [140]'
+%%       17712.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"8A") completed. ' 'Set up new data. Now byte # 12'  [20]'
+%%       19172.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"08A")=> OK, read data = x"8A". ' 'Reading data number 10'  [143]'
+%%       19472.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"8B") completed. ' 'Set up new data. Now byte # 13'  [21]'
+%%       20952.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"08B")=> OK, read data = x"8B". ' 'Reading data number 11'  [146]'
+%%       21232.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"8C") completed. ' 'Set up new data. Now byte # 14'  [22]'
+%%       22732.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"08C")=> OK, read data = x"8C". ' 'Reading data number 12'  [149]'
+%%       22992.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"8D") completed. ' 'Set up new data. Now byte # 15'  [23]'
+%%       24512.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"08D")=> OK, read data = x"8D". ' 'Reading data number 13'  [152]'
+%%       24752.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"8E") completed. ' 'Set up new data. Now byte # 16'  [24]'
+%%       26292.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"08E")=> OK, read data = x"8E". ' 'Reading data number 14'  [155]'
+%%       26512.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"8F") completed. ' 'Set up new data. Now byte # 17'  [25]'
+%%       28072.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"08F")=> OK, read data = x"8F". ' 'Reading data number 15'  [158]'
+%%       28272.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"90") completed. ' 'Set up new data. Now byte # 18'  [26]'
+%%       29852.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"090")=> OK, read data = x"90". ' 'Reading data number 16'  [161]'
+%%       30032.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"91") completed. ' 'Set up new data. Now byte # 19'  [27]'
+%%       31632.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"091")=> OK, read data = x"91". ' 'Reading data number 17'  [164]'
+%%       31792.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"92") completed. ' 'Set up new data. Now byte # 20'  [28]'
+%%       33412.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"092")=> OK, read data = x"92". ' 'Reading data number 18'  [167]'
+%%       33552.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"93") completed. ' 'Set up new data. Now byte # 21'  [29]'
+%%       35192.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"093")=> OK, read data = x"93". ' 'Reading data number 19'  [170]'
+%%       35312.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"94") completed. ' 'Set up new data. Now byte # 22'  [30]'
+%%       36972.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"094")=> OK, read data = x"94". ' 'Reading data number 20'  [173]'
+%%       37072.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"95") completed. ' 'Set up new data. Now byte # 23'  [31]'
+%%       38752.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"095")=> OK, read data = x"95". ' 'Reading data number 21'  [176]'
+%%       38832.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"96") completed. ' 'Set up new data. Now byte # 24'  [32]'
+%%       40532.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"096")=> OK, read data = x"96". ' 'Reading data number 22'  [179]'
+%%       40592.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"97") completed. ' 'Set up new data. Now byte # 25'  [33]'
+%%       42312.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"097")=> OK, read data = x"97". ' 'Reading data number 23'  [182]'
+%%       42352.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"98") completed. ' 'Set up new data. Now byte # 26'  [34]'
+%%       44092.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"098")=> OK, read data = x"98". ' 'Reading data number 24'  [185]'
+%%       44112.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"99") completed. ' 'Set up new data. Now byte # 27'  [35]'
+%%       45872.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"9A") completed. ' 'Set up new data. Now byte # 28'  [36]'
+%%       45872.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"099")=> OK, read data = x"99". ' 'Reading data number 25'  [188]'
+%%       47632.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"9B") completed. ' 'Set up new data. Now byte # 29'  [37]'
+%%       47652.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"09A")=> OK, read data = x"9A". ' 'Reading data number 26'  [191]'
+%%       49392.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"9C") completed. ' 'Set up new data. Now byte # 30'  [38]'
+%%       49432.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"09B")=> OK, read data = x"9B". ' 'Reading data number 27'  [194]'
+%%       51152.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"9D") completed. ' 'Set up new data. Now byte # 31'  [39]'
+%%       51212.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"09C")=> OK, read data = x"9C". ' 'Reading data number 28'  [197]'
+%%       52912.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"9E") completed. ' 'Set up new data. Now byte # 32'  [40]'
+%%       52992.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"09D")=> OK, read data = x"9D". ' 'Reading data number 29'  [200]'
+%%       54672.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"9F") completed. ' 'Set up new data. Now byte # 33'  [41]'
+%%       54772.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"09E")=> OK, read data = x"9E". ' 'Reading data number 30'  [203]'
+%%       56432.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A0") completed. ' 'Set up new data. Now byte # 34'  [42]'
+%%       56552.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"09F")=> OK, read data = x"9F". ' 'Reading data number 31'  [206]'
+%%       58192.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A1") completed. ' 'Set up new data. Now byte # 35'  [43]'
+%%       58332.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0A0")=> OK, read data = x"A0". ' 'Reading data number 32'  [209]'
+%%       59952.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A2") completed. ' 'Set up new data. Now byte # 36'  [44]'
+%%       60112.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0A1")=> OK, read data = x"A1". ' 'Reading data number 33'  [212]'
+%%       61712.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A3") completed. ' 'Set up new data. Now byte # 37'  [45]'
+%%       61892.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0A2")=> OK, read data = x"A2". ' 'Reading data number 34'  [215]'
+%%       63472.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A4") completed. ' 'Set up new data. Now byte # 38'  [46]'
+%%       63672.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0A3")=> OK, read data = x"A3". ' 'Reading data number 35'  [218]'
+%%       65232.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A5") completed. ' 'Set up new data. Now byte # 39'  [47]'
+%%       65452.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0A4")=> OK, read data = x"A4". ' 'Reading data number 36'  [221]'
+%%       66992.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A6") completed. ' 'Set up new data. Now byte # 40'  [48]'
+%%       67232.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0A5")=> OK, read data = x"A5". ' 'Reading data number 37'  [224]'
+%%       68752.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A7") completed. ' 'Set up new data. Now byte # 41'  [49]'
+%%       69012.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0A6")=> OK, read data = x"A6". ' 'Reading data number 38'  [227]'
+%%       70512.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A8") completed. ' 'Set up new data. Now byte # 42'  [50]'
+%%       70792.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0A7")=> OK, read data = x"A7". ' 'Reading data number 39'  [230]'
+%%       72272.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A9") completed. ' 'Set up new data. Now byte # 43'  [51]'
+%%       72572.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0A8")=> OK, read data = x"A8". ' 'Reading data number 40'  [233]'
+%%       74032.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"AA") completed. ' 'Set up new data. Now byte # 44'  [52]'
+%%       74352.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0A9")=> OK, read data = x"A9". ' 'Reading data number 41'  [236]'
+%%       75792.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"AB") completed. ' 'Set up new data. Now byte # 45'  [53]'
+%%       76132.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0AA")=> OK, read data = x"AA". ' 'Reading data number 42'  [239]'
+%%       77552.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"AC") completed. ' 'Set up new data. Now byte # 46'  [54]'
+%%       77912.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0AB")=> OK, read data = x"AB". ' 'Reading data number 43'  [242]'
+%%       79312.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"AD") completed. ' 'Set up new data. Now byte # 47'  [55]'
+%%       79692.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0AC")=> OK, read data = x"AC". ' 'Reading data number 44'  [245]'
+%%       81072.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"AE") completed. ' 'Set up new data. Now byte # 48'  [56]'
+%%       81472.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0AD")=> OK, read data = x"AD". ' 'Reading data number 45'  [248]'
+%%       82832.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"AF") completed. ' 'Set up new data. Now byte # 49'  [57]'
+%%       83252.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0AE")=> OK, read data = x"AE". ' 'Reading data number 46'  [251]'
+%%       84592.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B0") completed. ' 'Set up new data. Now byte # 50'  [58]'
+%%       85032.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0AF")=> OK, read data = x"AF". ' 'Reading data number 47'  [254]'
+%%       86352.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B1") completed. ' 'Set up new data. Now byte # 51'  [59]'
+%%       86812.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0B0")=> OK, read data = x"B0". ' 'Reading data number 48'  [257]'
+%%       88112.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B2") completed. ' 'Set up new data. Now byte # 52'  [60]'
+%%       88592.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0B1")=> OK, read data = x"B1". ' 'Reading data number 49'  [260]'
+%%       89872.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B3") completed. ' 'Set up new data. Now byte # 53'  [61]'
+%%       90372.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0B2")=> OK, read data = x"B2". ' 'Reading data number 50'  [263]'
+%%       91632.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B4") completed. ' 'Set up new data. Now byte # 54'  [62]'
+%%       92152.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0B3")=> OK, read data = x"B3". ' 'Reading data number 51'  [266]'
+%%       93392.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B5") completed. ' 'Set up new data. Now byte # 55'  [63]'
+%%       93932.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0B4")=> OK, read data = x"B4". ' 'Reading data number 52'  [269]'
+%%       95152.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B6") completed. ' 'Set up new data. Now byte # 56'  [64]'
+%%       95712.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0B5")=> OK, read data = x"B5". ' 'Reading data number 53'  [272]'
+%%       96912.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B7") completed. ' 'Set up new data. Now byte # 57'  [65]'
+%%       97492.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0B6")=> OK, read data = x"B6". ' 'Reading data number 54'  [275]'
+%%       98672.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B8") completed. ' 'Set up new data. Now byte # 58'  [66]'
+%%       99272.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0B7")=> OK, read data = x"B7". ' 'Reading data number 55'  [278]'
+%%      100432.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"B9") completed. ' 'Set up new data. Now byte # 59'  [67]'
+%%      101052.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0B8")=> OK, read data = x"B8". ' 'Reading data number 56'  [281]'
+%%      102192.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"BA") completed. ' 'Set up new data. Now byte # 60'  [68]'
+%%      102832.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0B9")=> OK, read data = x"B9". ' 'Reading data number 57'  [284]'
+%%      103952.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"BB") completed. ' 'Set up new data. Now byte # 61'  [69]'
+%%      104612.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0BA")=> OK, read data = x"BA". ' 'Reading data number 58'  [287]'
+%%      105712.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"BC") completed. ' 'Set up new data. Now byte # 62'  [70]'
+%%      106392.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0BB")=> OK, read data = x"BB". ' 'Reading data number 59'  [290]'
+%%      107472.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"BD") completed. ' 'Set up new data. Now byte # 63'  [71]'
+%%      108172.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0BC")=> OK, read data = x"BC". ' 'Reading data number 60'  [293]'
+%%      109232.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"BE") completed. ' 'Set up new data. Now byte # 64'  [72]'
+%%      109952.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0BD")=> OK, read data = x"BD". ' 'Reading data number 61'  [296]'
+%%      110992.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"BF") completed. ' 'Set up new data. Now byte # 65'  [73]'
+%%      111732.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0BE")=> OK, read data = x"BE". ' 'Reading data number 62'  [299]'
+%%      112752.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C0") completed. ' 'Set up new data. Now byte # 66'  [74]'
+%%      113512.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0BF")=> OK, read data = x"BF". ' 'Reading data number 63'  [302]'
+%%      114512.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C1") completed. ' 'Set up new data. Now byte # 67'  [75]'
+%%      115292.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0C0")=> OK, read data = x"C0". ' 'Reading data number 64'  [305]'
+%%      116272.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C2") completed. ' 'Set up new data. Now byte # 68'  [76]'
+%%      117072.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0C1")=> OK, read data = x"C1". ' 'Reading data number 65'  [308]'
+%%      118032.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C3") completed. ' 'Set up new data. Now byte # 69'  [77]'
+%%      118852.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0C2")=> OK, read data = x"C2". ' 'Reading data number 66'  [311]'
+%%      119792.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C4") completed. ' 'Set up new data. Now byte # 70'  [78]'
+%%      120632.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0C3")=> OK, read data = x"C3". ' 'Reading data number 67'  [314]'
+%%      121552.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C5") completed. ' 'Set up new data. Now byte # 71'  [79]'
+%%      122412.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0C4")=> OK, read data = x"C4". ' 'Reading data number 68'  [317]'
+%%      123312.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C6") completed. ' 'Set up new data. Now byte # 72'  [80]'
+%%      124192.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0C5")=> OK, read data = x"C5". ' 'Reading data number 69'  [320]'
+%%      125072.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C7") completed. ' 'Set up new data. Now byte # 73'  [81]'
+%%      125972.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0C6")=> OK, read data = x"C6". ' 'Reading data number 70'  [323]'
+%%      126832.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C8") completed. ' 'Set up new data. Now byte # 74'  [82]'
+%%      127752.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0C7")=> OK, read data = x"C7". ' 'Reading data number 71'  [326]'
+%%      128592.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"C9") completed. ' 'Set up new data. Now byte # 75'  [83]'
+%%      129532.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0C8")=> OK, read data = x"C8". ' 'Reading data number 72'  [329]'
+%%      130352.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"CA") completed. ' 'Set up new data. Now byte # 76'  [84]'
+%%      131312.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0C9")=> OK, read data = x"C9". ' 'Reading data number 73'  [332]'
+%%      132112.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"CB") completed. ' 'Set up new data. Now byte # 77'  [85]'
+%%      133092.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0CA")=> OK, read data = x"CA". ' 'Reading data number 74'  [335]'
+%%      133872.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"CC") completed. ' 'Set up new data. Now byte # 78'  [86]'
+%%      134872.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0CB")=> OK, read data = x"CB". ' 'Reading data number 75'  [338]'
+%%      135632.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"CD") completed. ' 'Set up new data. Now byte # 79'  [87]'
+%%      136652.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0CC")=> OK, read data = x"CC". ' 'Reading data number 76'  [341]'
+%%      137392.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"CE") completed. ' 'Set up new data. Now byte # 80'  [88]'
+%%      138432.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0CD")=> OK, read data = x"CD". ' 'Reading data number 77'  [344]'
+%%      139152.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"CF") completed. ' 'Set up new data. Now byte # 81'  [89]'
+%%      140212.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0CE")=> OK, read data = x"CE". ' 'Reading data number 78'  [347]'
+%%      140912.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D0") completed. ' 'Set up new data. Now byte # 82'  [90]'
+%%      141992.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0CF")=> OK, read data = x"CF". ' 'Reading data number 79'  [350]'
+%%      142672.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D1") completed. ' 'Set up new data. Now byte # 83'  [91]'
+%%      143772.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0D0")=> OK, read data = x"D0". ' 'Reading data number 80'  [353]'
+%%      144432.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D2") completed. ' 'Set up new data. Now byte # 84'  [92]'
+%%      145552.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0D1")=> OK, read data = x"D1". ' 'Reading data number 81'  [356]'
+%%      146192.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D3") completed. ' 'Set up new data. Now byte # 85'  [93]'
+%%      147332.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0D2")=> OK, read data = x"D2". ' 'Reading data number 82'  [359]'
+%%      147952.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D4") completed. ' 'Set up new data. Now byte # 86'  [94]'
+%%      149112.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0D3")=> OK, read data = x"D3". ' 'Reading data number 83'  [362]'
+%%      149712.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D5") completed. ' 'Set up new data. Now byte # 87'  [95]'
+%%      150892.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0D4")=> OK, read data = x"D4". ' 'Reading data number 84'  [365]'
+%%      151472.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D6") completed. ' 'Set up new data. Now byte # 88'  [96]'
+%%      152672.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0D5")=> OK, read data = x"D5". ' 'Reading data number 85'  [368]'
+%%      153232.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D7") completed. ' 'Set up new data. Now byte # 89'  [97]'
+%%      154452.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0D6")=> OK, read data = x"D6". ' 'Reading data number 86'  [371]'
+%%      154992.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D8") completed. ' 'Set up new data. Now byte # 90'  [98]'
+%%      156232.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0D7")=> OK, read data = x"D7". ' 'Reading data number 87'  [374]'
+%%      156752.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"D9") completed. ' 'Set up new data. Now byte # 91'  [99]'
+%%      158012.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0D8")=> OK, read data = x"D8". ' 'Reading data number 88'  [377]'
+%%      158512.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"DA") completed. ' 'Set up new data. Now byte # 92'  [100]'
+%%      159792.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0D9")=> OK, read data = x"D9". ' 'Reading data number 89'  [380]'
+%%      160272.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"DB") completed. ' 'Set up new data. Now byte # 93'  [101]'
+%%      161572.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0DA")=> OK, read data = x"DA". ' 'Reading data number 90'  [383]'
+%%      162032.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"DC") completed. ' 'Set up new data. Now byte # 94'  [102]'
+%%      163352.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0DB")=> OK, read data = x"DB". ' 'Reading data number 91'  [386]'
+%%      163792.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"DD") completed. ' 'Set up new data. Now byte # 95'  [103]'
+%%      165132.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0DC")=> OK, read data = x"DC". ' 'Reading data number 92'  [389]'
+%%      165552.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"DE") completed. ' 'Set up new data. Now byte # 96'  [104]'
+%%      166912.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0DD")=> OK, read data = x"DD". ' 'Reading data number 93'  [392]'
+%%      167312.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"DF") completed. ' 'Set up new data. Now byte # 97'  [105]'
+%%      168692.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0DE")=> OK, read data = x"DE". ' 'Reading data number 94'  [395]'
+%%      169072.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"E0") completed. ' 'Set up new data. Now byte # 98'  [106]'
+%%      170472.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0DF")=> OK, read data = x"DF". ' 'Reading data number 95'  [398]'
+%%      170832.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"E1") completed. ' 'Set up new data. Now byte # 99'  [107]'
+%%      172252.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0E0")=> OK, read data = x"E0". ' 'Reading data number 96'  [401]'
+%%      172592.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"E2") completed. ' 'Set up new data. Now byte # 100'  [108]'
+%%      174032.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0E1")=> OK, read data = x"E1". ' 'Reading data number 97'  [404]'
+%%      174352.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"E3") completed. ' 'Set up new data. Now byte # 101'  [109]'
+%%      175812.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0E2")=> OK, read data = x"E2". ' 'Reading data number 98'  [407]'
+%%      176112.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"E4") completed. ' 'Set up new data. Now byte # 102'  [110]'
+%%      177592.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0E3")=> OK, read data = x"E3". ' 'Reading data number 99'  [410]'
+%%      177872.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"E5") completed. ' 'Set up new data. Now byte # 103'  [111]'
+%%      179372.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0E4")=> OK, read data = x"E4". ' 'Reading data number 100'  [413]'
+%%      179632.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"E6") completed. ' 'Set up new data. Now byte # 104'  [112]'
+%%      179682.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0E5"): 'Reading data number 101'. [415]
+%%      179682.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0E6"): 'Reading data number 102'. [416]
+%%      179692.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0E5")=> OK, read data = x"E5". ' 'Reading data number 101'  [415]'
+%%      179702.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0E6")=> OK, read data = x"E6". ' 'Reading data number 102'  [416]'
 %% 
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%      179693.5 ns  DONE   NOCHECKS  skew_sbi_read_over_uart_receive  Passed: 0
+%%      179703.5 ns  DONE   NOCHECKS  skew_sbi_read_over_uart_receive  Passed: 0
 %%    Expected      Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %%    Default       Failures: 0  Errors: 0  Warnings: 0  Passed: 0
@@ -793,5 +795,5 @@
 %% 
 %% 
 %% 
-%%      179693.5 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
+%%      179703.5 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
