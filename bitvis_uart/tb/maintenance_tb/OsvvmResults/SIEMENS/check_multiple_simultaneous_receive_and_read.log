@@ -167,27 +167,29 @@
 %% 
 %%           0.0 ns  Log    ID_LOG_HDR          TB seq.             Starting simulation of TB for UART using VVCs
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_write(SBI_VVC,1, x"4", x"008"): 'NUM_DATA_BITS = 8'. [9]
+%%         112.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_write(A:x"4", x"008") completed. ' 'NUM_DATA_BITS = 8'  [9]'
 %% 
 %% 
-%%         100.0 ns  Log    ID_LOG_HDR          TB seq.             Check multiple simultaneous receive and read
+%%         112.5 ns  Log    ID_LOG_HDR          TB seq.             Check multiple simultaneous receive and read
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A1"): 'UART TX'. [9]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A2"): 'UART TX'. [10]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A3"): 'UART TX'. [11]
-%%        1860.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A1") completed. ' 'UART TX'  [9]'
-%%        3620.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A2") completed. ' 'UART TX'  [10]'
-%%        5380.0 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A3") completed. ' 'UART TX'  [11]'
-%%        5580.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"A1"): 'RX_DATA'. [13]
-%%        5580.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"A2"): 'RX_DATA'. [14]
-%%        5580.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"A3"): 'RX_DATA'. [15]
-%%        5592.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"A1")=> OK, read data = x"A1". ' 'RX_DATA'  [13]'
-%%        5602.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"A2")=> OK, read data = x"A2". ' 'RX_DATA'  [14]'
-%%        5612.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"A3")=> OK, read data = x"A3". ' 'RX_DATA'  [15]'
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A1"): 'UART TX'. [11]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A2"): 'UART TX'. [12]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       uart_transmit(UART_VVC,1,TX, x"A3"): 'UART TX'. [13]
+%%        1872.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A1") completed. ' 'UART TX'  [11]'
+%%        3632.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A2") completed. ' 'UART TX'  [12]'
+%%        5392.5 ns  Log    ID_BFM              UART_VVC,1,TX       uart_transmit(x"A3") completed. ' 'UART TX'  [13]'
+%%        5592.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0A1"): 'RX_DATA'. [15]
+%%        5592.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0A2"): 'RX_DATA'. [16]
+%%        5592.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"0A3"): 'RX_DATA'. [17]
+%%        5602.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0A1")=> OK, read data = x"A1". ' 'RX_DATA'  [15]'
+%%        5612.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0A2")=> OK, read data = x"A2". ' 'RX_DATA'  [16]'
+%%        5622.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"0A3")=> OK, read data = x"A3". ' 'RX_DATA'  [17]'
 %% 
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%        5613.5 ns  DONE   NOCHECKS  check_multiple_simultaneous_receive_and_read  Passed: 0
+%%        5623.5 ns  DONE   NOCHECKS  check_multiple_simultaneous_receive_and_read  Passed: 0
 %%    Expected      Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %%    Default       Failures: 0  Errors: 0  Warnings: 0  Passed: 0
@@ -196,5 +198,5 @@
 %% 
 %% 
 %% 
-%%        5613.5 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
+%%        5623.5 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

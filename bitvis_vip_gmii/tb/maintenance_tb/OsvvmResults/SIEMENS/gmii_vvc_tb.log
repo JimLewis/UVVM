@@ -1,11 +1,11 @@
-%%           0.0 ns  Log    ID_CONSTRUCTOR      GMII_VVC,0,TX       VVC instantiated for channel TX
-%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  GMII_VVC,0,TX       Command queue instantiated and will give a warning when reaching 1000 elements in queue.
-%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  GMII_VVC,0,TX       Result queue instantiated and will give a warning when reaching 1000 elements in queue.
 %%           0.0 ns  Log    ID_CONSTRUCTOR      GMII_VVC,0,RX       VVC instantiated for channel RX
 %%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  GMII_VVC,0,RX       Command queue instantiated and will give a warning when reaching 1000 elements in queue.
 %%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  GMII_VVC,0,RX       Result queue instantiated and will give a warning when reaching 1000 elements in queue.
-%%           0.0 ns  Log    ID_CMD_INTERPRETER  GMII_VVC,0,TX       Interpreter: Waiting for command
+%%           0.0 ns  Log    ID_CONSTRUCTOR      GMII_VVC,0,TX       VVC instantiated for channel TX
+%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  GMII_VVC,0,TX       Command queue instantiated and will give a warning when reaching 1000 elements in queue.
+%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  GMII_VVC,0,TX       Result queue instantiated and will give a warning when reaching 1000 elements in queue.
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  GMII_VVC,0,RX       Interpreter: Waiting for command
+%%           0.0 ns  Log    ID_CMD_INTERPRETER  GMII_VVC,0,TX       Interpreter: Waiting for command
 %%           0.0 ns  Log    ID_CTRL             GMII_VVC_SB,0       enable() => SB enabled. 'GMII VVC SB Enabled'
 %%           0.0 ns  Log    ID_CTRL             GMII_VVC_SB,0       config() => config applied to SB.
 %%           0.0 ns  Log    ID_CTRL             GMII_VVC_SB,0       enable_log_msg() => message id id_data enabled.
@@ -119,26 +119,26 @@
 %%      
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     TB seq.             disable_log_msg(ID_UVVM_CMD_ACK).
 %%           0.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       disable_log_msg(GMII_VVC,0,ALL_CHANNELS, ID_CMD_INTERPRETER):. [1]
-%%           0.0 ns  Log    ID_CMD_EXECUTOR_WA  GMII_VVC,0,TX       Executor: Waiting for command
 %%           0.0 ns  Log    ID_CMD_EXECUTOR_WA  GMII_VVC,0,RX       Executor: Waiting for command
-%%           0.0 ns  Log    ID_CMD_INTERPRETER  GMII_VVC,0,TX       disable_log_msg(GMII_VVC,0,ALL_CHANNELS, ID_CMD_INTERPRETER). Command received  [1]
-%%           0.0 ns  Log    ID_LOG_MSG_CTRL     GMII_VVC,0,TX       disable_log_msg(ID_CMD_INTERPRETER). ' [1]'
+%%           0.0 ns  Log    ID_CMD_EXECUTOR_WA  GMII_VVC,0,TX       Executor: Waiting for command
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  GMII_VVC,0,RX       disable_log_msg(GMII_VVC,0,ALL_CHANNELS, ID_CMD_INTERPRETER). Command received  [1]
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     GMII_VVC,0,RX       disable_log_msg(ID_CMD_INTERPRETER). ' [1]'
-%%           0.0 ns  Log    ID_CMD_INTERPRETER  GMII_VVC,0,TX       Interpreter: Waiting for command
+%%           0.0 ns  Log    ID_CMD_INTERPRETER  GMII_VVC,0,TX       disable_log_msg(GMII_VVC,0,ALL_CHANNELS, ID_CMD_INTERPRETER). Command received  [1]
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     GMII_VVC,0,TX       disable_log_msg(ID_CMD_INTERPRETER). ' [1]'
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  GMII_VVC,0,RX       Interpreter: Waiting for command
+%%           0.0 ns  Log    ID_CMD_INTERPRETER  GMII_VVC,0,TX       Interpreter: Waiting for command
 %%           0.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       disable_log_msg(GMII_VVC,0,ALL_CHANNELS, ID_CMD_INTERPRETER_WAIT):. [2]
-%%           0.0 ns  Log    ID_LOG_MSG_CTRL     GMII_VVC,0,TX       disable_log_msg(ID_CMD_INTERPRETER_WAIT). ' [2]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     GMII_VVC,0,RX       disable_log_msg(ID_CMD_INTERPRETER_WAIT). ' [2]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     GMII_VVC,0,TX       disable_log_msg(ID_CMD_INTERPRETER_WAIT). ' [2]'
 %%           0.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       disable_log_msg(GMII_VVC,0,ALL_CHANNELS, ID_CMD_EXECUTOR):. [3]
-%%           0.0 ns  Log    ID_LOG_MSG_CTRL     GMII_VVC,0,TX       disable_log_msg(ID_CMD_EXECUTOR). ' [3]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     GMII_VVC,0,RX       disable_log_msg(ID_CMD_EXECUTOR). ' [3]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     GMII_VVC,0,TX       disable_log_msg(ID_CMD_EXECUTOR). ' [3]'
 %%           0.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       disable_log_msg(GMII_VVC,0,ALL_CHANNELS, ID_CMD_EXECUTOR_WAIT):. [4]
-%%           0.0 ns  Log    ID_LOG_MSG_CTRL     GMII_VVC,0,TX       disable_log_msg(ID_CMD_EXECUTOR_WAIT). ' [4]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     GMII_VVC,0,RX       disable_log_msg(ID_CMD_EXECUTOR_WAIT). ' [4]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     GMII_VVC,0,TX       disable_log_msg(ID_CMD_EXECUTOR_WAIT). ' [4]'
 %%           0.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       disable_log_msg(GMII_VVC,0,ALL_CHANNELS, ID_IMMEDIATE_CMD_WAIT):. [5]
-%%           0.0 ns  Log    ID_LOG_MSG_CTRL     GMII_VVC,0,TX       disable_log_msg(ID_IMMEDIATE_CMD_WAIT). ' [5]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     GMII_VVC,0,RX       disable_log_msg(ID_IMMEDIATE_CMD_WAIT). ' [5]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     GMII_VVC,0,TX       disable_log_msg(ID_IMMEDIATE_CMD_WAIT). ' [5]'
 %% 
 %% 
 %% ============================================================================================================================================================================
@@ -786,9 +786,9 @@
 %%      
 %% 
 %% 
-%%       14258.0 ns  Log    ID_LOG_HDR          TB seq.             Testing Unwanted Activity Detection in VVC
+%%       14258.0 ns  Log    ID_LOG_HDR          TB seq.             Testing Unwanted Transaction Detection in VVC
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-%%       14258.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_activity_severity to ERROR
+%%       14258.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to default
 %%       14258.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
 %%       14258.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       gmii_write(GMII_VVC,0,TX, 5 bytes): 'Write data'. [148]
 %%       14258.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       gmii_expect(GMII_VVC,0,RX, 5 bytes): 'Expect data'. [149]
@@ -801,17 +801,44 @@
 %%       14298.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(GMII_VVC,0,RX, 10000 ns)=> GMII_VVC,0,RX finished. [150]
 %%       14298.0 ns  Log    ID_SEQUENCER        TB seq.             Wait 100 ns
 %%       14398.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
-%%       14398.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted activity detected. rxdv changed from 0 to 1
-%%       14398.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted activity detected. rxd changed from x"00" to x"FF"
-%%       14408.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted activity detected. rxdv changed from 1 to 0
-%%       14408.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted activity detected. rxd changed from x"FF" to x"00"
-%%       14408.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted activity detected. rxd changed from x"00" to x"FF"
-%%       14413.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted activity detected. rxd changed from x"FF" to x"00"
-%%       14413.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted activity detected. rxdv changed from 0 to 1
-%%       14414.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted activity detected. rxdv changed from 1 to 0
-%%       14422.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted activity detected. rxdv changed from 0 to U
-%%       14438.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted activity detected. rxdv changed from L to U
-%%       14470.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_activity_severity to FAILURE
+%%       14398.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 0 to 1
+%%       14408.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 4. Expected 3. 'Unwanted transaction alert was expected'
+%%       14408.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 1 to 0
+%%       14408.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 1. Expected 0. 'Unwanted transaction alert was expected'
+%%       14408.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 2. Expected 0. 'Unwanted transaction alert was expected'
+%%       14408.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 3. Expected 0. 'Unwanted transaction alert was expected'
+%%       14408.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 4. Expected 0. 'Unwanted transaction alert was expected'
+%%       14408.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 5. Expected 0. 'Unwanted transaction alert was expected'
+%%       14408.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 5. Expected 3. 'Unwanted transaction alert was expected'
+%%       14413.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 7. Expected 0. 'Unwanted transaction alert was expected'
+%%       14413.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 8. Expected 0. 'Unwanted transaction alert was expected'
+%%       14413.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 9. Expected 0. 'Unwanted transaction alert was expected'
+%%       14413.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 10. Expected 0. 'Unwanted transaction alert was expected'
+%%       14413.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 11. Expected 0. 'Unwanted transaction alert was expected'
+%%       14413.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 5. Expected 3. 'Unwanted transaction alert was expected'
+%%       14413.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 13. Expected 0. 'Unwanted transaction alert was expected'
+%%       14413.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 14. Expected 0. 'Unwanted transaction alert was expected'
+%%       14413.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 15. Expected 0. 'Unwanted transaction alert was expected'
+%%       14413.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 16. Expected 0. 'Unwanted transaction alert was expected'
+%%       14413.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 17. Expected 0. 'Unwanted transaction alert was expected'
+%%       14413.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 5. Expected 3. 'Unwanted transaction alert was expected'
+%%       14413.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 0 to 1
+%%       14414.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 19. Expected 0. 'Unwanted transaction alert was expected'
+%%       14414.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 20. Expected 0. 'Unwanted transaction alert was expected'
+%%       14414.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 21. Expected 0. 'Unwanted transaction alert was expected'
+%%       14414.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 22. Expected 0. 'Unwanted transaction alert was expected'
+%%       14414.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 23. Expected 0. 'Unwanted transaction alert was expected'
+%%       14414.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 6. Expected 3. 'Unwanted transaction alert was expected'
+%%       14414.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 1 to 0
+%%       14414.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 25. Expected 0. 'Unwanted transaction alert was expected'
+%%       14414.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 26. Expected 0. 'Unwanted transaction alert was expected'
+%%       14414.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 27. Expected 0. 'Unwanted transaction alert was expected'
+%%       14414.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 28. Expected 0. 'Unwanted transaction alert was expected'
+%%       14414.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 29. Expected 0. 'Unwanted transaction alert was expected'
+%%       14414.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 7. Expected 3. 'Unwanted transaction alert was expected'
+%%       14422.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 0 to U
+%%       14438.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from L to U
+%%       14470.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to ERROR
 %%       14470.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
 %%       14470.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       gmii_write(GMII_VVC,0,TX, 5 bytes): 'Write data'. [151]
 %%       14470.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       gmii_expect(GMII_VVC,0,RX, 5 bytes): 'Expect data'. [152]
@@ -823,17 +850,48 @@
 %%       14514.0 ns  Log    ID_BFM              GMII_VVC,0,RX       gmii_expect(5 bytes)=> OK, received 5 bytes. ' 'Expect data'  [152]'
 %%       14514.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(GMII_VVC,0,RX, 10000 ns)=> GMII_VVC,0,RX finished. [153]
 %%       14514.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
-%%       14514.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted activity detected. rxdv changed from 0 to 1
-%%       14514.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted activity detected. rxd changed from x"00" to x"FF"
-%%       14524.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted activity detected. rxdv changed from 1 to 0
-%%       14524.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted activity detected. rxd changed from x"FF" to x"00"
-%%       14524.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted activity detected. rxd changed from x"00" to x"FF"
-%%       14529.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted activity detected. rxd changed from x"FF" to x"00"
-%%       14529.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted activity detected. rxdv changed from 0 to 1
-%%       14530.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted activity detected. rxdv changed from 1 to 0
-%%       14538.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted activity detected. rxdv changed from 0 to U
-%%       14554.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted activity detected. rxdv changed from L to U
-%%       14586.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_activity_severity to NO_ALERT
+%%       14514.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 0 to 1
+%%       14514.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxd changed from x"00" to x"FF"
+%%       14524.0 ns  Alert  WARNING             TB seq.             check_value(int, 9) => Failed. Value was 11. Expected 9. 'Unwanted transaction alert was expected'
+%%       14524.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 1 to 0
+%%       14524.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxd changed from x"FF" to x"00"
+%%       14524.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 32. Expected 31. 'Unwanted transaction alert was expected'
+%%       14524.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 33. Expected 31. 'Unwanted transaction alert was expected'
+%%       14524.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 34. Expected 31. 'Unwanted transaction alert was expected'
+%%       14524.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 35. Expected 31. 'Unwanted transaction alert was expected'
+%%       14524.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 36. Expected 31. 'Unwanted transaction alert was expected'
+%%       14524.0 ns  Alert  WARNING             TB seq.             check_value(int, 9) => Failed. Value was 13. Expected 9. 'Unwanted transaction alert was expected'
+%%       14524.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxd changed from x"00" to x"FF"
+%%       14529.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 38. Expected 31. 'Unwanted transaction alert was expected'
+%%       14529.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 39. Expected 31. 'Unwanted transaction alert was expected'
+%%       14529.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 40. Expected 31. 'Unwanted transaction alert was expected'
+%%       14529.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 41. Expected 31. 'Unwanted transaction alert was expected'
+%%       14529.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 42. Expected 31. 'Unwanted transaction alert was expected'
+%%       14529.0 ns  Alert  WARNING             TB seq.             check_value(int, 9) => Failed. Value was 14. Expected 9. 'Unwanted transaction alert was expected'
+%%       14529.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxd changed from x"FF" to x"00"
+%%       14529.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 44. Expected 31. 'Unwanted transaction alert was expected'
+%%       14529.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 45. Expected 31. 'Unwanted transaction alert was expected'
+%%       14529.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 46. Expected 31. 'Unwanted transaction alert was expected'
+%%       14529.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 47. Expected 31. 'Unwanted transaction alert was expected'
+%%       14529.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 48. Expected 31. 'Unwanted transaction alert was expected'
+%%       14529.0 ns  Alert  WARNING             TB seq.             check_value(int, 9) => Failed. Value was 15. Expected 9. 'Unwanted transaction alert was expected'
+%%       14529.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 0 to 1
+%%       14530.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 50. Expected 31. 'Unwanted transaction alert was expected'
+%%       14530.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 51. Expected 31. 'Unwanted transaction alert was expected'
+%%       14530.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 52. Expected 31. 'Unwanted transaction alert was expected'
+%%       14530.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 53. Expected 31. 'Unwanted transaction alert was expected'
+%%       14530.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 54. Expected 31. 'Unwanted transaction alert was expected'
+%%       14530.0 ns  Alert  WARNING             TB seq.             check_value(int, 9) => Failed. Value was 16. Expected 9. 'Unwanted transaction alert was expected'
+%%       14530.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 1 to 0
+%%       14530.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 56. Expected 31. 'Unwanted transaction alert was expected'
+%%       14530.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 57. Expected 31. 'Unwanted transaction alert was expected'
+%%       14530.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 58. Expected 31. 'Unwanted transaction alert was expected'
+%%       14530.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 59. Expected 31. 'Unwanted transaction alert was expected'
+%%       14530.0 ns  Alert  WARNING             TB seq.             check_value(int, 31) => Failed. Value was 60. Expected 31. 'Unwanted transaction alert was expected'
+%%       14530.0 ns  Alert  WARNING             TB seq.             check_value(int, 9) => Failed. Value was 17. Expected 9. 'Unwanted transaction alert was expected'
+%%       14538.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 0 to U
+%%       14554.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from L to U
+%%       14586.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to FAILURE
 %%       14586.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
 %%       14586.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       gmii_write(GMII_VVC,0,TX, 5 bytes): 'Write data'. [154]
 %%       14586.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       gmii_expect(GMII_VVC,0,RX, 5 bytes): 'Expect data'. [155]
@@ -845,20 +903,132 @@
 %%       14626.0 ns  Log    ID_BFM              GMII_VVC,0,RX       gmii_expect(5 bytes)=> OK, received 5 bytes. ' 'Expect data'  [155]'
 %%       14626.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(GMII_VVC,0,RX, 10000 ns)=> GMII_VVC,0,RX finished. [156]
 %%       14626.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
-%%       14699.0 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.             await_uvvm_completion() => OK. All VVCs are inactive. Condition occurred after 1 ns
-%%       14699.0 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.             await_uvvm_completion()() => OK. All UVVM scoreboards are empty. Condition occurred after 0 ns
+%%       14626.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 0 to 1
+%%       14626.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted transaction detected. rxd changed from x"00" to x"FF"
+%%       14636.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 2. Expected 0. 'Unwanted transaction alert was expected'
+%%       14636.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 1 to 0
+%%       14636.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted transaction detected. rxd changed from x"FF" to x"00"
+%%       14636.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 63. Expected 62. 'Unwanted transaction alert was expected'
+%%       14636.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 64. Expected 62. 'Unwanted transaction alert was expected'
+%%       14636.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 65. Expected 62. 'Unwanted transaction alert was expected'
+%%       14636.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 66. Expected 62. 'Unwanted transaction alert was expected'
+%%       14636.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 67. Expected 62. 'Unwanted transaction alert was expected'
+%%       14636.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 4. Expected 0. 'Unwanted transaction alert was expected'
+%%       14636.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted transaction detected. rxd changed from x"00" to x"FF"
+%%       14641.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 69. Expected 62. 'Unwanted transaction alert was expected'
+%%       14641.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 70. Expected 62. 'Unwanted transaction alert was expected'
+%%       14641.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 71. Expected 62. 'Unwanted transaction alert was expected'
+%%       14641.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 72. Expected 62. 'Unwanted transaction alert was expected'
+%%       14641.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 73. Expected 62. 'Unwanted transaction alert was expected'
+%%       14641.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 5. Expected 0. 'Unwanted transaction alert was expected'
+%%       14641.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted transaction detected. rxd changed from x"FF" to x"00"
+%%       14641.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 75. Expected 62. 'Unwanted transaction alert was expected'
+%%       14641.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 76. Expected 62. 'Unwanted transaction alert was expected'
+%%       14641.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 77. Expected 62. 'Unwanted transaction alert was expected'
+%%       14641.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 78. Expected 62. 'Unwanted transaction alert was expected'
+%%       14641.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 79. Expected 62. 'Unwanted transaction alert was expected'
+%%       14641.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 6. Expected 0. 'Unwanted transaction alert was expected'
+%%       14641.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 0 to 1
+%%       14642.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 81. Expected 62. 'Unwanted transaction alert was expected'
+%%       14642.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 82. Expected 62. 'Unwanted transaction alert was expected'
+%%       14642.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 83. Expected 62. 'Unwanted transaction alert was expected'
+%%       14642.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 84. Expected 62. 'Unwanted transaction alert was expected'
+%%       14642.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 85. Expected 62. 'Unwanted transaction alert was expected'
+%%       14642.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 7. Expected 0. 'Unwanted transaction alert was expected'
+%%       14642.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 1 to 0
+%%       14642.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 87. Expected 62. 'Unwanted transaction alert was expected'
+%%       14642.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 88. Expected 62. 'Unwanted transaction alert was expected'
+%%       14642.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 89. Expected 62. 'Unwanted transaction alert was expected'
+%%       14642.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 90. Expected 62. 'Unwanted transaction alert was expected'
+%%       14642.0 ns  Alert  WARNING             TB seq.             check_value(int, 62) => Failed. Value was 91. Expected 62. 'Unwanted transaction alert was expected'
+%%       14642.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 8. Expected 0. 'Unwanted transaction alert was expected'
+%%       14650.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 0 to U
+%%       14666.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from L to U
+%%       14698.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to NO_ALERT
+%%       14698.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
+%%       14698.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       gmii_write(GMII_VVC,0,TX, 5 bytes): 'Write data'. [157]
+%%       14698.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       gmii_expect(GMII_VVC,0,RX, 5 bytes): 'Expect data'. [158]
+%%       14698.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(GMII_VVC,0,RX, 10000 ns):. [159]
+%%       14698.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(GMII_VVC,0,RX, 10000 ns) - Pending completion. [159]
+%%       14700.0 ns  Log    ID_BFM              GMII_VVC,0,TX       gmii_write(5 bytes)=> ' 'Write data'  [157]'
+%%       14700.0 ns  Log    ID_BFM              GMII_VVC,0,RX       gmii_expect(5 bytes) while executing gmii_read=> ' 'Expect data'  [158]'
+%%       14738.0 ns  Log    ID_BFM              GMII_VVC,0,TX       gmii_write(5 bytes) DONE. ' 'Write data'  [157]'
+%%       14738.0 ns  Log    ID_BFM              GMII_VVC,0,RX       gmii_expect(5 bytes)=> OK, received 5 bytes. ' 'Expect data'  [158]'
+%%       14738.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(GMII_VVC,0,RX, 10000 ns)=> GMII_VVC,0,RX finished. [159]
+%%       14738.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
+%%       14810.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to different values
+%%       14810.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
+%%       14810.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       gmii_write(GMII_VVC,0,TX, 5 bytes): 'Write data'. [160]
+%%       14810.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       gmii_expect(GMII_VVC,0,RX, 5 bytes): 'Expect data'. [161]
+%%       14810.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(GMII_VVC,0,RX, 10000 ns):. [162]
+%%       14810.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(GMII_VVC,0,RX, 10000 ns) - Pending completion. [162]
+%%       14812.0 ns  Log    ID_BFM              GMII_VVC,0,TX       gmii_write(5 bytes)=> ' 'Write data'  [160]'
+%%       14812.0 ns  Log    ID_BFM              GMII_VVC,0,RX       gmii_expect(5 bytes) while executing gmii_read=> ' 'Expect data'  [161]'
+%%       14850.0 ns  Log    ID_BFM              GMII_VVC,0,TX       gmii_write(5 bytes) DONE. ' 'Write data'  [160]'
+%%       14850.0 ns  Log    ID_BFM              GMII_VVC,0,RX       gmii_expect(5 bytes)=> OK, received 5 bytes. ' 'Expect data'  [161]'
+%%       14850.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(GMII_VVC,0,RX, 10000 ns)=> GMII_VVC,0,RX finished. [162]
+%%       14850.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
+%%       14850.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 0 to 1
+%%       14850.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted transaction detected. rxd changed from x"00" to x"FF"
+%%       14860.0 ns  Alert  WARNING             TB seq.             check_value(int, 19) => Failed. Value was 20. Expected 19. 'Unwanted transaction alert was expected'
+%%       14860.0 ns  Alert  WARNING             TB seq.             check_value(int, 10) => Failed. Value was 11. Expected 10. 'Unwanted transaction alert was expected'
+%%       14860.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 1 to 0
+%%       14860.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted transaction detected. rxd changed from x"FF" to x"00"
+%%       14860.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 95. Expected 93. 'Unwanted transaction alert was expected'
+%%       14860.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 96. Expected 93. 'Unwanted transaction alert was expected'
+%%       14860.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 97. Expected 93. 'Unwanted transaction alert was expected'
+%%       14860.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 98. Expected 93. 'Unwanted transaction alert was expected'
+%%       14860.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 99. Expected 93. 'Unwanted transaction alert was expected'
+%%       14860.0 ns  Alert  WARNING             TB seq.             check_value(int, 19) => Failed. Value was 21. Expected 19. 'Unwanted transaction alert was expected'
+%%       14860.0 ns  Alert  WARNING             TB seq.             check_value(int, 10) => Failed. Value was 12. Expected 10. 'Unwanted transaction alert was expected'
+%%       14860.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted transaction detected. rxd changed from x"00" to x"FF"
+%%       14865.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 102. Expected 93. 'Unwanted transaction alert was expected'
+%%       14865.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 103. Expected 93. 'Unwanted transaction alert was expected'
+%%       14865.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 104. Expected 93. 'Unwanted transaction alert was expected'
+%%       14865.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 105. Expected 93. 'Unwanted transaction alert was expected'
+%%       14865.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 106. Expected 93. 'Unwanted transaction alert was expected'
+%%       14865.0 ns  Alert  WARNING             TB seq.             check_value(int, 19) => Failed. Value was 21. Expected 19. 'Unwanted transaction alert was expected'
+%%       14865.0 ns  Alert  WARNING             TB seq.             check_value(int, 10) => Failed. Value was 13. Expected 10. 'Unwanted transaction alert was expected'
+%%       14865.0 ns  Alert  FAILURE             GMII_VVC,0,RX       Unwanted transaction detected. rxd changed from x"FF" to x"00"
+%%       14865.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 109. Expected 93. 'Unwanted transaction alert was expected'
+%%       14865.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 110. Expected 93. 'Unwanted transaction alert was expected'
+%%       14865.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 111. Expected 93. 'Unwanted transaction alert was expected'
+%%       14865.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 112. Expected 93. 'Unwanted transaction alert was expected'
+%%       14865.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 113. Expected 93. 'Unwanted transaction alert was expected'
+%%       14865.0 ns  Alert  WARNING             TB seq.             check_value(int, 19) => Failed. Value was 21. Expected 19. 'Unwanted transaction alert was expected'
+%%       14865.0 ns  Alert  WARNING             TB seq.             check_value(int, 10) => Failed. Value was 14. Expected 10. 'Unwanted transaction alert was expected'
+%%       14865.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 0 to 1
+%%       14866.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 116. Expected 93. 'Unwanted transaction alert was expected'
+%%       14866.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 117. Expected 93. 'Unwanted transaction alert was expected'
+%%       14866.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 118. Expected 93. 'Unwanted transaction alert was expected'
+%%       14866.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 119. Expected 93. 'Unwanted transaction alert was expected'
+%%       14866.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 120. Expected 93. 'Unwanted transaction alert was expected'
+%%       14866.0 ns  Alert  WARNING             TB seq.             check_value(int, 19) => Failed. Value was 22. Expected 19. 'Unwanted transaction alert was expected'
+%%       14866.0 ns  Alert  WARNING             TB seq.             check_value(int, 10) => Failed. Value was 14. Expected 10. 'Unwanted transaction alert was expected'
+%%       14866.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 1 to 0
+%%       14866.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 123. Expected 93. 'Unwanted transaction alert was expected'
+%%       14866.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 124. Expected 93. 'Unwanted transaction alert was expected'
+%%       14866.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 125. Expected 93. 'Unwanted transaction alert was expected'
+%%       14866.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 126. Expected 93. 'Unwanted transaction alert was expected'
+%%       14866.0 ns  Alert  WARNING             TB seq.             check_value(int, 93) => Failed. Value was 127. Expected 93. 'Unwanted transaction alert was expected'
+%%       14866.0 ns  Alert  WARNING             TB seq.             check_value(int, 19) => Failed. Value was 23. Expected 19. 'Unwanted transaction alert was expected'
+%%       14866.0 ns  Alert  WARNING             TB seq.             check_value(int, 10) => Failed. Value was 14. Expected 10. 'Unwanted transaction alert was expected'
+%%       14874.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from 0 to U
+%%       14890.0 ns  Alert  ERROR               GMII_VVC,0,RX       Unwanted transaction detected. rxdv changed from L to U
+%%       14923.0 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.             await_uvvm_completion() => OK. All VVCs are inactive. Condition occurred after 1 ns
+%%       14923.0 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.             await_uvvm_completion()() => OK. All UVVM scoreboards are empty. Condition occurred after 0 ns
 %% 
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%       14699.0 ns  DONE   PASSED  gmii_vvc_tb  Passed: 131  Affirmations Checked: 131
-%%    Expected      Failures: -10  Errors: -13  Warnings: 0  Passed: 0
+%%       14923.0 ns  DONE   FAILED  gmii_vvc_tb  Total Error(s) = 130  Failures: 0  Errors: 0  Warnings: 130  Passed: 131  Affirmations Checked: 131
+%%    Expected      Failures: -14  Errors: -25  Warnings: 0  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
-%%    Default       Failures: 10  Errors: 13  Warnings: 0  Passed: 0
+%%    Default       Failures: 14  Errors: 25  Warnings: 130  Passed: 0
 %%    OSVVM         Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %% ============================================================================================================================================================================
 %% 
 %% 
 %% 
-%%       14699.0 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
+%%       14923.0 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

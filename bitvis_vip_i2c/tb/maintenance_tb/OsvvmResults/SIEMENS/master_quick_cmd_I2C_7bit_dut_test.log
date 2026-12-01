@@ -356,15 +356,15 @@
 %%     1010372.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"02A", rw_bit: 0)=> Setting stop condition.
 %%     1011657.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"02A", rw_bit: 0)=> OK, slave response was true, expected true. ' 'Pinging
 %%:                                                                 existing I2C slave'  [10]'
-%%     1011757.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       i2c_master_quick_command(I2C_VVC,3): 'Pinging nonexistant I2C slave'. [12]
-%%     1011757.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"066", rw_bit: 0)=> Awaiting start condition. ' 'Pinging nonexistant I2C slave'  [12]'
-%%     1012157.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"066", rw_bit: 0)=> Transmitting address. ' 'Pinging nonexistant I2C slave'  [12]'
-%%     1020957.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"066", rw_bit: 0)=> Address transmitted. ' 'Pinging nonexistant I2C slave'  [12]'
-%%     1020957.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"066", rw_bit: 0)=> Checking ACK. ' 'Pinging nonexistant I2C slave'  [12]'
-%%     1022057.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"066", rw_bit: 0)=> ACK was false. ' 'Pinging nonexistant I2C slave'  [12]'
+%%     1011757.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       i2c_master_quick_command(I2C_VVC,3): 'Pinging nonexistent I2C slave'. [12]
+%%     1011757.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"066", rw_bit: 0)=> Awaiting start condition. ' 'Pinging nonexistent I2C slave'  [12]'
+%%     1012157.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"066", rw_bit: 0)=> Transmitting address. ' 'Pinging nonexistent I2C slave'  [12]'
+%%     1020957.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"066", rw_bit: 0)=> Address transmitted. ' 'Pinging nonexistent I2C slave'  [12]'
+%%     1020957.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"066", rw_bit: 0)=> Checking ACK. ' 'Pinging nonexistent I2C slave'  [12]'
+%%     1022057.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"066", rw_bit: 0)=> ACK was false. ' 'Pinging nonexistent I2C slave'  [12]'
 %%     1022057.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"066", rw_bit: 0)=> Setting stop condition.
 %%     1023342.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"066", rw_bit: 0)=> OK, slave response was false, expected false. ' 'Pinging
-%%:                                                                 nonexistant I2C slave'  [12]'
+%%:                                                                 nonexistent I2C slave'  [12]'
 %%     1023442.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       i2c_master_quick_command(I2C_VVC,3): 'Pinging existing I2C slave'. [14]
 %%     1023442.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"02A", rw_bit: 0)=> Awaiting start condition. ' 'Pinging existing I2C slave'  [14]'
 %%     1023842.5 ns  Log    ID_BFM              I2C_VVC,3           i2c_master_quick_command (A:x"02A", rw_bit: 0)=> Transmitting address. ' 'Pinging existing I2C slave'  [14]'

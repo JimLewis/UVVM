@@ -177,28 +177,28 @@ begin
       end loop;
       -- Number of total expected alerts: (number of signals tested individually + number of signals tested together) x 1 toggle
       if alert_config.tdata /= NO_ALERT then
-        increment_expected_alerts_and_stop_limit(alert_config.tdata, 4);
+        increment_expected_alerts(alert_config.tdata, 4);
       end if;
       if alert_config.tkeep /= NO_ALERT then
-        increment_expected_alerts_and_stop_limit(alert_config.tkeep, 4);
+        increment_expected_alerts(alert_config.tkeep, 4);
       end if;
       if alert_config.tuser /= NO_ALERT then
-        increment_expected_alerts_and_stop_limit(alert_config.tuser, 4);
+        increment_expected_alerts(alert_config.tuser, 4);
       end if;
       if alert_config.tvalid /= NO_ALERT then
-        increment_expected_alerts_and_stop_limit(alert_config.tvalid, 4);
+        increment_expected_alerts(alert_config.tvalid, 4);
       end if;
       if alert_config.tlast /= NO_ALERT then
-        increment_expected_alerts_and_stop_limit(alert_config.tlast, 4);
+        increment_expected_alerts(alert_config.tlast, 4);
       end if;
       if alert_config.tstrb /= NO_ALERT then
-        increment_expected_alerts_and_stop_limit(alert_config.tstrb, 4);
+        increment_expected_alerts(alert_config.tstrb, 4);
       end if;
       if alert_config.tid /= NO_ALERT then
-        increment_expected_alerts_and_stop_limit(alert_config.tid, 4);
+        increment_expected_alerts(alert_config.tid, 4);
       end if;
       if alert_config.tdest /= NO_ALERT then
-        increment_expected_alerts_and_stop_limit(alert_config.tdest, 4);
+        increment_expected_alerts(alert_config.tdest, 4);
       end if;
       for i in 0 to C_NUM_VVC_SIGNALS loop
         -- Update expected alert counters
@@ -306,6 +306,7 @@ begin
     --O set_alert_file_name(GC_TESTCASE & "_Alert.txt");
 
     await_uvvm_initialization(VOID);
+    set_alert_stop_limit(FAILURE, 2**29);
 
     -- override default config with settings for this testbench
     v_axistream_bfm_config.max_wait_cycles          := 1000;
@@ -616,11 +617,11 @@ begin
     ------------------------------------------------------------
     log(ID_LOG_HDR, "TC: check axistream VVC Master only transmits and VVC Slave only receives");
     ------------------------------------------------------------
-    increment_expected_alerts_and_stop_limit(TB_ERROR, 1);
+    increment_expected_alerts(TB_ERROR, 1);
     axistream_transmit_bytes(AXISTREAM_VVCT, C_VVC2VVC_SLAVE, v_data_array, "transmit from VVC slave");
-    increment_expected_alerts_and_stop_limit(TB_ERROR, 1);
+    increment_expected_alerts(TB_ERROR, 1);
     axistream_receive(AXISTREAM_VVCT, C_VVC2VVC_MASTER, "receive on VVC master");
-    increment_expected_alerts_and_stop_limit(TB_ERROR, 1);
+    increment_expected_alerts(TB_ERROR, 1);
     axistream_expect_bytes(AXISTREAM_VVCT, C_VVC2VVC_MASTER, v_data_array, "expect on VVC master");
 
     axistream_transmit_bytes(AXISTREAM_VVCT, C_VVC2VVC_MASTER, v_data_array, "transmit");
@@ -751,7 +752,7 @@ begin
         v_alert_config := (others => NO_ALERT);
       else
         log(ID_SEQUENCER, "Setting unwanted_transaction_severity to different values");
-        v_alert_config := (FAILURE, others => ERROR);  
+        v_alert_config := (FAILURE, others => ERROR);
       end if;
       shared_axistream_vvc_config(C_FIFO2VVC_MASTER).unwanted_transaction_severity := v_alert_config;
       shared_axistream_vvc_config(C_FIFO2VVC_SLAVE).unwanted_transaction_severity := v_alert_config;

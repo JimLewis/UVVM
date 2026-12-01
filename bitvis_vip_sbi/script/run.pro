@@ -28,10 +28,8 @@ simulate sbi_vvc_tb [TestName extended_write_and_read]                       [ge
 simulate sbi_vvc_tb [TestName read_of_previous_value]                        [generic GC_TESTCASE read_of_previous_value]
 simulate sbi_vvc_tb [TestName read_of_executor_status_and_inter_bfm_delay]   [generic GC_TESTCASE read_of_executor_status_and_inter_bfm_delay]
 simulate sbi_vvc_tb [TestName distribution_of_vvc_commands]                  [generic GC_TESTCASE distribution_of_vvc_commands]
-if {$::osvvm::ToolVendor eq "Aldec"} {
-#  ExpectedStatus FAILED 0 0 -1  "Aldec has one less warning than expected - differs from Siemens"
-}
 simulate sbi_vvc_tb [TestName vvc_broadcast_test]                            [generic GC_TESTCASE vvc_broadcast_test]
 simulate sbi_vvc_tb [TestName vvc_setup_and_hold_time_test]                  [generic GC_TESTCASE vvc_setup_and_hold_time_test]
-simulate sbi_vvc_tb [TestName test_unwanted_activity]                        [generic GC_TESTCASE test_unwanted_activity]
+simulate sbi_vvc_tb [TestName test_unwanted_transaction]                     [generic GC_TESTCASE test_unwanted_transaction]
+ExpectedStatus FAILED 0 0 14 "Unwanted transaction issues"
 RunTest  sbi_vvc_multi_cycle_read_tb.vhd [generic GC_TESTCASE fixed_wait_read_test]

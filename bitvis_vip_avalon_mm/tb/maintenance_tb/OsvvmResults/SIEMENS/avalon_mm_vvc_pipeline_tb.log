@@ -311,10 +311,32 @@
 %%     1036392.5 ns  Log    PASSED              TB seq.             check_value(bool, true) => OK. Value was true. 'Readback OK via fetch_result()'
 %%     1036392.5 ns  Log    PASSED              TB seq.             check_value(slv, x"10100011") => OK. Value was x"10100011". 'Readback data via fetch_result()'
 %% 
+%% 
+%%     1036392.5 ns  Log    ID_LOG_HDR          TB seq.             Test that pipelined read and check publish separate request and response sub-transactions
+%% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+%%     1036392.5 ns  Log    ID_CMD_EXECUTOR     AVALON_MM_VVC,1     avalon_mm_read(AVALON_MM_VVC,1, x"0") - Will be executed  [68]
+%%     1036410.0 ns  Log    ID_BFM              AVALON_MM_VVC,1     avalon_mm_read_request(A:x"000000") completed. ' 'Pipelined read: READ request + READ_RESPONSE response'  [68]'
+%%     1036410.0 ns  Log    ID_CMD_EXECUTOR     AVALON_MM_VVC_RR,1  avalon_mm_read(AVALON_MM_VVC,1, x"0") - Will be executed  [68]
+%%     1036470.0 ns  Log    ID_BFM              AVALON_MM_VVC_RR,1  readdatavalid was active after 7 clock cycles
+%%     1036472.5 ns  Log    ID_BFM              AVALON_MM_VVC_RR,1  avalon_mm_read_response(A:x"000000")=> x"ABBA000". ' 'Pipelined read: READ request + READ_RESPONSE response'  [68]'
+%%     1037472.5 ns  Log    PASSED              TB seq.             check_value(int, 5) => OK. Value was 5. 'Pipelined read completes exactly one READ request sub-transaction'
+%%     1037472.5 ns  Log    PASSED              TB seq.             check_value(int, 5) => OK. Value was 5. 'Pipelined read completes exactly one READ_RESPONSE response sub-transaction'
+%%     1037472.5 ns  Log    PASSED              TB seq.             check_value(int, 68) => OK. Value was 68. 'READ request sub-transaction carries the issued cmd_idx'
+%%     1037472.5 ns  Log    PASSED              TB seq.             check_value(int, 68) => OK. Value was 68. 'READ_RESPONSE response sub-transaction carries the same cmd_idx as the request'
+%%     1037472.5 ns  Log    ID_CMD_EXECUTOR     AVALON_MM_VVC,1     avalon_mm_check(AVALON_MM_VVC,1, x"0", x"0ABBA000") - Will be executed  [70]
+%%     1037490.0 ns  Log    ID_CMD_EXECUTOR     AVALON_MM_VVC_RR,1  avalon_mm_check(AVALON_MM_VVC,1, x"0", x"0ABBA000") - Will be executed  [70]
+%%     1037550.0 ns  Log    ID_BFM              AVALON_MM_VVC_RR,1  readdatavalid was active after 7 clock cycles
+%%     1037552.5 ns  Log    ID_BFM              AVALON_MM_VVC_RR,1  avalon_mm_check_response(A:x"000000", x"0ABBA000")=> OK, received data = x"ABBA000". ' 'Pipelined check:
+%%:                                                                 CHECK request + CHECK_RESPONSE response'  [70]'
+%%     1038552.5 ns  Log    PASSED              TB seq.             check_value(int, 23) => OK. Value was 23. 'Pipelined check completes exactly one CHECK request sub-transaction'
+%%     1038552.5 ns  Log    PASSED              TB seq.             check_value(int, 23) => OK. Value was 23. 'Pipelined check completes exactly one CHECK_RESPONSE response sub-transaction'
+%%     1038552.5 ns  Log    PASSED              TB seq.             check_value(int, 70) => OK. Value was 70. 'CHECK request sub-transaction carries the issued cmd_idx'
+%%     1038552.5 ns  Log    PASSED              TB seq.             check_value(int, 70) => OK. Value was 70. 'CHECK_RESPONSE response sub-transaction carries the same cmd_idx as the request'
+%% 
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%     1036393.5 ns  DONE   PASSED  avalon_mm_vvc_pipeline_tb  Passed: 17  Affirmations Checked: 17
+%%     1038553.5 ns  DONE   PASSED  avalon_mm_vvc_pipeline_tb  Passed: 25  Affirmations Checked: 25
 %%    Expected      Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %%    Default       Failures: 0  Errors: 0  Warnings: 0  Passed: 0
@@ -323,5 +345,5 @@
 %% 
 %% 
 %% 
-%%     1036393.5 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
+%%     1038553.5 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

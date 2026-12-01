@@ -1568,9 +1568,9 @@
 %%       61172.0 ns  Log    ID_BFM              AVALON_MM_VVC_RR,2  avalon_mm_check_response(A:x"00000000", x"98765432")=> OK, received data = x"98765432". ' 'Checking the DUT'  [563]'
 %% 
 %% 
-%%       61172.0 ns  Log    ID_LOG_HDR          TB seq.             Testing Unwanted Activity Detection in VVC
+%%       61172.0 ns  Log    ID_LOG_HDR          TB seq.             Testing Unwanted Transaction Detection in VVC
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-%%       61172.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_activity_severity to ERROR
+%%       61172.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to default
 %%       61172.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
 %%       61172.0 ns  Log    ID_CMD_EXECUTOR     AVALON_MM_VVC,1     avalon_mm_write(AVALON_MM_VVC,1, x"0", x"ABBA1111") - Will be executed  [566]
 %%       61182.0 ns  Log    ID_BFM              AVALON_MM_VVC,1     avalon_mm_write(A:x"00000000", x"ABBA1111") completed. ' 'Writing to the DUT'  [566]'
@@ -1579,27 +1579,78 @@
 %%       61202.0 ns  Log    ID_BFM              AVALON_MM_VVC_RR,1  avalon_mm_check_response(A:x"00000000", x"ABBA1111")=> OK, received data = x"ABBA1111". ' 'Checking the DUT'  [568]'
 %%       61202.0 ns  Log    ID_SEQUENCER        TB seq.             Wait 100 ns
 %%       61302.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
-%%       61302.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. readdata changed from x"ABBA1111" to x"5445EEEE"
-%%       61302.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. readdatavalid changed from 0 to 1
-%%       61302.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. response changed from x"0" to x"3"
-%%       61302.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. waitrequest changed from 0 to 1
-%%       61302.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. irq changed from 0 to 1
-%%       61312.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. readdata changed from x"5445EEEE" to x"ABBA1111"
-%%       61312.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. readdatavalid changed from 1 to 0
-%%       61312.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. response changed from x"3" to x"0"
-%%       61312.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. waitrequest changed from 1 to 0
-%%       61312.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. irq changed from 1 to 0
-%%       61312.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. readdata changed from x"ABBA1111" to x"5445EEEE"
-%%       61317.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. readdata changed from x"5445EEEE" to x"ABBA1111"
-%%       61317.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. response changed from x"0" to x"3"
-%%       61318.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. response changed from x"3" to x"0"
-%%       61318.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. waitrequest changed from 0 to 1
-%%       61328.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. waitrequest changed from 1 to 0
-%%       61328.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. readdatavalid changed from 0 to 1
-%%       61329.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. readdatavalid changed from 1 to 0
-%%       61329.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. irq changed from 0 to 1
-%%       61330.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted activity detected. irq changed from 1 to 0
-%%       61330.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_activity_severity to FAILURE
+%%       61302.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 0 to 1
+%%       61312.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 1. Expected 0. 'Unwanted transaction alert was expected'
+%%       61312.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 1 to 0
+%%       61312.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 8. Expected 7. 'Unwanted transaction alert was expected'
+%%       61312.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 9. Expected 7. 'Unwanted transaction alert was expected'
+%%       61312.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 10. Expected 7. 'Unwanted transaction alert was expected'
+%%       61312.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 11. Expected 7. 'Unwanted transaction alert was expected'
+%%       61312.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 12. Expected 7. 'Unwanted transaction alert was expected'
+%%       61312.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 2. Expected 0. 'Unwanted transaction alert was expected'
+%%       61317.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 14. Expected 7. 'Unwanted transaction alert was expected'
+%%       61317.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 15. Expected 7. 'Unwanted transaction alert was expected'
+%%       61317.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 16. Expected 7. 'Unwanted transaction alert was expected'
+%%       61317.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 17. Expected 7. 'Unwanted transaction alert was expected'
+%%       61317.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 18. Expected 7. 'Unwanted transaction alert was expected'
+%%       61317.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 2. Expected 0. 'Unwanted transaction alert was expected'
+%%       61317.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 20. Expected 7. 'Unwanted transaction alert was expected'
+%%       61317.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 21. Expected 7. 'Unwanted transaction alert was expected'
+%%       61317.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 22. Expected 7. 'Unwanted transaction alert was expected'
+%%       61317.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 23. Expected 7. 'Unwanted transaction alert was expected'
+%%       61317.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 24. Expected 7. 'Unwanted transaction alert was expected'
+%%       61317.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 2. Expected 0. 'Unwanted transaction alert was expected'
+%%       61318.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 26. Expected 7. 'Unwanted transaction alert was expected'
+%%       61318.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 27. Expected 7. 'Unwanted transaction alert was expected'
+%%       61318.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 28. Expected 7. 'Unwanted transaction alert was expected'
+%%       61318.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 29. Expected 7. 'Unwanted transaction alert was expected'
+%%       61318.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 30. Expected 7. 'Unwanted transaction alert was expected'
+%%       61318.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 2. Expected 0. 'Unwanted transaction alert was expected'
+%%       61318.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 32. Expected 7. 'Unwanted transaction alert was expected'
+%%       61318.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 33. Expected 7. 'Unwanted transaction alert was expected'
+%%       61318.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 34. Expected 7. 'Unwanted transaction alert was expected'
+%%       61318.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 35. Expected 7. 'Unwanted transaction alert was expected'
+%%       61318.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 36. Expected 7. 'Unwanted transaction alert was expected'
+%%       61318.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 2. Expected 0. 'Unwanted transaction alert was expected'
+%%       61328.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 38. Expected 7. 'Unwanted transaction alert was expected'
+%%       61328.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 39. Expected 7. 'Unwanted transaction alert was expected'
+%%       61328.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 40. Expected 7. 'Unwanted transaction alert was expected'
+%%       61328.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 41. Expected 7. 'Unwanted transaction alert was expected'
+%%       61328.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 42. Expected 7. 'Unwanted transaction alert was expected'
+%%       61328.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 2. Expected 0. 'Unwanted transaction alert was expected'
+%%       61328.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 44. Expected 7. 'Unwanted transaction alert was expected'
+%%       61328.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 45. Expected 7. 'Unwanted transaction alert was expected'
+%%       61328.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 46. Expected 7. 'Unwanted transaction alert was expected'
+%%       61328.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 47. Expected 7. 'Unwanted transaction alert was expected'
+%%       61328.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 48. Expected 7. 'Unwanted transaction alert was expected'
+%%       61328.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 2. Expected 0. 'Unwanted transaction alert was expected'
+%%       61328.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 0 to 1
+%%       61329.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 50. Expected 7. 'Unwanted transaction alert was expected'
+%%       61329.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 51. Expected 7. 'Unwanted transaction alert was expected'
+%%       61329.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 52. Expected 7. 'Unwanted transaction alert was expected'
+%%       61329.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 53. Expected 7. 'Unwanted transaction alert was expected'
+%%       61329.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 54. Expected 7. 'Unwanted transaction alert was expected'
+%%       61329.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 3. Expected 0. 'Unwanted transaction alert was expected'
+%%       61329.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 1 to 0
+%%       61329.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 56. Expected 7. 'Unwanted transaction alert was expected'
+%%       61329.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 57. Expected 7. 'Unwanted transaction alert was expected'
+%%       61329.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 58. Expected 7. 'Unwanted transaction alert was expected'
+%%       61329.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 59. Expected 7. 'Unwanted transaction alert was expected'
+%%       61329.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 60. Expected 7. 'Unwanted transaction alert was expected'
+%%       61329.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 4. Expected 0. 'Unwanted transaction alert was expected'
+%%       61330.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 62. Expected 7. 'Unwanted transaction alert was expected'
+%%       61330.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 63. Expected 7. 'Unwanted transaction alert was expected'
+%%       61330.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 64. Expected 7. 'Unwanted transaction alert was expected'
+%%       61330.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 65. Expected 7. 'Unwanted transaction alert was expected'
+%%       61330.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 66. Expected 7. 'Unwanted transaction alert was expected'
+%%       61330.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 4. Expected 0. 'Unwanted transaction alert was expected'
+%%       61330.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 68. Expected 7. 'Unwanted transaction alert was expected'
+%%       61330.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 69. Expected 7. 'Unwanted transaction alert was expected'
+%%       61330.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 70. Expected 7. 'Unwanted transaction alert was expected'
+%%       61330.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 71. Expected 7. 'Unwanted transaction alert was expected'
+%%       61330.0 ns  Alert  WARNING             TB seq.             check_value(int, 7) => Failed. Value was 72. Expected 7. 'Unwanted transaction alert was expected'
+%%       61330.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 4. Expected 0. 'Unwanted transaction alert was expected'
+%%       61330.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to ERROR
 %%       61330.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
 %%       61330.0 ns  Log    ID_CMD_EXECUTOR     AVALON_MM_VVC,1     avalon_mm_write(AVALON_MM_VVC,1, x"0", x"ABBA1111") - Will be executed  [570]
 %%       61342.0 ns  Log    ID_BFM              AVALON_MM_VVC,1     avalon_mm_write(A:x"00000000", x"ABBA1111") completed. ' 'Writing to the DUT'  [570]'
@@ -1607,27 +1658,94 @@
 %%       61360.0 ns  Log    ID_CMD_EXECUTOR     AVALON_MM_VVC_RR,1  avalon_mm_check(AVALON_MM_VVC,1, x"0", x"ABBA1111") - Will be executed  [572]
 %%       61362.0 ns  Log    ID_BFM              AVALON_MM_VVC_RR,1  avalon_mm_check_response(A:x"00000000", x"ABBA1111")=> OK, received data = x"ABBA1111". ' 'Checking the DUT'  [572]'
 %%       61362.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
-%%       61362.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. readdata changed from x"ABBA1111" to x"5445EEEE"
-%%       61362.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. readdatavalid changed from 0 to 1
-%%       61362.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. response changed from x"0" to x"3"
-%%       61362.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. waitrequest changed from 0 to 1
-%%       61362.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. irq changed from 0 to 1
-%%       61372.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. readdata changed from x"5445EEEE" to x"ABBA1111"
-%%       61372.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. readdatavalid changed from 1 to 0
-%%       61372.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. response changed from x"3" to x"0"
-%%       61372.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. waitrequest changed from 1 to 0
-%%       61372.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. irq changed from 1 to 0
-%%       61372.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. readdata changed from x"ABBA1111" to x"5445EEEE"
-%%       61377.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. readdata changed from x"5445EEEE" to x"ABBA1111"
-%%       61377.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. response changed from x"0" to x"3"
-%%       61378.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. response changed from x"3" to x"0"
-%%       61378.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. waitrequest changed from 0 to 1
-%%       61388.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. waitrequest changed from 1 to 0
-%%       61388.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. readdatavalid changed from 0 to 1
-%%       61389.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. readdatavalid changed from 1 to 0
-%%       61389.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. irq changed from 0 to 1
-%%       61390.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted activity detected. irq changed from 1 to 0
-%%       61390.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_activity_severity to NO_ALERT
+%%       61362.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdata changed from x"ABBA1111" to x"5445EEEE"
+%%       61362.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 0 to 1
+%%       61362.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. response changed from x"0" to x"3"
+%%       61362.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. waitrequest changed from 0 to 1
+%%       61362.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. irq changed from 0 to 1
+%%       61372.0 ns  Alert  WARNING             TB seq.             check_value(int, 4) => Failed. Value was 9. Expected 4. 'Unwanted transaction alert was expected'
+%%       61372.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdata changed from x"5445EEEE" to x"ABBA1111"
+%%       61372.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 1 to 0
+%%       61372.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. response changed from x"3" to x"0"
+%%       61372.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. waitrequest changed from 1 to 0
+%%       61372.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. irq changed from 1 to 0
+%%       61372.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 75. Expected 74. 'Unwanted transaction alert was expected'
+%%       61372.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 76. Expected 74. 'Unwanted transaction alert was expected'
+%%       61372.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 77. Expected 74. 'Unwanted transaction alert was expected'
+%%       61372.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 78. Expected 74. 'Unwanted transaction alert was expected'
+%%       61372.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 79. Expected 74. 'Unwanted transaction alert was expected'
+%%       61372.0 ns  Alert  WARNING             TB seq.             check_value(int, 4) => Failed. Value was 14. Expected 4. 'Unwanted transaction alert was expected'
+%%       61372.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdata changed from x"ABBA1111" to x"5445EEEE"
+%%       61377.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 81. Expected 74. 'Unwanted transaction alert was expected'
+%%       61377.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 82. Expected 74. 'Unwanted transaction alert was expected'
+%%       61377.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 83. Expected 74. 'Unwanted transaction alert was expected'
+%%       61377.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 84. Expected 74. 'Unwanted transaction alert was expected'
+%%       61377.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 85. Expected 74. 'Unwanted transaction alert was expected'
+%%       61377.0 ns  Alert  WARNING             TB seq.             check_value(int, 4) => Failed. Value was 15. Expected 4. 'Unwanted transaction alert was expected'
+%%       61377.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdata changed from x"5445EEEE" to x"ABBA1111"
+%%       61377.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 87. Expected 74. 'Unwanted transaction alert was expected'
+%%       61377.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 88. Expected 74. 'Unwanted transaction alert was expected'
+%%       61377.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 89. Expected 74. 'Unwanted transaction alert was expected'
+%%       61377.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 90. Expected 74. 'Unwanted transaction alert was expected'
+%%       61377.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 91. Expected 74. 'Unwanted transaction alert was expected'
+%%       61377.0 ns  Alert  WARNING             TB seq.             check_value(int, 4) => Failed. Value was 16. Expected 4. 'Unwanted transaction alert was expected'
+%%       61377.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. response changed from x"0" to x"3"
+%%       61378.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 93. Expected 74. 'Unwanted transaction alert was expected'
+%%       61378.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 94. Expected 74. 'Unwanted transaction alert was expected'
+%%       61378.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 95. Expected 74. 'Unwanted transaction alert was expected'
+%%       61378.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 96. Expected 74. 'Unwanted transaction alert was expected'
+%%       61378.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 97. Expected 74. 'Unwanted transaction alert was expected'
+%%       61378.0 ns  Alert  WARNING             TB seq.             check_value(int, 4) => Failed. Value was 17. Expected 4. 'Unwanted transaction alert was expected'
+%%       61378.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. response changed from x"3" to x"0"
+%%       61378.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 99. Expected 74. 'Unwanted transaction alert was expected'
+%%       61378.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 100. Expected 74. 'Unwanted transaction alert was expected'
+%%       61378.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 101. Expected 74. 'Unwanted transaction alert was expected'
+%%       61378.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 102. Expected 74. 'Unwanted transaction alert was expected'
+%%       61378.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 103. Expected 74. 'Unwanted transaction alert was expected'
+%%       61378.0 ns  Alert  WARNING             TB seq.             check_value(int, 4) => Failed. Value was 18. Expected 4. 'Unwanted transaction alert was expected'
+%%       61378.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. waitrequest changed from 0 to 1
+%%       61388.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 105. Expected 74. 'Unwanted transaction alert was expected'
+%%       61388.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 106. Expected 74. 'Unwanted transaction alert was expected'
+%%       61388.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 107. Expected 74. 'Unwanted transaction alert was expected'
+%%       61388.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 108. Expected 74. 'Unwanted transaction alert was expected'
+%%       61388.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 109. Expected 74. 'Unwanted transaction alert was expected'
+%%       61388.0 ns  Alert  WARNING             TB seq.             check_value(int, 4) => Failed. Value was 19. Expected 4. 'Unwanted transaction alert was expected'
+%%       61388.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. waitrequest changed from 1 to 0
+%%       61388.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 111. Expected 74. 'Unwanted transaction alert was expected'
+%%       61388.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 112. Expected 74. 'Unwanted transaction alert was expected'
+%%       61388.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 113. Expected 74. 'Unwanted transaction alert was expected'
+%%       61388.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 114. Expected 74. 'Unwanted transaction alert was expected'
+%%       61388.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 115. Expected 74. 'Unwanted transaction alert was expected'
+%%       61388.0 ns  Alert  WARNING             TB seq.             check_value(int, 4) => Failed. Value was 20. Expected 4. 'Unwanted transaction alert was expected'
+%%       61388.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 0 to 1
+%%       61389.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 117. Expected 74. 'Unwanted transaction alert was expected'
+%%       61389.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 118. Expected 74. 'Unwanted transaction alert was expected'
+%%       61389.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 119. Expected 74. 'Unwanted transaction alert was expected'
+%%       61389.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 120. Expected 74. 'Unwanted transaction alert was expected'
+%%       61389.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 121. Expected 74. 'Unwanted transaction alert was expected'
+%%       61389.0 ns  Alert  WARNING             TB seq.             check_value(int, 4) => Failed. Value was 21. Expected 4. 'Unwanted transaction alert was expected'
+%%       61389.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 1 to 0
+%%       61389.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 123. Expected 74. 'Unwanted transaction alert was expected'
+%%       61389.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 124. Expected 74. 'Unwanted transaction alert was expected'
+%%       61389.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 125. Expected 74. 'Unwanted transaction alert was expected'
+%%       61389.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 126. Expected 74. 'Unwanted transaction alert was expected'
+%%       61389.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 127. Expected 74. 'Unwanted transaction alert was expected'
+%%       61389.0 ns  Alert  WARNING             TB seq.             check_value(int, 4) => Failed. Value was 22. Expected 4. 'Unwanted transaction alert was expected'
+%%       61389.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. irq changed from 0 to 1
+%%       61390.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 129. Expected 74. 'Unwanted transaction alert was expected'
+%%       61390.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 130. Expected 74. 'Unwanted transaction alert was expected'
+%%       61390.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 131. Expected 74. 'Unwanted transaction alert was expected'
+%%       61390.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 132. Expected 74. 'Unwanted transaction alert was expected'
+%%       61390.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 133. Expected 74. 'Unwanted transaction alert was expected'
+%%       61390.0 ns  Alert  WARNING             TB seq.             check_value(int, 4) => Failed. Value was 23. Expected 4. 'Unwanted transaction alert was expected'
+%%       61390.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. irq changed from 1 to 0
+%%       61390.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 135. Expected 74. 'Unwanted transaction alert was expected'
+%%       61390.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 136. Expected 74. 'Unwanted transaction alert was expected'
+%%       61390.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 137. Expected 74. 'Unwanted transaction alert was expected'
+%%       61390.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 138. Expected 74. 'Unwanted transaction alert was expected'
+%%       61390.0 ns  Alert  WARNING             TB seq.             check_value(int, 74) => Failed. Value was 139. Expected 74. 'Unwanted transaction alert was expected'
+%%       61390.0 ns  Alert  WARNING             TB seq.             check_value(int, 4) => Failed. Value was 24. Expected 4. 'Unwanted transaction alert was expected'
+%%       61390.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to FAILURE
 %%       61390.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
 %%       61390.0 ns  Log    ID_CMD_EXECUTOR     AVALON_MM_VVC,1     avalon_mm_write(AVALON_MM_VVC,1, x"0", x"ABBA1111") - Will be executed  [574]
 %%       61402.0 ns  Log    ID_BFM              AVALON_MM_VVC,1     avalon_mm_write(A:x"00000000", x"ABBA1111") completed. ' 'Writing to the DUT'  [574]'
@@ -1635,18 +1753,220 @@
 %%       61420.0 ns  Log    ID_CMD_EXECUTOR     AVALON_MM_VVC_RR,1  avalon_mm_check(AVALON_MM_VVC,1, x"0", x"ABBA1111") - Will be executed  [576]
 %%       61422.0 ns  Log    ID_BFM              AVALON_MM_VVC_RR,1  avalon_mm_check_response(A:x"00000000", x"ABBA1111")=> OK, received data = x"ABBA1111". ' 'Checking the DUT'  [576]'
 %%       61422.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
+%%       61422.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. readdata changed from x"ABBA1111" to x"5445EEEE"
+%%       61422.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 0 to 1
+%%       61422.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. response changed from x"0" to x"3"
+%%       61422.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. waitrequest changed from 0 to 1
+%%       61422.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. irq changed from 0 to 1
+%%       61432.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 5. Expected 0. 'Unwanted transaction alert was expected'
+%%       61432.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. readdata changed from x"5445EEEE" to x"ABBA1111"
+%%       61432.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 1 to 0
+%%       61432.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. response changed from x"3" to x"0"
+%%       61432.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. waitrequest changed from 1 to 0
+%%       61432.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. irq changed from 1 to 0
+%%       61432.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 142. Expected 141. 'Unwanted transaction alert was expected'
+%%       61432.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 143. Expected 141. 'Unwanted transaction alert was expected'
+%%       61432.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 144. Expected 141. 'Unwanted transaction alert was expected'
+%%       61432.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 145. Expected 141. 'Unwanted transaction alert was expected'
+%%       61432.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 146. Expected 141. 'Unwanted transaction alert was expected'
+%%       61432.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 10. Expected 0. 'Unwanted transaction alert was expected'
+%%       61432.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. readdata changed from x"ABBA1111" to x"5445EEEE"
+%%       61437.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 148. Expected 141. 'Unwanted transaction alert was expected'
+%%       61437.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 149. Expected 141. 'Unwanted transaction alert was expected'
+%%       61437.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 150. Expected 141. 'Unwanted transaction alert was expected'
+%%       61437.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 151. Expected 141. 'Unwanted transaction alert was expected'
+%%       61437.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 152. Expected 141. 'Unwanted transaction alert was expected'
+%%       61437.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 11. Expected 0. 'Unwanted transaction alert was expected'
+%%       61437.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. readdata changed from x"5445EEEE" to x"ABBA1111"
+%%       61437.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 154. Expected 141. 'Unwanted transaction alert was expected'
+%%       61437.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 155. Expected 141. 'Unwanted transaction alert was expected'
+%%       61437.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 156. Expected 141. 'Unwanted transaction alert was expected'
+%%       61437.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 157. Expected 141. 'Unwanted transaction alert was expected'
+%%       61437.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 158. Expected 141. 'Unwanted transaction alert was expected'
+%%       61437.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 12. Expected 0. 'Unwanted transaction alert was expected'
+%%       61437.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. response changed from x"0" to x"3"
+%%       61438.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 160. Expected 141. 'Unwanted transaction alert was expected'
+%%       61438.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 161. Expected 141. 'Unwanted transaction alert was expected'
+%%       61438.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 162. Expected 141. 'Unwanted transaction alert was expected'
+%%       61438.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 163. Expected 141. 'Unwanted transaction alert was expected'
+%%       61438.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 164. Expected 141. 'Unwanted transaction alert was expected'
+%%       61438.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 13. Expected 0. 'Unwanted transaction alert was expected'
+%%       61438.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. response changed from x"3" to x"0"
+%%       61438.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 166. Expected 141. 'Unwanted transaction alert was expected'
+%%       61438.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 167. Expected 141. 'Unwanted transaction alert was expected'
+%%       61438.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 168. Expected 141. 'Unwanted transaction alert was expected'
+%%       61438.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 169. Expected 141. 'Unwanted transaction alert was expected'
+%%       61438.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 170. Expected 141. 'Unwanted transaction alert was expected'
+%%       61438.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 14. Expected 0. 'Unwanted transaction alert was expected'
+%%       61438.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. waitrequest changed from 0 to 1
+%%       61448.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 172. Expected 141. 'Unwanted transaction alert was expected'
+%%       61448.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 173. Expected 141. 'Unwanted transaction alert was expected'
+%%       61448.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 174. Expected 141. 'Unwanted transaction alert was expected'
+%%       61448.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 175. Expected 141. 'Unwanted transaction alert was expected'
+%%       61448.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 176. Expected 141. 'Unwanted transaction alert was expected'
+%%       61448.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 15. Expected 0. 'Unwanted transaction alert was expected'
+%%       61448.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. waitrequest changed from 1 to 0
+%%       61448.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 178. Expected 141. 'Unwanted transaction alert was expected'
+%%       61448.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 179. Expected 141. 'Unwanted transaction alert was expected'
+%%       61448.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 180. Expected 141. 'Unwanted transaction alert was expected'
+%%       61448.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 181. Expected 141. 'Unwanted transaction alert was expected'
+%%       61448.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 182. Expected 141. 'Unwanted transaction alert was expected'
+%%       61448.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 16. Expected 0. 'Unwanted transaction alert was expected'
+%%       61448.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 0 to 1
+%%       61449.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 184. Expected 141. 'Unwanted transaction alert was expected'
+%%       61449.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 185. Expected 141. 'Unwanted transaction alert was expected'
+%%       61449.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 186. Expected 141. 'Unwanted transaction alert was expected'
+%%       61449.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 187. Expected 141. 'Unwanted transaction alert was expected'
+%%       61449.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 188. Expected 141. 'Unwanted transaction alert was expected'
+%%       61449.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 17. Expected 0. 'Unwanted transaction alert was expected'
+%%       61449.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 1 to 0
+%%       61449.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 190. Expected 141. 'Unwanted transaction alert was expected'
+%%       61449.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 191. Expected 141. 'Unwanted transaction alert was expected'
+%%       61449.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 192. Expected 141. 'Unwanted transaction alert was expected'
+%%       61449.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 193. Expected 141. 'Unwanted transaction alert was expected'
+%%       61449.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 194. Expected 141. 'Unwanted transaction alert was expected'
+%%       61449.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 18. Expected 0. 'Unwanted transaction alert was expected'
+%%       61449.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. irq changed from 0 to 1
+%%       61450.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 196. Expected 141. 'Unwanted transaction alert was expected'
+%%       61450.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 197. Expected 141. 'Unwanted transaction alert was expected'
+%%       61450.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 198. Expected 141. 'Unwanted transaction alert was expected'
+%%       61450.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 199. Expected 141. 'Unwanted transaction alert was expected'
+%%       61450.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 200. Expected 141. 'Unwanted transaction alert was expected'
+%%       61450.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 19. Expected 0. 'Unwanted transaction alert was expected'
+%%       61450.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. irq changed from 1 to 0
+%%       61450.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 202. Expected 141. 'Unwanted transaction alert was expected'
+%%       61450.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 203. Expected 141. 'Unwanted transaction alert was expected'
+%%       61450.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 204. Expected 141. 'Unwanted transaction alert was expected'
+%%       61450.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 205. Expected 141. 'Unwanted transaction alert was expected'
+%%       61450.0 ns  Alert  WARNING             TB seq.             check_value(int, 141) => Failed. Value was 206. Expected 141. 'Unwanted transaction alert was expected'
+%%       61450.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 20. Expected 0. 'Unwanted transaction alert was expected'
+%%       61450.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to NO_ALERT
+%%       61450.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
+%%       61450.0 ns  Log    ID_CMD_EXECUTOR     AVALON_MM_VVC,1     avalon_mm_write(AVALON_MM_VVC,1, x"0", x"ABBA1111") - Will be executed  [578]
+%%       61462.0 ns  Log    ID_BFM              AVALON_MM_VVC,1     avalon_mm_write(A:x"00000000", x"ABBA1111") completed. ' 'Writing to the DUT'  [578]'
+%%       61462.0 ns  Log    ID_CMD_EXECUTOR     AVALON_MM_VVC,1     avalon_mm_check(AVALON_MM_VVC,1, x"0", x"ABBA1111") - Will be executed  [580]
+%%       61480.0 ns  Log    ID_CMD_EXECUTOR     AVALON_MM_VVC_RR,1  avalon_mm_check(AVALON_MM_VVC,1, x"0", x"ABBA1111") - Will be executed  [580]
+%%       61482.0 ns  Log    ID_BFM              AVALON_MM_VVC_RR,1  avalon_mm_check_response(A:x"00000000", x"ABBA1111")=> OK, received data = x"ABBA1111". ' 'Checking the DUT'  [580]'
+%%       61482.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
+%%       61510.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to different values
+%%       61510.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
+%%       61510.0 ns  Log    ID_CMD_EXECUTOR     AVALON_MM_VVC,1     avalon_mm_write(AVALON_MM_VVC,1, x"0", x"ABBA1111") - Will be executed  [582]
+%%       61522.0 ns  Log    ID_BFM              AVALON_MM_VVC,1     avalon_mm_write(A:x"00000000", x"ABBA1111") completed. ' 'Writing to the DUT'  [582]'
+%%       61522.0 ns  Log    ID_CMD_EXECUTOR     AVALON_MM_VVC,1     avalon_mm_check(AVALON_MM_VVC,1, x"0", x"ABBA1111") - Will be executed  [584]
+%%       61540.0 ns  Log    ID_CMD_EXECUTOR     AVALON_MM_VVC_RR,1  avalon_mm_check(AVALON_MM_VVC,1, x"0", x"ABBA1111") - Will be executed  [584]
+%%       61542.0 ns  Log    ID_BFM              AVALON_MM_VVC_RR,1  avalon_mm_check_response(A:x"00000000", x"ABBA1111")=> OK, received data = x"ABBA1111". ' 'Checking the DUT'  [584]'
+%%       61542.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
+%%       61542.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. readdata changed from x"ABBA1111" to x"5445EEEE"
+%%       61542.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 0 to 1
+%%       61542.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. response changed from x"0" to x"3"
+%%       61542.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. waitrequest changed from 0 to 1
+%%       61542.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. irq changed from 0 to 1
+%%       61552.0 ns  Alert  WARNING             TB seq.             check_value(int, 24) => Failed. Value was 28. Expected 24. 'Unwanted transaction alert was expected'
+%%       61552.0 ns  Alert  WARNING             TB seq.             check_value(int, 20) => Failed. Value was 21. Expected 20. 'Unwanted transaction alert was expected'
+%%       61552.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. readdata changed from x"5445EEEE" to x"ABBA1111"
+%%       61552.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 1 to 0
+%%       61552.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. response changed from x"3" to x"0"
+%%       61552.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. waitrequest changed from 1 to 0
+%%       61552.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. irq changed from 1 to 0
+%%       61552.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 210. Expected 208. 'Unwanted transaction alert was expected'
+%%       61552.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 211. Expected 208. 'Unwanted transaction alert was expected'
+%%       61552.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 212. Expected 208. 'Unwanted transaction alert was expected'
+%%       61552.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 213. Expected 208. 'Unwanted transaction alert was expected'
+%%       61552.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 214. Expected 208. 'Unwanted transaction alert was expected'
+%%       61552.0 ns  Alert  WARNING             TB seq.             check_value(int, 24) => Failed. Value was 32. Expected 24. 'Unwanted transaction alert was expected'
+%%       61552.0 ns  Alert  WARNING             TB seq.             check_value(int, 20) => Failed. Value was 22. Expected 20. 'Unwanted transaction alert was expected'
+%%       61552.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. readdata changed from x"ABBA1111" to x"5445EEEE"
+%%       61557.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 217. Expected 208. 'Unwanted transaction alert was expected'
+%%       61557.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 218. Expected 208. 'Unwanted transaction alert was expected'
+%%       61557.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 219. Expected 208. 'Unwanted transaction alert was expected'
+%%       61557.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 220. Expected 208. 'Unwanted transaction alert was expected'
+%%       61557.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 221. Expected 208. 'Unwanted transaction alert was expected'
+%%       61557.0 ns  Alert  WARNING             TB seq.             check_value(int, 24) => Failed. Value was 32. Expected 24. 'Unwanted transaction alert was expected'
+%%       61557.0 ns  Alert  WARNING             TB seq.             check_value(int, 20) => Failed. Value was 23. Expected 20. 'Unwanted transaction alert was expected'
+%%       61557.0 ns  Alert  FAILURE             AVALON_MM_VVC,1     Unwanted transaction detected. readdata changed from x"5445EEEE" to x"ABBA1111"
+%%       61557.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 224. Expected 208. 'Unwanted transaction alert was expected'
+%%       61557.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 225. Expected 208. 'Unwanted transaction alert was expected'
+%%       61557.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 226. Expected 208. 'Unwanted transaction alert was expected'
+%%       61557.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 227. Expected 208. 'Unwanted transaction alert was expected'
+%%       61557.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 228. Expected 208. 'Unwanted transaction alert was expected'
+%%       61557.0 ns  Alert  WARNING             TB seq.             check_value(int, 24) => Failed. Value was 32. Expected 24. 'Unwanted transaction alert was expected'
+%%       61557.0 ns  Alert  WARNING             TB seq.             check_value(int, 20) => Failed. Value was 24. Expected 20. 'Unwanted transaction alert was expected'
+%%       61557.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. response changed from x"0" to x"3"
+%%       61558.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 231. Expected 208. 'Unwanted transaction alert was expected'
+%%       61558.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 232. Expected 208. 'Unwanted transaction alert was expected'
+%%       61558.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 233. Expected 208. 'Unwanted transaction alert was expected'
+%%       61558.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 234. Expected 208. 'Unwanted transaction alert was expected'
+%%       61558.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 235. Expected 208. 'Unwanted transaction alert was expected'
+%%       61558.0 ns  Alert  WARNING             TB seq.             check_value(int, 24) => Failed. Value was 33. Expected 24. 'Unwanted transaction alert was expected'
+%%       61558.0 ns  Alert  WARNING             TB seq.             check_value(int, 20) => Failed. Value was 24. Expected 20. 'Unwanted transaction alert was expected'
+%%       61558.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. response changed from x"3" to x"0"
+%%       61558.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 238. Expected 208. 'Unwanted transaction alert was expected'
+%%       61558.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 239. Expected 208. 'Unwanted transaction alert was expected'
+%%       61558.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 240. Expected 208. 'Unwanted transaction alert was expected'
+%%       61558.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 241. Expected 208. 'Unwanted transaction alert was expected'
+%%       61558.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 242. Expected 208. 'Unwanted transaction alert was expected'
+%%       61558.0 ns  Alert  WARNING             TB seq.             check_value(int, 24) => Failed. Value was 34. Expected 24. 'Unwanted transaction alert was expected'
+%%       61558.0 ns  Alert  WARNING             TB seq.             check_value(int, 20) => Failed. Value was 24. Expected 20. 'Unwanted transaction alert was expected'
+%%       61558.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. waitrequest changed from 0 to 1
+%%       61568.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 245. Expected 208. 'Unwanted transaction alert was expected'
+%%       61568.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 246. Expected 208. 'Unwanted transaction alert was expected'
+%%       61568.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 247. Expected 208. 'Unwanted transaction alert was expected'
+%%       61568.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 248. Expected 208. 'Unwanted transaction alert was expected'
+%%       61568.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 249. Expected 208. 'Unwanted transaction alert was expected'
+%%       61568.0 ns  Alert  WARNING             TB seq.             check_value(int, 24) => Failed. Value was 35. Expected 24. 'Unwanted transaction alert was expected'
+%%       61568.0 ns  Alert  WARNING             TB seq.             check_value(int, 20) => Failed. Value was 24. Expected 20. 'Unwanted transaction alert was expected'
+%%       61568.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. waitrequest changed from 1 to 0
+%%       61568.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 252. Expected 208. 'Unwanted transaction alert was expected'
+%%       61568.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 253. Expected 208. 'Unwanted transaction alert was expected'
+%%       61568.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 254. Expected 208. 'Unwanted transaction alert was expected'
+%%       61568.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 255. Expected 208. 'Unwanted transaction alert was expected'
+%%       61568.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 256. Expected 208. 'Unwanted transaction alert was expected'
+%%       61568.0 ns  Alert  WARNING             TB seq.             check_value(int, 24) => Failed. Value was 36. Expected 24. 'Unwanted transaction alert was expected'
+%%       61568.0 ns  Alert  WARNING             TB seq.             check_value(int, 20) => Failed. Value was 24. Expected 20. 'Unwanted transaction alert was expected'
+%%       61568.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 0 to 1
+%%       61569.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 259. Expected 208. 'Unwanted transaction alert was expected'
+%%       61569.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 260. Expected 208. 'Unwanted transaction alert was expected'
+%%       61569.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 261. Expected 208. 'Unwanted transaction alert was expected'
+%%       61569.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 262. Expected 208. 'Unwanted transaction alert was expected'
+%%       61569.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 263. Expected 208. 'Unwanted transaction alert was expected'
+%%       61569.0 ns  Alert  WARNING             TB seq.             check_value(int, 24) => Failed. Value was 37. Expected 24. 'Unwanted transaction alert was expected'
+%%       61569.0 ns  Alert  WARNING             TB seq.             check_value(int, 20) => Failed. Value was 24. Expected 20. 'Unwanted transaction alert was expected'
+%%       61569.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. readdatavalid changed from 1 to 0
+%%       61569.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 266. Expected 208. 'Unwanted transaction alert was expected'
+%%       61569.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 267. Expected 208. 'Unwanted transaction alert was expected'
+%%       61569.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 268. Expected 208. 'Unwanted transaction alert was expected'
+%%       61569.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 269. Expected 208. 'Unwanted transaction alert was expected'
+%%       61569.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 270. Expected 208. 'Unwanted transaction alert was expected'
+%%       61569.0 ns  Alert  WARNING             TB seq.             check_value(int, 24) => Failed. Value was 38. Expected 24. 'Unwanted transaction alert was expected'
+%%       61569.0 ns  Alert  WARNING             TB seq.             check_value(int, 20) => Failed. Value was 24. Expected 20. 'Unwanted transaction alert was expected'
+%%       61569.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. irq changed from 0 to 1
+%%       61570.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 273. Expected 208. 'Unwanted transaction alert was expected'
+%%       61570.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 274. Expected 208. 'Unwanted transaction alert was expected'
+%%       61570.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 275. Expected 208. 'Unwanted transaction alert was expected'
+%%       61570.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 276. Expected 208. 'Unwanted transaction alert was expected'
+%%       61570.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 277. Expected 208. 'Unwanted transaction alert was expected'
+%%       61570.0 ns  Alert  WARNING             TB seq.             check_value(int, 24) => Failed. Value was 39. Expected 24. 'Unwanted transaction alert was expected'
+%%       61570.0 ns  Alert  WARNING             TB seq.             check_value(int, 20) => Failed. Value was 24. Expected 20. 'Unwanted transaction alert was expected'
+%%       61570.0 ns  Alert  ERROR               AVALON_MM_VVC,1     Unwanted transaction detected. irq changed from 1 to 0
+%%       61570.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 280. Expected 208. 'Unwanted transaction alert was expected'
+%%       61570.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 281. Expected 208. 'Unwanted transaction alert was expected'
+%%       61570.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 282. Expected 208. 'Unwanted transaction alert was expected'
+%%       61570.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 283. Expected 208. 'Unwanted transaction alert was expected'
+%%       61570.0 ns  Alert  WARNING             TB seq.             check_value(int, 208) => Failed. Value was 284. Expected 208. 'Unwanted transaction alert was expected'
+%%       61570.0 ns  Alert  WARNING             TB seq.             check_value(int, 24) => Failed. Value was 40. Expected 24. 'Unwanted transaction alert was expected'
+%%       61570.0 ns  Alert  WARNING             TB seq.             check_value(int, 20) => Failed. Value was 24. Expected 20. 'Unwanted transaction alert was expected'
 %% 
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%       61451.0 ns  DONE   PASSED  avalon_mm_vvc_tb  Passed: 7  Affirmations Checked: 7
-%%    Expected      Failures: -20  Errors: -20  Warnings: -7  Passed: 0
+%%       61571.0 ns  DONE   FAILED  avalon_mm_vvc_tb  Total Error(s) = 280  Failures: 0  Errors: 0  Warnings: 280  Passed: 7  Affirmations Checked: 7
+%%    Expected      Failures: -24  Errors: -40  Warnings: -7  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
-%%    Default       Failures: 20  Errors: 20  Warnings: 7  Passed: 0
+%%    Default       Failures: 24  Errors: 40  Warnings: 287  Passed: 0
 %%    OSVVM         Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %% ============================================================================================================================================================================
 %% 
 %% 
 %% 
-%%       61451.0 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
+%%       61571.0 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

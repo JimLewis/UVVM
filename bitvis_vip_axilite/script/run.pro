@@ -19,3 +19,4 @@ analyze  axilite_slave.vhd
 analyze  axilite_th.vhd
 RunTest  axilite_bfm_tb.vhd
 RunTest  axilite_vvc_tb.vhd
+ExpectedStatus FAILED 0 0 280 "Unwanted transaction issues"

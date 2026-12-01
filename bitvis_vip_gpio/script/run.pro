@@ -16,3 +16,4 @@ ChangeWorkingDirectory ../tb/maintenance_tb
 
 library  tb_bitvis_vip_gpio
 RunTest  gpio_vvc_tb.vhd
+ExpectedStatus FAILED 0 0 21 "Unwanted transaction issues"

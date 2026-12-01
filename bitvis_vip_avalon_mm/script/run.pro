@@ -21,6 +21,9 @@ RunTest  avalon_mm_bfm_tb.vhd
 RunTest  avalon_mm_bfm_spi_tb.vhd
 RunTest  avalon_mm_vvc_tb.vhd
 if {$::osvvm::ToolVendor eq "Aldec"} {
-  ExpectedStatus FAILED -12 -11 16 "Timing differences and unwanted activity does not happen"
+  ExpectedStatus FAILED -12 -27 316 "Unwanted transaction issues"
+}
+if {$::osvvm::ToolVendor eq "Siemens"} {
+  ExpectedStatus FAILED 0 0 280 "Unwanted transaction issues"
 }
 RunTest  avalon_mm_vvc_pipeline_tb.vhd

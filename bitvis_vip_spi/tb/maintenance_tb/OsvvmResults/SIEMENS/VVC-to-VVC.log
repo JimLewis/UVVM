@@ -1418,17 +1418,41 @@
 %%     8906305.0 ns  Log    ID_BFM              SPI_VVC,1           spi_slave_transmit_and_check(x"1A209BA1")=> OK, read data = x"1A209BA1". ' 'Slave to Master transmit and check '  [383]'
 %%     8906656.0 ns  Log    ID_BFM              SPI_VVC,0           spi_master_transmit_and_check=> OK, read data = x"3003BD14". ' 'Master to Slave transmit and check '  [382]'
 %% 
+%% 
+%%     8906656.0 ns  Log    ID_LOG_HDR          SPI_TB              Verifying bit order functionality
+%% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+%%     8978341.0 ns  Log    ID_BFM              SPI_VVC,0           spi_master_transmit_and_check while executing spi_master_transmit_and_receive=> x"6D034F7" completed. '
+%%:                                                                 'Master to Slave transmit and check '  [387]'
+%%     8978541.0 ns  Log    ID_BFM              SPI_VVC,1           spi_slave_transmit_and_check(x"06D034F7")=> OK, read data = x"6D034F7". ' 'Slave to Master transmit and check '  [386]'
+%%     8978742.0 ns  Log    ID_BFM              SPI_VVC,0           spi_master_transmit_and_check=> OK, read data = x"BE6D182B". ' 'Master to Slave transmit and check '  [387]'
+%%     9099941.0 ns  Log    ID_BFM              SPI_VVC,0           spi_master_transmit_and_check while executing spi_master_transmit_and_receive=> x"A28DAE45" completed. '
+%%:                                                                 'Master to Slave transmit and check '  [391]'
+%%     9100141.0 ns  Alert  ERROR               SPI_VVC,1           spi_slave_transmit_and_check(x"A28DAE45")=> Failed. Was x"A275B145". Expected x"A28DAE45". ' 'Slave to
+%%:                                                                 Master transmit and check '  [390]'
+%%     9100342.0 ns  Alert  ERROR               SPI_VVC,0           spi_master_transmit_and_check=> Failed. Was x"14AA5C73". Expected x"CE3A5528". ' 'Master to Slave transmit
+%%:                                                                 and check '  [391]'
+%%     9221541.0 ns  Log    ID_BFM              SPI_VVC,0           spi_master_transmit_and_check while executing spi_master_transmit_and_receive=> x"5B65A646" completed. '
+%%:                                                                 'Master to Slave transmit and check '  [395]'
+%%     9221741.0 ns  Alert  ERROR               SPI_VVC,1           spi_slave_transmit_and_check(x"5B65A646")=> Failed. Was x"6265A6DA". Expected x"5B65A646". ' 'Slave to
+%%:                                                                 Master transmit and check '  [394]'
+%%     9221942.0 ns  Alert  ERROR               SPI_VVC,0           spi_master_transmit_and_check=> Failed. Was x"03FF7CE4". Expected x"273EFFC0". ' 'Master to Slave transmit
+%%:                                                                 and check '  [395]'
+%%     9343141.0 ns  Log    ID_BFM              SPI_VVC,0           spi_master_transmit_and_check while executing spi_master_transmit_and_receive=> x"C3729F7E" completed. '
+%%:                                                                 'Master to Slave transmit and check '  [399]'
+%%     9343341.0 ns  Log    ID_BFM              SPI_VVC,1           spi_slave_transmit_and_check(x"C3729F7E")=> OK, read data = x"C3729F7E". ' 'Slave to Master transmit and check '  [398]'
+%%     9343542.0 ns  Log    ID_BFM              SPI_VVC,0           spi_master_transmit_and_check=> OK, read data = x"BCD51CDE". ' 'Master to Slave transmit and check '  [399]'
+%% 
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%     8906657.0 ns  DONE   PASSED  VVC-to-VVC  Passed: 312  Affirmations Checked: 347
-%%    Expected      Failures: 0  Errors: -38  Warnings: -8  Passed: 0
+%%     9343543.0 ns  DONE   PASSED  VVC-to-VVC  Passed: 312  Affirmations Checked: 347
+%%    Expected      Failures: 0  Errors: -42  Warnings: -8  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
-%%    Default       Failures: 0  Errors: 38  Warnings: 8  Passed: 0
+%%    Default       Failures: 0  Errors: 42  Warnings: 8  Passed: 0
 %%    OSVVM         Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %% ============================================================================================================================================================================
 %% 
 %% 
 %% 
-%%     8906657.0 ns  Log    ID_LOG_HDR          SPI_TB              SIMULATION COMPLETED
+%%     9343543.0 ns  Log    ID_LOG_HDR          SPI_TB              SIMULATION COMPLETED
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

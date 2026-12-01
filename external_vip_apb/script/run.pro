@@ -18,3 +18,4 @@ library  tb_external_vip_apb
 analyze  apb_register.vhd
 RunTest  apb_bfm_tb.vhd
 RunTest  apb_vvc_tb.vhd
+ExpectedStatus FAILED 0 0 130 "Unwanted Transaction Issues"

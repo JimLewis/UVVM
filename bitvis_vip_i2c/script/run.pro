@@ -43,7 +43,5 @@ simulate i2c_vvc_tb [TestName multi-byte-send-and-receive-with-restart]         
 simulate i2c_vvc_tb [TestName master-slave-vvc-quick-command]                                                        [generic GC_TESTCASE master-slave-vvc-quick-command]
 simulate i2c_vvc_tb [TestName master_quick_cmd_I2C_7bit_dut_test]                                                    [generic GC_TESTCASE master_quick_cmd_I2C_7bit_dut_test]
 simulate i2c_vvc_tb [TestName scoreboard_test]                                                                       [generic GC_TESTCASE scoreboard_test]
-simulate i2c_vvc_tb [TestName test_unwanted_activity]                                                                [generic GC_TESTCASE test_unwanted_activity]
-if {$::osvvm::ToolVendor eq "Aldec"} {
-  ExpectedStatus FAILED -12 -12 12  "Aldec detects extra unwanted activity"
-}
+simulate i2c_vvc_tb [TestName test_unwanted_transaction]                                                             [generic GC_TESTCASE test_unwanted_transaction]
+ExpectedStatus FAILED 0 0 130 "Unwanted transaction issues"

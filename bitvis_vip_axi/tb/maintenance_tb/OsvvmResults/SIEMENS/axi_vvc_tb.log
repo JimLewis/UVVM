@@ -344,130 +344,766 @@
 %%       26883.0 ns  Log    ID_IMMEDIATE_CMD    AXI_VVC,1           fetch_result(AXI_VVC,1, 88) Requested result is found. Fetching read result  [90]
 %% 
 %% 
-%%       26883.0 ns  Log    ID_LOG_HDR          TB seq.             Testing Unwanted Activity Detection in VVC
+%%       26883.0 ns  Log    ID_LOG_HDR          TB seq.             Testing that the channels are released after a timeout
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-%%       26883.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_activity_severity to ERROR
-%%       26883.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
-%%       26883.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_write(AXI_VVC,1, x"00000000") - Will be executed  [91]
+%%       26883.0 ns  Log    ID_SEQUENCER        TB seq.             Timeout waiting for AWREADY
+%%       26883.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_write(AXI_VVC,1, x"00000600") - Will be executed  [91]
 %%       26883.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [92]
-%%       26933.0 ns  Log    ID_BFM              AXI_VVC_B,1         write_response_channel_receive() ' 'Testing AXI write'  [91]'
-%%       26933.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_check(AXI_VVC,1, x"00000000") - Will be executed  [93]
-%%       26933.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [94]
-%%       26983.0 ns  Log    ID_BFM              AXI_VVC_R,1         read data channel check OK. ' 'Testing AXI check'  [93]'
-%%       26983.0 ns  Log    ID_SEQUENCER        TB seq.             Wait 100 ns
-%%       27083.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
-%%       27083.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. bvalid changed from 0 to 1
-%%       27083.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. bid changed from x"00" to x"FF"
-%%       27083.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. bresp changed from x"0" to x"3"
-%%       27083.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. buser changed from x"00" to x"FF"
-%%       27083.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rvalid changed from 0 to 1
-%%       27083.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rid changed from x"00" to x"FF"
-%%       27083.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rdata changed from x"00000000" to x"FFFFFFFF"
-%%       27083.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rresp changed from x"0" to x"3"
-%%       27083.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rlast changed from 0 to 1
-%%       27083.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. ruser changed from x"00" to x"FF"
-%%       27093.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. bvalid changed from 1 to 0
-%%       27093.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. bid changed from x"FF" to x"00"
-%%       27093.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. bresp changed from x"3" to x"0"
-%%       27093.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. buser changed from x"FF" to x"00"
-%%       27093.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rvalid changed from 1 to 0
-%%       27093.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rid changed from x"FF" to x"00"
-%%       27093.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rdata changed from x"FFFFFFFF" to x"00000000"
-%%       27093.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rresp changed from x"3" to x"0"
-%%       27093.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rlast changed from 1 to 0
-%%       27093.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. ruser changed from x"FF" to x"00"
-%%       27093.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. bid changed from x"00" to x"FF"
-%%       27098.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. bid changed from x"FF" to x"00"
-%%       27098.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. bresp changed from x"0" to x"3"
-%%       27099.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. bresp changed from x"3" to x"0"
-%%       27099.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. buser changed from x"00" to x"FF"
-%%       27109.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. buser changed from x"FF" to x"00"
-%%       27109.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. bvalid changed from 0 to 1
-%%       27110.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. bvalid changed from 1 to 0
-%%       27110.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rid changed from x"00" to x"FF"
-%%       27111.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rid changed from x"FF" to x"00"
-%%       27111.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rdata changed from x"00000000" to x"FFFFFFFF"
-%%       27112.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rdata changed from x"FFFFFFFF" to x"00000000"
-%%       27112.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rresp changed from x"0" to x"3"
-%%       27122.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rresp changed from x"3" to x"0"
-%%       27122.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rlast changed from 0 to 1
-%%       27127.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rlast changed from 1 to 0
-%%       27127.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. ruser changed from x"00" to x"FF"
-%%       27132.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. ruser changed from x"FF" to x"00"
-%%       27132.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rvalid changed from 0 to 1
-%%       27137.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted activity detected. rvalid changed from 1 to 0
-%%       27137.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_activity_severity to FAILURE
-%%       27137.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
-%%       27137.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_write(AXI_VVC,1, x"00000000") - Will be executed  [95]
-%%       27137.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [96]
-%%       27183.0 ns  Log    ID_BFM              AXI_VVC_B,1         write_response_channel_receive() ' 'Testing AXI write'  [95]'
-%%       27183.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_check(AXI_VVC,1, x"00000000") - Will be executed  [97]
-%%       27183.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [98]
-%%       27233.0 ns  Log    ID_BFM              AXI_VVC_R,1         read data channel check OK. ' 'Testing AXI check'  [97]'
-%%       27233.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
-%%       27233.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. bvalid changed from 0 to 1
-%%       27233.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. bid changed from x"00" to x"FF"
-%%       27233.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. bresp changed from x"0" to x"3"
-%%       27233.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. buser changed from x"00" to x"FF"
-%%       27233.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rvalid changed from 0 to 1
-%%       27233.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rid changed from x"00" to x"FF"
-%%       27233.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rdata changed from x"00000000" to x"FFFFFFFF"
-%%       27233.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rresp changed from x"0" to x"3"
-%%       27233.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rlast changed from 0 to 1
-%%       27233.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. ruser changed from x"00" to x"FF"
-%%       27243.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. bvalid changed from 1 to 0
-%%       27243.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. bid changed from x"FF" to x"00"
-%%       27243.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. bresp changed from x"3" to x"0"
-%%       27243.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. buser changed from x"FF" to x"00"
-%%       27243.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rvalid changed from 1 to 0
-%%       27243.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rid changed from x"FF" to x"00"
-%%       27243.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rdata changed from x"FFFFFFFF" to x"00000000"
-%%       27243.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rresp changed from x"3" to x"0"
-%%       27243.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rlast changed from 1 to 0
-%%       27243.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. ruser changed from x"FF" to x"00"
-%%       27243.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. bid changed from x"00" to x"FF"
-%%       27248.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. bid changed from x"FF" to x"00"
-%%       27248.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. bresp changed from x"0" to x"3"
-%%       27249.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. bresp changed from x"3" to x"0"
-%%       27249.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. buser changed from x"00" to x"FF"
-%%       27259.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. buser changed from x"FF" to x"00"
-%%       27259.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. bvalid changed from 0 to 1
-%%       27260.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. bvalid changed from 1 to 0
-%%       27260.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rid changed from x"00" to x"FF"
-%%       27261.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rid changed from x"FF" to x"00"
-%%       27261.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rdata changed from x"00000000" to x"FFFFFFFF"
-%%       27262.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rdata changed from x"FFFFFFFF" to x"00000000"
-%%       27262.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rresp changed from x"0" to x"3"
-%%       27272.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rresp changed from x"3" to x"0"
-%%       27272.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rlast changed from 0 to 1
-%%       27277.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rlast changed from 1 to 0
-%%       27277.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. ruser changed from x"00" to x"FF"
-%%       27282.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. ruser changed from x"FF" to x"00"
-%%       27282.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rvalid changed from 0 to 1
-%%       27287.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted activity detected. rvalid changed from 1 to 0
-%%       27287.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_activity_severity to NO_ALERT
-%%       27287.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
-%%       27287.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_write(AXI_VVC,1, x"00000000") - Will be executed  [99]
-%%       27287.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [100]
-%%       27333.0 ns  Log    ID_BFM              AXI_VVC_B,1         write_response_channel_receive() ' 'Testing AXI write'  [99]'
-%%       27333.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_check(AXI_VVC,1, x"00000000") - Will be executed  [101]
-%%       27333.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [102]
-%%       27383.0 ns  Log    ID_BFM              AXI_VVC_R,1         read data channel check OK. ' 'Testing AXI check'  [101]'
-%%       27383.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
-%%       27438.0 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.             await_uvvm_completion() => OK. All VVCs are inactive. Condition occurred after 1 ns
-%%       27438.0 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.             await_uvvm_completion()() => OK. All UVVM scoreboards are empty. Condition occurred after 0 ns
+%%       26903.0 ns  Log    ID_BFM              AXI_VVC_B,1         write_response_channel_receive() ' 'Write with AWREADY held low'  [91]'
+%%       26990.0 ns  Alert  ERROR               AXI_VVC_AW,1        write_address_channel_write(x"00000600")(bool, true) => Failed. Value was false. Expected true. '=> Failed.
+%%:                                                                 Timeout waiting for AWREADY during 10 clock cycles. ' 'Write with AWREADY held low'  [91]''
+%%       27010.0 ns  Log    ID_SEQUENCER        TB seq.             Timeout waiting for WREADY
+%%       27010.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_write(AXI_VVC,1, x"00000600") - Will be executed  [93]
+%%       27010.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [94]
+%%       27033.0 ns  Log    ID_BFM              AXI_VVC_B,1         write_response_channel_receive() ' 'Write with WREADY held low'  [93]'
+%%       27120.0 ns  Alert  ERROR               AXI_VVC_W,1         write_data_channel_write((x"12345678"), (x"F"))(bool, true) => Failed. Value was false. Expected true. '=>
+%%:                                                                 Failed. Timeout waiting for WREADY during 10 clock cycles. ' 'Write with WREADY held low'  [93]''
+%%       27140.0 ns  Log    ID_SEQUENCER        TB seq.             Timeout waiting for BVALID
+%%       27140.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_write(AXI_VVC,1, x"00000600") - Will be executed  [95]
+%%       27140.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [96]
+%%       27250.0 ns  Alert  ERROR               AXI_VVC_B,1         write_response_channel_receive()(bool, true) => Failed. Value was false. Expected true. '=> Failed. Timeout
+%%:                                                                 waiting for BVALID during 10 clock cycles. ' 'Write with BVALID held low'  [95]''
+%%       27250.0 ns  Log    ID_BFM              AXI_VVC_B,1         write_response_channel_receive() ' 'Write with BVALID held low'  [95]'
+%%       27270.0 ns  Log    ID_SEQUENCER        TB seq.             Timeout waiting for ARREADY
+%%       27270.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_read(AXI_VVC,1, x"00000600", TO_BUFFER) - Will be executed  [97]
+%%       27270.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [98]
+%%       27303.0 ns  Log    ID_BFM              AXI_VVC_R,1         read_data_channel_receive() ' 'Read with ARREADY held low'  [97]'
+%%       27380.0 ns  Alert  ERROR               AXI_VVC_AR,1        read_address_channel_write(x"00000600")(bool, true) => Failed. Value was false. Expected true. '=> Failed.
+%%:                                                                 Timeout waiting for ARREADY during 10 clock cycles. ' 'Read with ARREADY held low'  [97]''
+%%       27400.0 ns  Log    ID_SEQUENCER        TB seq.             Timeout waiting for RVALID
+%%       27400.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_read(AXI_VVC,1, x"00000600", TO_BUFFER) - Will be executed  [99]
+%%       27400.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [100]
+%%       27510.0 ns  Alert  ERROR               AXI_VVC_R,1         read_data_channel_receive()(bool, true) => Failed. Value was false. Expected true. '=> Failed. Timeout
+%%:                                                                 waiting for RVALID during 10 clock cycles. ' 'Read with RVALID held low'  [99]''
+%%       27510.0 ns  Log    ID_BFM              AXI_VVC_R,1         read_data_channel_receive() ' 'Read with RVALID held low'  [99]'
+%%       27530.0 ns  Log    ID_SEQUENCER        TB seq.             Checking that the bus works after the timeouts
+%%       27530.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_write(AXI_VVC,1, x"00000610") - Will be executed  [101]
+%%       27530.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [103]
+%%       27563.0 ns  Log    ID_BFM              AXI_VVC_B,1         write_response_channel_receive() ' 'Write after the timeouts'  [101]'
+%%       27563.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_check(AXI_VVC,1, x"00000610") - Will be executed  [102]
+%%       27593.0 ns  Log    ID_BFM              AXI_VVC_R,1         read data channel check OK. ' 'Check after the timeouts'  [102]'
+%% 
+%% 
+%%       27593.0 ns  Log    ID_LOG_HDR          TB seq.             Testing Unwanted Transaction Detection in VVC
+%% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+%%       27593.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to default
+%%       27593.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
+%%       27593.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_write(AXI_VVC,1, x"00000000") - Will be executed  [104]
+%%       27593.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [105]
+%%       27643.0 ns  Log    ID_BFM              AXI_VVC_B,1         write_response_channel_receive() ' 'Testing AXI write'  [104]'
+%%       27643.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_check(AXI_VVC,1, x"00000000") - Will be executed  [106]
+%%       27643.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [107]
+%%       27693.0 ns  Log    ID_BFM              AXI_VVC_R,1         read data channel check OK. ' 'Testing AXI check'  [106]'
+%%       27693.0 ns  Log    ID_SEQUENCER        TB seq.             Wait 100 ns
+%%       27793.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
+%%       27793.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bvalid changed from 0 to 1
+%%       27793.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rvalid changed from 0 to 1
+%%       27803.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 7. Expected 5. 'Unwanted transaction alert was expected'
+%%       27803.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bvalid changed from 1 to 0
+%%       27803.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rvalid changed from 1 to 0
+%%       27803.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 4. Expected 3. 'Unwanted transaction alert was expected'
+%%       27803.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 5. Expected 3. 'Unwanted transaction alert was expected'
+%%       27803.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 6. Expected 3. 'Unwanted transaction alert was expected'
+%%       27803.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 7. Expected 3. 'Unwanted transaction alert was expected'
+%%       27803.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 8. Expected 3. 'Unwanted transaction alert was expected'
+%%       27803.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 9. Expected 5. 'Unwanted transaction alert was expected'
+%%       27808.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 10. Expected 3. 'Unwanted transaction alert was expected'
+%%       27808.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 11. Expected 3. 'Unwanted transaction alert was expected'
+%%       27808.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 12. Expected 3. 'Unwanted transaction alert was expected'
+%%       27808.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 13. Expected 3. 'Unwanted transaction alert was expected'
+%%       27808.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 14. Expected 3. 'Unwanted transaction alert was expected'
+%%       27808.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 9. Expected 5. 'Unwanted transaction alert was expected'
+%%       27808.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 16. Expected 3. 'Unwanted transaction alert was expected'
+%%       27808.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 17. Expected 3. 'Unwanted transaction alert was expected'
+%%       27808.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 18. Expected 3. 'Unwanted transaction alert was expected'
+%%       27808.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 19. Expected 3. 'Unwanted transaction alert was expected'
+%%       27808.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 20. Expected 3. 'Unwanted transaction alert was expected'
+%%       27808.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 9. Expected 5. 'Unwanted transaction alert was expected'
+%%       27809.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 22. Expected 3. 'Unwanted transaction alert was expected'
+%%       27809.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 23. Expected 3. 'Unwanted transaction alert was expected'
+%%       27809.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 24. Expected 3. 'Unwanted transaction alert was expected'
+%%       27809.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 25. Expected 3. 'Unwanted transaction alert was expected'
+%%       27809.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 26. Expected 3. 'Unwanted transaction alert was expected'
+%%       27809.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 9. Expected 5. 'Unwanted transaction alert was expected'
+%%       27809.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 28. Expected 3. 'Unwanted transaction alert was expected'
+%%       27809.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 29. Expected 3. 'Unwanted transaction alert was expected'
+%%       27809.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 30. Expected 3. 'Unwanted transaction alert was expected'
+%%       27809.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 31. Expected 3. 'Unwanted transaction alert was expected'
+%%       27809.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 32. Expected 3. 'Unwanted transaction alert was expected'
+%%       27809.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 9. Expected 5. 'Unwanted transaction alert was expected'
+%%       27819.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 34. Expected 3. 'Unwanted transaction alert was expected'
+%%       27819.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 35. Expected 3. 'Unwanted transaction alert was expected'
+%%       27819.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 36. Expected 3. 'Unwanted transaction alert was expected'
+%%       27819.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 37. Expected 3. 'Unwanted transaction alert was expected'
+%%       27819.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 38. Expected 3. 'Unwanted transaction alert was expected'
+%%       27819.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 9. Expected 5. 'Unwanted transaction alert was expected'
+%%       27819.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 40. Expected 3. 'Unwanted transaction alert was expected'
+%%       27819.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 41. Expected 3. 'Unwanted transaction alert was expected'
+%%       27819.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 42. Expected 3. 'Unwanted transaction alert was expected'
+%%       27819.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 43. Expected 3. 'Unwanted transaction alert was expected'
+%%       27819.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 44. Expected 3. 'Unwanted transaction alert was expected'
+%%       27819.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 9. Expected 5. 'Unwanted transaction alert was expected'
+%%       27819.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bvalid changed from 0 to 1
+%%       27820.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 46. Expected 3. 'Unwanted transaction alert was expected'
+%%       27820.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 47. Expected 3. 'Unwanted transaction alert was expected'
+%%       27820.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 48. Expected 3. 'Unwanted transaction alert was expected'
+%%       27820.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 49. Expected 3. 'Unwanted transaction alert was expected'
+%%       27820.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 50. Expected 3. 'Unwanted transaction alert was expected'
+%%       27820.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 10. Expected 5. 'Unwanted transaction alert was expected'
+%%       27820.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bvalid changed from 1 to 0
+%%       27820.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 52. Expected 3. 'Unwanted transaction alert was expected'
+%%       27820.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 53. Expected 3. 'Unwanted transaction alert was expected'
+%%       27820.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 54. Expected 3. 'Unwanted transaction alert was expected'
+%%       27820.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 55. Expected 3. 'Unwanted transaction alert was expected'
+%%       27820.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 56. Expected 3. 'Unwanted transaction alert was expected'
+%%       27820.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 11. Expected 5. 'Unwanted transaction alert was expected'
+%%       27821.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 58. Expected 3. 'Unwanted transaction alert was expected'
+%%       27821.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 59. Expected 3. 'Unwanted transaction alert was expected'
+%%       27821.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 60. Expected 3. 'Unwanted transaction alert was expected'
+%%       27821.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 61. Expected 3. 'Unwanted transaction alert was expected'
+%%       27821.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 62. Expected 3. 'Unwanted transaction alert was expected'
+%%       27821.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 11. Expected 5. 'Unwanted transaction alert was expected'
+%%       27821.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 64. Expected 3. 'Unwanted transaction alert was expected'
+%%       27821.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 65. Expected 3. 'Unwanted transaction alert was expected'
+%%       27821.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 66. Expected 3. 'Unwanted transaction alert was expected'
+%%       27821.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 67. Expected 3. 'Unwanted transaction alert was expected'
+%%       27821.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 68. Expected 3. 'Unwanted transaction alert was expected'
+%%       27821.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 11. Expected 5. 'Unwanted transaction alert was expected'
+%%       27822.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 70. Expected 3. 'Unwanted transaction alert was expected'
+%%       27822.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 71. Expected 3. 'Unwanted transaction alert was expected'
+%%       27822.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 72. Expected 3. 'Unwanted transaction alert was expected'
+%%       27822.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 73. Expected 3. 'Unwanted transaction alert was expected'
+%%       27822.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 74. Expected 3. 'Unwanted transaction alert was expected'
+%%       27822.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 11. Expected 5. 'Unwanted transaction alert was expected'
+%%       27822.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 76. Expected 3. 'Unwanted transaction alert was expected'
+%%       27822.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 77. Expected 3. 'Unwanted transaction alert was expected'
+%%       27822.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 78. Expected 3. 'Unwanted transaction alert was expected'
+%%       27822.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 79. Expected 3. 'Unwanted transaction alert was expected'
+%%       27822.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 80. Expected 3. 'Unwanted transaction alert was expected'
+%%       27822.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 11. Expected 5. 'Unwanted transaction alert was expected'
+%%       27832.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 82. Expected 3. 'Unwanted transaction alert was expected'
+%%       27832.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 83. Expected 3. 'Unwanted transaction alert was expected'
+%%       27832.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 84. Expected 3. 'Unwanted transaction alert was expected'
+%%       27832.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 85. Expected 3. 'Unwanted transaction alert was expected'
+%%       27832.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 86. Expected 3. 'Unwanted transaction alert was expected'
+%%       27832.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 11. Expected 5. 'Unwanted transaction alert was expected'
+%%       27832.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 88. Expected 3. 'Unwanted transaction alert was expected'
+%%       27832.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 89. Expected 3. 'Unwanted transaction alert was expected'
+%%       27832.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 90. Expected 3. 'Unwanted transaction alert was expected'
+%%       27832.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 91. Expected 3. 'Unwanted transaction alert was expected'
+%%       27832.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 92. Expected 3. 'Unwanted transaction alert was expected'
+%%       27832.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 11. Expected 5. 'Unwanted transaction alert was expected'
+%%       27837.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 94. Expected 3. 'Unwanted transaction alert was expected'
+%%       27837.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 95. Expected 3. 'Unwanted transaction alert was expected'
+%%       27837.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 96. Expected 3. 'Unwanted transaction alert was expected'
+%%       27837.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 97. Expected 3. 'Unwanted transaction alert was expected'
+%%       27837.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 98. Expected 3. 'Unwanted transaction alert was expected'
+%%       27837.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 11. Expected 5. 'Unwanted transaction alert was expected'
+%%       27837.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 100. Expected 3. 'Unwanted transaction alert was expected'
+%%       27837.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 101. Expected 3. 'Unwanted transaction alert was expected'
+%%       27837.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 102. Expected 3. 'Unwanted transaction alert was expected'
+%%       27837.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 103. Expected 3. 'Unwanted transaction alert was expected'
+%%       27837.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 104. Expected 3. 'Unwanted transaction alert was expected'
+%%       27837.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 11. Expected 5. 'Unwanted transaction alert was expected'
+%%       27842.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 106. Expected 3. 'Unwanted transaction alert was expected'
+%%       27842.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 107. Expected 3. 'Unwanted transaction alert was expected'
+%%       27842.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 108. Expected 3. 'Unwanted transaction alert was expected'
+%%       27842.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 109. Expected 3. 'Unwanted transaction alert was expected'
+%%       27842.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 110. Expected 3. 'Unwanted transaction alert was expected'
+%%       27842.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 11. Expected 5. 'Unwanted transaction alert was expected'
+%%       27842.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 112. Expected 3. 'Unwanted transaction alert was expected'
+%%       27842.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 113. Expected 3. 'Unwanted transaction alert was expected'
+%%       27842.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 114. Expected 3. 'Unwanted transaction alert was expected'
+%%       27842.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 115. Expected 3. 'Unwanted transaction alert was expected'
+%%       27842.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 116. Expected 3. 'Unwanted transaction alert was expected'
+%%       27842.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 11. Expected 5. 'Unwanted transaction alert was expected'
+%%       27842.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rvalid changed from 0 to 1
+%%       27847.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 118. Expected 3. 'Unwanted transaction alert was expected'
+%%       27847.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 119. Expected 3. 'Unwanted transaction alert was expected'
+%%       27847.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 120. Expected 3. 'Unwanted transaction alert was expected'
+%%       27847.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 121. Expected 3. 'Unwanted transaction alert was expected'
+%%       27847.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 122. Expected 3. 'Unwanted transaction alert was expected'
+%%       27847.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 12. Expected 5. 'Unwanted transaction alert was expected'
+%%       27847.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rvalid changed from 1 to 0
+%%       27847.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 124. Expected 3. 'Unwanted transaction alert was expected'
+%%       27847.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 125. Expected 3. 'Unwanted transaction alert was expected'
+%%       27847.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 126. Expected 3. 'Unwanted transaction alert was expected'
+%%       27847.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 127. Expected 3. 'Unwanted transaction alert was expected'
+%%       27847.0 ns  Alert  WARNING             TB seq.             check_value(int, 3) => Failed. Value was 128. Expected 3. 'Unwanted transaction alert was expected'
+%%       27847.0 ns  Alert  WARNING             TB seq.             check_value(int, 5) => Failed. Value was 13. Expected 5. 'Unwanted transaction alert was expected'
+%%       27847.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to ERROR
+%%       27847.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
+%%       27847.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_write(AXI_VVC,1, x"00000000") - Will be executed  [108]
+%%       27847.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [109]
+%%       27893.0 ns  Log    ID_BFM              AXI_VVC_B,1         write_response_channel_receive() ' 'Testing AXI write'  [108]'
+%%       27893.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_check(AXI_VVC,1, x"00000000") - Will be executed  [110]
+%%       27893.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [111]
+%%       27943.0 ns  Log    ID_BFM              AXI_VVC_R,1         read data channel check OK. ' 'Testing AXI check'  [110]'
+%%       27943.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
+%%       27943.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bvalid changed from 0 to 1
+%%       27943.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bid changed from x"00" to x"FF"
+%%       27943.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bresp changed from x"0" to x"3"
+%%       27943.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. buser changed from x"00" to x"FF"
+%%       27943.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rvalid changed from 0 to 1
+%%       27943.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rid changed from x"00" to x"FF"
+%%       27943.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rdata changed from x"00000000" to x"FFFFFFFF"
+%%       27943.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rresp changed from x"0" to x"3"
+%%       27943.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rlast changed from 0 to 1
+%%       27943.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. ruser changed from x"00" to x"FF"
+%%       27953.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 23. Expected 13. 'Unwanted transaction alert was expected'
+%%       27953.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bvalid changed from 1 to 0
+%%       27953.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bid changed from x"FF" to x"00"
+%%       27953.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bresp changed from x"3" to x"0"
+%%       27953.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. buser changed from x"FF" to x"00"
+%%       27953.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rvalid changed from 1 to 0
+%%       27953.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rid changed from x"FF" to x"00"
+%%       27953.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rdata changed from x"FFFFFFFF" to x"00000000"
+%%       27953.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rresp changed from x"3" to x"0"
+%%       27953.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rlast changed from 1 to 0
+%%       27953.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. ruser changed from x"FF" to x"00"
+%%       27953.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 131. Expected 130. 'Unwanted transaction alert was expected'
+%%       27953.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 132. Expected 130. 'Unwanted transaction alert was expected'
+%%       27953.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 133. Expected 130. 'Unwanted transaction alert was expected'
+%%       27953.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 134. Expected 130. 'Unwanted transaction alert was expected'
+%%       27953.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 135. Expected 130. 'Unwanted transaction alert was expected'
+%%       27953.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 33. Expected 13. 'Unwanted transaction alert was expected'
+%%       27953.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bid changed from x"00" to x"FF"
+%%       27958.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 137. Expected 130. 'Unwanted transaction alert was expected'
+%%       27958.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 138. Expected 130. 'Unwanted transaction alert was expected'
+%%       27958.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 139. Expected 130. 'Unwanted transaction alert was expected'
+%%       27958.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 140. Expected 130. 'Unwanted transaction alert was expected'
+%%       27958.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 141. Expected 130. 'Unwanted transaction alert was expected'
+%%       27958.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 34. Expected 13. 'Unwanted transaction alert was expected'
+%%       27958.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bid changed from x"FF" to x"00"
+%%       27958.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 143. Expected 130. 'Unwanted transaction alert was expected'
+%%       27958.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 144. Expected 130. 'Unwanted transaction alert was expected'
+%%       27958.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 145. Expected 130. 'Unwanted transaction alert was expected'
+%%       27958.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 146. Expected 130. 'Unwanted transaction alert was expected'
+%%       27958.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 147. Expected 130. 'Unwanted transaction alert was expected'
+%%       27958.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 35. Expected 13. 'Unwanted transaction alert was expected'
+%%       27958.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bresp changed from x"0" to x"3"
+%%       27959.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 149. Expected 130. 'Unwanted transaction alert was expected'
+%%       27959.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 150. Expected 130. 'Unwanted transaction alert was expected'
+%%       27959.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 151. Expected 130. 'Unwanted transaction alert was expected'
+%%       27959.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 152. Expected 130. 'Unwanted transaction alert was expected'
+%%       27959.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 153. Expected 130. 'Unwanted transaction alert was expected'
+%%       27959.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 36. Expected 13. 'Unwanted transaction alert was expected'
+%%       27959.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bresp changed from x"3" to x"0"
+%%       27959.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 155. Expected 130. 'Unwanted transaction alert was expected'
+%%       27959.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 156. Expected 130. 'Unwanted transaction alert was expected'
+%%       27959.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 157. Expected 130. 'Unwanted transaction alert was expected'
+%%       27959.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 158. Expected 130. 'Unwanted transaction alert was expected'
+%%       27959.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 159. Expected 130. 'Unwanted transaction alert was expected'
+%%       27959.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 37. Expected 13. 'Unwanted transaction alert was expected'
+%%       27959.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. buser changed from x"00" to x"FF"
+%%       27969.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 161. Expected 130. 'Unwanted transaction alert was expected'
+%%       27969.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 162. Expected 130. 'Unwanted transaction alert was expected'
+%%       27969.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 163. Expected 130. 'Unwanted transaction alert was expected'
+%%       27969.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 164. Expected 130. 'Unwanted transaction alert was expected'
+%%       27969.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 165. Expected 130. 'Unwanted transaction alert was expected'
+%%       27969.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 38. Expected 13. 'Unwanted transaction alert was expected'
+%%       27969.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. buser changed from x"FF" to x"00"
+%%       27969.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 167. Expected 130. 'Unwanted transaction alert was expected'
+%%       27969.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 168. Expected 130. 'Unwanted transaction alert was expected'
+%%       27969.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 169. Expected 130. 'Unwanted transaction alert was expected'
+%%       27969.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 170. Expected 130. 'Unwanted transaction alert was expected'
+%%       27969.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 171. Expected 130. 'Unwanted transaction alert was expected'
+%%       27969.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 39. Expected 13. 'Unwanted transaction alert was expected'
+%%       27969.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bvalid changed from 0 to 1
+%%       27970.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 173. Expected 130. 'Unwanted transaction alert was expected'
+%%       27970.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 174. Expected 130. 'Unwanted transaction alert was expected'
+%%       27970.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 175. Expected 130. 'Unwanted transaction alert was expected'
+%%       27970.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 176. Expected 130. 'Unwanted transaction alert was expected'
+%%       27970.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 177. Expected 130. 'Unwanted transaction alert was expected'
+%%       27970.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 40. Expected 13. 'Unwanted transaction alert was expected'
+%%       27970.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bvalid changed from 1 to 0
+%%       27970.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 179. Expected 130. 'Unwanted transaction alert was expected'
+%%       27970.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 180. Expected 130. 'Unwanted transaction alert was expected'
+%%       27970.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 181. Expected 130. 'Unwanted transaction alert was expected'
+%%       27970.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 182. Expected 130. 'Unwanted transaction alert was expected'
+%%       27970.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 183. Expected 130. 'Unwanted transaction alert was expected'
+%%       27970.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 41. Expected 13. 'Unwanted transaction alert was expected'
+%%       27970.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rid changed from x"00" to x"FF"
+%%       27971.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 185. Expected 130. 'Unwanted transaction alert was expected'
+%%       27971.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 186. Expected 130. 'Unwanted transaction alert was expected'
+%%       27971.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 187. Expected 130. 'Unwanted transaction alert was expected'
+%%       27971.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 188. Expected 130. 'Unwanted transaction alert was expected'
+%%       27971.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 189. Expected 130. 'Unwanted transaction alert was expected'
+%%       27971.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 42. Expected 13. 'Unwanted transaction alert was expected'
+%%       27971.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rid changed from x"FF" to x"00"
+%%       27971.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 191. Expected 130. 'Unwanted transaction alert was expected'
+%%       27971.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 192. Expected 130. 'Unwanted transaction alert was expected'
+%%       27971.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 193. Expected 130. 'Unwanted transaction alert was expected'
+%%       27971.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 194. Expected 130. 'Unwanted transaction alert was expected'
+%%       27971.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 195. Expected 130. 'Unwanted transaction alert was expected'
+%%       27971.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 43. Expected 13. 'Unwanted transaction alert was expected'
+%%       27971.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rdata changed from x"00000000" to x"FFFFFFFF"
+%%       27972.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 197. Expected 130. 'Unwanted transaction alert was expected'
+%%       27972.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 198. Expected 130. 'Unwanted transaction alert was expected'
+%%       27972.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 199. Expected 130. 'Unwanted transaction alert was expected'
+%%       27972.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 200. Expected 130. 'Unwanted transaction alert was expected'
+%%       27972.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 201. Expected 130. 'Unwanted transaction alert was expected'
+%%       27972.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 44. Expected 13. 'Unwanted transaction alert was expected'
+%%       27972.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rdata changed from x"FFFFFFFF" to x"00000000"
+%%       27972.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 203. Expected 130. 'Unwanted transaction alert was expected'
+%%       27972.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 204. Expected 130. 'Unwanted transaction alert was expected'
+%%       27972.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 205. Expected 130. 'Unwanted transaction alert was expected'
+%%       27972.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 206. Expected 130. 'Unwanted transaction alert was expected'
+%%       27972.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 207. Expected 130. 'Unwanted transaction alert was expected'
+%%       27972.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 45. Expected 13. 'Unwanted transaction alert was expected'
+%%       27972.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rresp changed from x"0" to x"3"
+%%       27982.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 209. Expected 130. 'Unwanted transaction alert was expected'
+%%       27982.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 210. Expected 130. 'Unwanted transaction alert was expected'
+%%       27982.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 211. Expected 130. 'Unwanted transaction alert was expected'
+%%       27982.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 212. Expected 130. 'Unwanted transaction alert was expected'
+%%       27982.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 213. Expected 130. 'Unwanted transaction alert was expected'
+%%       27982.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 46. Expected 13. 'Unwanted transaction alert was expected'
+%%       27982.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rresp changed from x"3" to x"0"
+%%       27982.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 215. Expected 130. 'Unwanted transaction alert was expected'
+%%       27982.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 216. Expected 130. 'Unwanted transaction alert was expected'
+%%       27982.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 217. Expected 130. 'Unwanted transaction alert was expected'
+%%       27982.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 218. Expected 130. 'Unwanted transaction alert was expected'
+%%       27982.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 219. Expected 130. 'Unwanted transaction alert was expected'
+%%       27982.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 47. Expected 13. 'Unwanted transaction alert was expected'
+%%       27982.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rlast changed from 0 to 1
+%%       27987.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 221. Expected 130. 'Unwanted transaction alert was expected'
+%%       27987.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 222. Expected 130. 'Unwanted transaction alert was expected'
+%%       27987.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 223. Expected 130. 'Unwanted transaction alert was expected'
+%%       27987.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 224. Expected 130. 'Unwanted transaction alert was expected'
+%%       27987.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 225. Expected 130. 'Unwanted transaction alert was expected'
+%%       27987.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 48. Expected 13. 'Unwanted transaction alert was expected'
+%%       27987.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rlast changed from 1 to 0
+%%       27987.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 227. Expected 130. 'Unwanted transaction alert was expected'
+%%       27987.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 228. Expected 130. 'Unwanted transaction alert was expected'
+%%       27987.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 229. Expected 130. 'Unwanted transaction alert was expected'
+%%       27987.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 230. Expected 130. 'Unwanted transaction alert was expected'
+%%       27987.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 231. Expected 130. 'Unwanted transaction alert was expected'
+%%       27987.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 49. Expected 13. 'Unwanted transaction alert was expected'
+%%       27987.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. ruser changed from x"00" to x"FF"
+%%       27992.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 233. Expected 130. 'Unwanted transaction alert was expected'
+%%       27992.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 234. Expected 130. 'Unwanted transaction alert was expected'
+%%       27992.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 235. Expected 130. 'Unwanted transaction alert was expected'
+%%       27992.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 236. Expected 130. 'Unwanted transaction alert was expected'
+%%       27992.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 237. Expected 130. 'Unwanted transaction alert was expected'
+%%       27992.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 50. Expected 13. 'Unwanted transaction alert was expected'
+%%       27992.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. ruser changed from x"FF" to x"00"
+%%       27992.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 239. Expected 130. 'Unwanted transaction alert was expected'
+%%       27992.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 240. Expected 130. 'Unwanted transaction alert was expected'
+%%       27992.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 241. Expected 130. 'Unwanted transaction alert was expected'
+%%       27992.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 242. Expected 130. 'Unwanted transaction alert was expected'
+%%       27992.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 243. Expected 130. 'Unwanted transaction alert was expected'
+%%       27992.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 51. Expected 13. 'Unwanted transaction alert was expected'
+%%       27992.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rvalid changed from 0 to 1
+%%       27997.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 245. Expected 130. 'Unwanted transaction alert was expected'
+%%       27997.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 246. Expected 130. 'Unwanted transaction alert was expected'
+%%       27997.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 247. Expected 130. 'Unwanted transaction alert was expected'
+%%       27997.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 248. Expected 130. 'Unwanted transaction alert was expected'
+%%       27997.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 249. Expected 130. 'Unwanted transaction alert was expected'
+%%       27997.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 52. Expected 13. 'Unwanted transaction alert was expected'
+%%       27997.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rvalid changed from 1 to 0
+%%       27997.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 251. Expected 130. 'Unwanted transaction alert was expected'
+%%       27997.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 252. Expected 130. 'Unwanted transaction alert was expected'
+%%       27997.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 253. Expected 130. 'Unwanted transaction alert was expected'
+%%       27997.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 254. Expected 130. 'Unwanted transaction alert was expected'
+%%       27997.0 ns  Alert  WARNING             TB seq.             check_value(int, 130) => Failed. Value was 255. Expected 130. 'Unwanted transaction alert was expected'
+%%       27997.0 ns  Alert  WARNING             TB seq.             check_value(int, 13) => Failed. Value was 53. Expected 13. 'Unwanted transaction alert was expected'
+%%       27997.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to FAILURE
+%%       27997.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
+%%       27997.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_write(AXI_VVC,1, x"00000000") - Will be executed  [112]
+%%       27997.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [113]
+%%       28043.0 ns  Log    ID_BFM              AXI_VVC_B,1         write_response_channel_receive() ' 'Testing AXI write'  [112]'
+%%       28043.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_check(AXI_VVC,1, x"00000000") - Will be executed  [114]
+%%       28043.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [115]
+%%       28093.0 ns  Log    ID_BFM              AXI_VVC_R,1         read data channel check OK. ' 'Testing AXI check'  [114]'
+%%       28093.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
+%%       28093.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bvalid changed from 0 to 1
+%%       28093.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bid changed from x"00" to x"FF"
+%%       28093.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bresp changed from x"0" to x"3"
+%%       28093.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. buser changed from x"00" to x"FF"
+%%       28093.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rvalid changed from 0 to 1
+%%       28093.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rid changed from x"00" to x"FF"
+%%       28093.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rdata changed from x"00000000" to x"FFFFFFFF"
+%%       28093.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rresp changed from x"0" to x"3"
+%%       28093.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rlast changed from 0 to 1
+%%       28093.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. ruser changed from x"00" to x"FF"
+%%       28103.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 10. Expected 0. 'Unwanted transaction alert was expected'
+%%       28103.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bvalid changed from 1 to 0
+%%       28103.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bid changed from x"FF" to x"00"
+%%       28103.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bresp changed from x"3" to x"0"
+%%       28103.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. buser changed from x"FF" to x"00"
+%%       28103.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rvalid changed from 1 to 0
+%%       28103.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rid changed from x"FF" to x"00"
+%%       28103.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rdata changed from x"FFFFFFFF" to x"00000000"
+%%       28103.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rresp changed from x"3" to x"0"
+%%       28103.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rlast changed from 1 to 0
+%%       28103.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. ruser changed from x"FF" to x"00"
+%%       28103.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 258. Expected 257. 'Unwanted transaction alert was expected'
+%%       28103.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 259. Expected 257. 'Unwanted transaction alert was expected'
+%%       28103.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 260. Expected 257. 'Unwanted transaction alert was expected'
+%%       28103.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 261. Expected 257. 'Unwanted transaction alert was expected'
+%%       28103.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 262. Expected 257. 'Unwanted transaction alert was expected'
+%%       28103.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 20. Expected 0. 'Unwanted transaction alert was expected'
+%%       28103.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bid changed from x"00" to x"FF"
+%%       28108.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 264. Expected 257. 'Unwanted transaction alert was expected'
+%%       28108.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 265. Expected 257. 'Unwanted transaction alert was expected'
+%%       28108.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 266. Expected 257. 'Unwanted transaction alert was expected'
+%%       28108.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 267. Expected 257. 'Unwanted transaction alert was expected'
+%%       28108.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 268. Expected 257. 'Unwanted transaction alert was expected'
+%%       28108.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 21. Expected 0. 'Unwanted transaction alert was expected'
+%%       28108.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bid changed from x"FF" to x"00"
+%%       28108.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 270. Expected 257. 'Unwanted transaction alert was expected'
+%%       28108.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 271. Expected 257. 'Unwanted transaction alert was expected'
+%%       28108.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 272. Expected 257. 'Unwanted transaction alert was expected'
+%%       28108.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 273. Expected 257. 'Unwanted transaction alert was expected'
+%%       28108.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 274. Expected 257. 'Unwanted transaction alert was expected'
+%%       28108.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 22. Expected 0. 'Unwanted transaction alert was expected'
+%%       28108.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bresp changed from x"0" to x"3"
+%%       28109.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 276. Expected 257. 'Unwanted transaction alert was expected'
+%%       28109.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 277. Expected 257. 'Unwanted transaction alert was expected'
+%%       28109.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 278. Expected 257. 'Unwanted transaction alert was expected'
+%%       28109.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 279. Expected 257. 'Unwanted transaction alert was expected'
+%%       28109.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 280. Expected 257. 'Unwanted transaction alert was expected'
+%%       28109.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 23. Expected 0. 'Unwanted transaction alert was expected'
+%%       28109.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bresp changed from x"3" to x"0"
+%%       28109.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 282. Expected 257. 'Unwanted transaction alert was expected'
+%%       28109.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 283. Expected 257. 'Unwanted transaction alert was expected'
+%%       28109.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 284. Expected 257. 'Unwanted transaction alert was expected'
+%%       28109.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 285. Expected 257. 'Unwanted transaction alert was expected'
+%%       28109.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 286. Expected 257. 'Unwanted transaction alert was expected'
+%%       28109.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 24. Expected 0. 'Unwanted transaction alert was expected'
+%%       28109.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. buser changed from x"00" to x"FF"
+%%       28119.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 288. Expected 257. 'Unwanted transaction alert was expected'
+%%       28119.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 289. Expected 257. 'Unwanted transaction alert was expected'
+%%       28119.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 290. Expected 257. 'Unwanted transaction alert was expected'
+%%       28119.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 291. Expected 257. 'Unwanted transaction alert was expected'
+%%       28119.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 292. Expected 257. 'Unwanted transaction alert was expected'
+%%       28119.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 25. Expected 0. 'Unwanted transaction alert was expected'
+%%       28119.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. buser changed from x"FF" to x"00"
+%%       28119.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 294. Expected 257. 'Unwanted transaction alert was expected'
+%%       28119.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 295. Expected 257. 'Unwanted transaction alert was expected'
+%%       28119.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 296. Expected 257. 'Unwanted transaction alert was expected'
+%%       28119.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 297. Expected 257. 'Unwanted transaction alert was expected'
+%%       28119.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 298. Expected 257. 'Unwanted transaction alert was expected'
+%%       28119.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 26. Expected 0. 'Unwanted transaction alert was expected'
+%%       28119.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bvalid changed from 0 to 1
+%%       28120.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 300. Expected 257. 'Unwanted transaction alert was expected'
+%%       28120.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 301. Expected 257. 'Unwanted transaction alert was expected'
+%%       28120.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 302. Expected 257. 'Unwanted transaction alert was expected'
+%%       28120.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 303. Expected 257. 'Unwanted transaction alert was expected'
+%%       28120.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 304. Expected 257. 'Unwanted transaction alert was expected'
+%%       28120.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 27. Expected 0. 'Unwanted transaction alert was expected'
+%%       28120.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bvalid changed from 1 to 0
+%%       28120.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 306. Expected 257. 'Unwanted transaction alert was expected'
+%%       28120.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 307. Expected 257. 'Unwanted transaction alert was expected'
+%%       28120.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 308. Expected 257. 'Unwanted transaction alert was expected'
+%%       28120.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 309. Expected 257. 'Unwanted transaction alert was expected'
+%%       28120.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 310. Expected 257. 'Unwanted transaction alert was expected'
+%%       28120.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 28. Expected 0. 'Unwanted transaction alert was expected'
+%%       28120.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rid changed from x"00" to x"FF"
+%%       28121.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 312. Expected 257. 'Unwanted transaction alert was expected'
+%%       28121.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 313. Expected 257. 'Unwanted transaction alert was expected'
+%%       28121.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 314. Expected 257. 'Unwanted transaction alert was expected'
+%%       28121.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 315. Expected 257. 'Unwanted transaction alert was expected'
+%%       28121.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 316. Expected 257. 'Unwanted transaction alert was expected'
+%%       28121.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 29. Expected 0. 'Unwanted transaction alert was expected'
+%%       28121.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rid changed from x"FF" to x"00"
+%%       28121.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 318. Expected 257. 'Unwanted transaction alert was expected'
+%%       28121.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 319. Expected 257. 'Unwanted transaction alert was expected'
+%%       28121.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 320. Expected 257. 'Unwanted transaction alert was expected'
+%%       28121.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 321. Expected 257. 'Unwanted transaction alert was expected'
+%%       28121.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 322. Expected 257. 'Unwanted transaction alert was expected'
+%%       28121.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 30. Expected 0. 'Unwanted transaction alert was expected'
+%%       28121.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rdata changed from x"00000000" to x"FFFFFFFF"
+%%       28122.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 324. Expected 257. 'Unwanted transaction alert was expected'
+%%       28122.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 325. Expected 257. 'Unwanted transaction alert was expected'
+%%       28122.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 326. Expected 257. 'Unwanted transaction alert was expected'
+%%       28122.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 327. Expected 257. 'Unwanted transaction alert was expected'
+%%       28122.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 328. Expected 257. 'Unwanted transaction alert was expected'
+%%       28122.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 31. Expected 0. 'Unwanted transaction alert was expected'
+%%       28122.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rdata changed from x"FFFFFFFF" to x"00000000"
+%%       28122.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 330. Expected 257. 'Unwanted transaction alert was expected'
+%%       28122.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 331. Expected 257. 'Unwanted transaction alert was expected'
+%%       28122.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 332. Expected 257. 'Unwanted transaction alert was expected'
+%%       28122.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 333. Expected 257. 'Unwanted transaction alert was expected'
+%%       28122.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 334. Expected 257. 'Unwanted transaction alert was expected'
+%%       28122.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 32. Expected 0. 'Unwanted transaction alert was expected'
+%%       28122.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rresp changed from x"0" to x"3"
+%%       28132.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 336. Expected 257. 'Unwanted transaction alert was expected'
+%%       28132.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 337. Expected 257. 'Unwanted transaction alert was expected'
+%%       28132.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 338. Expected 257. 'Unwanted transaction alert was expected'
+%%       28132.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 339. Expected 257. 'Unwanted transaction alert was expected'
+%%       28132.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 340. Expected 257. 'Unwanted transaction alert was expected'
+%%       28132.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 33. Expected 0. 'Unwanted transaction alert was expected'
+%%       28132.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rresp changed from x"3" to x"0"
+%%       28132.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 342. Expected 257. 'Unwanted transaction alert was expected'
+%%       28132.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 343. Expected 257. 'Unwanted transaction alert was expected'
+%%       28132.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 344. Expected 257. 'Unwanted transaction alert was expected'
+%%       28132.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 345. Expected 257. 'Unwanted transaction alert was expected'
+%%       28132.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 346. Expected 257. 'Unwanted transaction alert was expected'
+%%       28132.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 34. Expected 0. 'Unwanted transaction alert was expected'
+%%       28132.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rlast changed from 0 to 1
+%%       28137.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 348. Expected 257. 'Unwanted transaction alert was expected'
+%%       28137.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 349. Expected 257. 'Unwanted transaction alert was expected'
+%%       28137.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 350. Expected 257. 'Unwanted transaction alert was expected'
+%%       28137.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 351. Expected 257. 'Unwanted transaction alert was expected'
+%%       28137.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 352. Expected 257. 'Unwanted transaction alert was expected'
+%%       28137.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 35. Expected 0. 'Unwanted transaction alert was expected'
+%%       28137.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rlast changed from 1 to 0
+%%       28137.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 354. Expected 257. 'Unwanted transaction alert was expected'
+%%       28137.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 355. Expected 257. 'Unwanted transaction alert was expected'
+%%       28137.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 356. Expected 257. 'Unwanted transaction alert was expected'
+%%       28137.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 357. Expected 257. 'Unwanted transaction alert was expected'
+%%       28137.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 358. Expected 257. 'Unwanted transaction alert was expected'
+%%       28137.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 36. Expected 0. 'Unwanted transaction alert was expected'
+%%       28137.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. ruser changed from x"00" to x"FF"
+%%       28142.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 360. Expected 257. 'Unwanted transaction alert was expected'
+%%       28142.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 361. Expected 257. 'Unwanted transaction alert was expected'
+%%       28142.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 362. Expected 257. 'Unwanted transaction alert was expected'
+%%       28142.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 363. Expected 257. 'Unwanted transaction alert was expected'
+%%       28142.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 364. Expected 257. 'Unwanted transaction alert was expected'
+%%       28142.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 37. Expected 0. 'Unwanted transaction alert was expected'
+%%       28142.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. ruser changed from x"FF" to x"00"
+%%       28142.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 366. Expected 257. 'Unwanted transaction alert was expected'
+%%       28142.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 367. Expected 257. 'Unwanted transaction alert was expected'
+%%       28142.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 368. Expected 257. 'Unwanted transaction alert was expected'
+%%       28142.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 369. Expected 257. 'Unwanted transaction alert was expected'
+%%       28142.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 370. Expected 257. 'Unwanted transaction alert was expected'
+%%       28142.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 38. Expected 0. 'Unwanted transaction alert was expected'
+%%       28142.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rvalid changed from 0 to 1
+%%       28147.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 372. Expected 257. 'Unwanted transaction alert was expected'
+%%       28147.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 373. Expected 257. 'Unwanted transaction alert was expected'
+%%       28147.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 374. Expected 257. 'Unwanted transaction alert was expected'
+%%       28147.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 375. Expected 257. 'Unwanted transaction alert was expected'
+%%       28147.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 376. Expected 257. 'Unwanted transaction alert was expected'
+%%       28147.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 39. Expected 0. 'Unwanted transaction alert was expected'
+%%       28147.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. rvalid changed from 1 to 0
+%%       28147.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 378. Expected 257. 'Unwanted transaction alert was expected'
+%%       28147.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 379. Expected 257. 'Unwanted transaction alert was expected'
+%%       28147.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 380. Expected 257. 'Unwanted transaction alert was expected'
+%%       28147.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 381. Expected 257. 'Unwanted transaction alert was expected'
+%%       28147.0 ns  Alert  WARNING             TB seq.             check_value(int, 257) => Failed. Value was 382. Expected 257. 'Unwanted transaction alert was expected'
+%%       28147.0 ns  Alert  WARNING             TB seq.             check_value(int, 0) => Failed. Value was 40. Expected 0. 'Unwanted transaction alert was expected'
+%%       28147.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to NO_ALERT
+%%       28147.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
+%%       28147.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_write(AXI_VVC,1, x"00000000") - Will be executed  [116]
+%%       28147.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [117]
+%%       28193.0 ns  Log    ID_BFM              AXI_VVC_B,1         write_response_channel_receive() ' 'Testing AXI write'  [116]'
+%%       28193.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_check(AXI_VVC,1, x"00000000") - Will be executed  [118]
+%%       28193.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [119]
+%%       28243.0 ns  Log    ID_BFM              AXI_VVC_R,1         read data channel check OK. ' 'Testing AXI check'  [118]'
+%%       28243.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
+%%       28297.0 ns  Log    ID_SEQUENCER        TB seq.             Setting unwanted_transaction_severity to different values
+%%       28297.0 ns  Log    ID_SEQUENCER        TB seq.             Testing normal data transmission
+%%       28297.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_write(AXI_VVC,1, x"00000000") - Will be executed  [120]
+%%       28297.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [121]
+%%       28343.0 ns  Log    ID_BFM              AXI_VVC_B,1         write_response_channel_receive() ' 'Testing AXI write'  [120]'
+%%       28343.0 ns  Log    ID_CMD_EXECUTOR     AXI_VVC,1           axi_check(AXI_VVC,1, x"00000000") - Will be executed  [122]
+%%       28343.0 ns  Log    ID_AWAIT_COMPLETIO  TB seq.(uvvm)       await_completion(AXI_VVC,1, 1000 ns): 'Waiting for commands to finish'. [123]
+%%       28393.0 ns  Log    ID_BFM              AXI_VVC_R,1         read data channel check OK. ' 'Testing AXI check'  [122]'
+%%       28393.0 ns  Log    ID_SEQUENCER        TB seq.             Testing unexpected data transmission
+%%       28393.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bvalid changed from 0 to 1
+%%       28393.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bid changed from x"00" to x"FF"
+%%       28393.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bresp changed from x"0" to x"3"
+%%       28393.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. buser changed from x"00" to x"FF"
+%%       28393.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rvalid changed from 0 to 1
+%%       28393.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rid changed from x"00" to x"FF"
+%%       28393.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rdata changed from x"00000000" to x"FFFFFFFF"
+%%       28393.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rresp changed from x"0" to x"3"
+%%       28393.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rlast changed from 0 to 1
+%%       28393.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. ruser changed from x"00" to x"FF"
+%%       28403.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 62. Expected 53. 'Unwanted transaction alert was expected'
+%%       28403.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 41. Expected 40. 'Unwanted transaction alert was expected'
+%%       28403.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bvalid changed from 1 to 0
+%%       28403.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bid changed from x"FF" to x"00"
+%%       28403.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bresp changed from x"3" to x"0"
+%%       28403.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. buser changed from x"FF" to x"00"
+%%       28403.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rvalid changed from 1 to 0
+%%       28403.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rid changed from x"FF" to x"00"
+%%       28403.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rdata changed from x"FFFFFFFF" to x"00000000"
+%%       28403.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rresp changed from x"3" to x"0"
+%%       28403.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rlast changed from 1 to 0
+%%       28403.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. ruser changed from x"FF" to x"00"
+%%       28403.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 386. Expected 384. 'Unwanted transaction alert was expected'
+%%       28403.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 387. Expected 384. 'Unwanted transaction alert was expected'
+%%       28403.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 388. Expected 384. 'Unwanted transaction alert was expected'
+%%       28403.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 389. Expected 384. 'Unwanted transaction alert was expected'
+%%       28403.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 390. Expected 384. 'Unwanted transaction alert was expected'
+%%       28403.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 71. Expected 53. 'Unwanted transaction alert was expected'
+%%       28403.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 42. Expected 40. 'Unwanted transaction alert was expected'
+%%       28403.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bid changed from x"00" to x"FF"
+%%       28408.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 393. Expected 384. 'Unwanted transaction alert was expected'
+%%       28408.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 394. Expected 384. 'Unwanted transaction alert was expected'
+%%       28408.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 395. Expected 384. 'Unwanted transaction alert was expected'
+%%       28408.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 396. Expected 384. 'Unwanted transaction alert was expected'
+%%       28408.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 397. Expected 384. 'Unwanted transaction alert was expected'
+%%       28408.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 72. Expected 53. 'Unwanted transaction alert was expected'
+%%       28408.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 42. Expected 40. 'Unwanted transaction alert was expected'
+%%       28408.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bid changed from x"FF" to x"00"
+%%       28408.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 400. Expected 384. 'Unwanted transaction alert was expected'
+%%       28408.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 401. Expected 384. 'Unwanted transaction alert was expected'
+%%       28408.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 402. Expected 384. 'Unwanted transaction alert was expected'
+%%       28408.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 403. Expected 384. 'Unwanted transaction alert was expected'
+%%       28408.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 404. Expected 384. 'Unwanted transaction alert was expected'
+%%       28408.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 73. Expected 53. 'Unwanted transaction alert was expected'
+%%       28408.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 42. Expected 40. 'Unwanted transaction alert was expected'
+%%       28408.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bresp changed from x"0" to x"3"
+%%       28409.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 407. Expected 384. 'Unwanted transaction alert was expected'
+%%       28409.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 408. Expected 384. 'Unwanted transaction alert was expected'
+%%       28409.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 409. Expected 384. 'Unwanted transaction alert was expected'
+%%       28409.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 410. Expected 384. 'Unwanted transaction alert was expected'
+%%       28409.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 411. Expected 384. 'Unwanted transaction alert was expected'
+%%       28409.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 74. Expected 53. 'Unwanted transaction alert was expected'
+%%       28409.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 42. Expected 40. 'Unwanted transaction alert was expected'
+%%       28409.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. bresp changed from x"3" to x"0"
+%%       28409.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 414. Expected 384. 'Unwanted transaction alert was expected'
+%%       28409.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 415. Expected 384. 'Unwanted transaction alert was expected'
+%%       28409.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 416. Expected 384. 'Unwanted transaction alert was expected'
+%%       28409.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 417. Expected 384. 'Unwanted transaction alert was expected'
+%%       28409.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 418. Expected 384. 'Unwanted transaction alert was expected'
+%%       28409.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 75. Expected 53. 'Unwanted transaction alert was expected'
+%%       28409.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 42. Expected 40. 'Unwanted transaction alert was expected'
+%%       28409.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. buser changed from x"00" to x"FF"
+%%       28419.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 421. Expected 384. 'Unwanted transaction alert was expected'
+%%       28419.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 422. Expected 384. 'Unwanted transaction alert was expected'
+%%       28419.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 423. Expected 384. 'Unwanted transaction alert was expected'
+%%       28419.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 424. Expected 384. 'Unwanted transaction alert was expected'
+%%       28419.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 425. Expected 384. 'Unwanted transaction alert was expected'
+%%       28419.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 76. Expected 53. 'Unwanted transaction alert was expected'
+%%       28419.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 42. Expected 40. 'Unwanted transaction alert was expected'
+%%       28419.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. buser changed from x"FF" to x"00"
+%%       28419.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 428. Expected 384. 'Unwanted transaction alert was expected'
+%%       28419.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 429. Expected 384. 'Unwanted transaction alert was expected'
+%%       28419.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 430. Expected 384. 'Unwanted transaction alert was expected'
+%%       28419.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 431. Expected 384. 'Unwanted transaction alert was expected'
+%%       28419.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 432. Expected 384. 'Unwanted transaction alert was expected'
+%%       28419.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 77. Expected 53. 'Unwanted transaction alert was expected'
+%%       28419.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 42. Expected 40. 'Unwanted transaction alert was expected'
+%%       28419.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bvalid changed from 0 to 1
+%%       28420.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 435. Expected 384. 'Unwanted transaction alert was expected'
+%%       28420.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 436. Expected 384. 'Unwanted transaction alert was expected'
+%%       28420.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 437. Expected 384. 'Unwanted transaction alert was expected'
+%%       28420.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 438. Expected 384. 'Unwanted transaction alert was expected'
+%%       28420.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 439. Expected 384. 'Unwanted transaction alert was expected'
+%%       28420.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 77. Expected 53. 'Unwanted transaction alert was expected'
+%%       28420.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 43. Expected 40. 'Unwanted transaction alert was expected'
+%%       28420.0 ns  Alert  FAILURE             AXI_VVC,1           Unwanted transaction detected. bvalid changed from 1 to 0
+%%       28420.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 442. Expected 384. 'Unwanted transaction alert was expected'
+%%       28420.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 443. Expected 384. 'Unwanted transaction alert was expected'
+%%       28420.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 444. Expected 384. 'Unwanted transaction alert was expected'
+%%       28420.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 445. Expected 384. 'Unwanted transaction alert was expected'
+%%       28420.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 446. Expected 384. 'Unwanted transaction alert was expected'
+%%       28420.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 77. Expected 53. 'Unwanted transaction alert was expected'
+%%       28420.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 44. Expected 40. 'Unwanted transaction alert was expected'
+%%       28420.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rid changed from x"00" to x"FF"
+%%       28421.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 449. Expected 384. 'Unwanted transaction alert was expected'
+%%       28421.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 450. Expected 384. 'Unwanted transaction alert was expected'
+%%       28421.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 451. Expected 384. 'Unwanted transaction alert was expected'
+%%       28421.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 452. Expected 384. 'Unwanted transaction alert was expected'
+%%       28421.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 453. Expected 384. 'Unwanted transaction alert was expected'
+%%       28421.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 78. Expected 53. 'Unwanted transaction alert was expected'
+%%       28421.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 44. Expected 40. 'Unwanted transaction alert was expected'
+%%       28421.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rid changed from x"FF" to x"00"
+%%       28421.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 456. Expected 384. 'Unwanted transaction alert was expected'
+%%       28421.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 457. Expected 384. 'Unwanted transaction alert was expected'
+%%       28421.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 458. Expected 384. 'Unwanted transaction alert was expected'
+%%       28421.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 459. Expected 384. 'Unwanted transaction alert was expected'
+%%       28421.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 460. Expected 384. 'Unwanted transaction alert was expected'
+%%       28421.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 79. Expected 53. 'Unwanted transaction alert was expected'
+%%       28421.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 44. Expected 40. 'Unwanted transaction alert was expected'
+%%       28421.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rdata changed from x"00000000" to x"FFFFFFFF"
+%%       28422.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 463. Expected 384. 'Unwanted transaction alert was expected'
+%%       28422.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 464. Expected 384. 'Unwanted transaction alert was expected'
+%%       28422.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 465. Expected 384. 'Unwanted transaction alert was expected'
+%%       28422.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 466. Expected 384. 'Unwanted transaction alert was expected'
+%%       28422.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 467. Expected 384. 'Unwanted transaction alert was expected'
+%%       28422.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 80. Expected 53. 'Unwanted transaction alert was expected'
+%%       28422.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 44. Expected 40. 'Unwanted transaction alert was expected'
+%%       28422.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rdata changed from x"FFFFFFFF" to x"00000000"
+%%       28422.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 470. Expected 384. 'Unwanted transaction alert was expected'
+%%       28422.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 471. Expected 384. 'Unwanted transaction alert was expected'
+%%       28422.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 472. Expected 384. 'Unwanted transaction alert was expected'
+%%       28422.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 473. Expected 384. 'Unwanted transaction alert was expected'
+%%       28422.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 474. Expected 384. 'Unwanted transaction alert was expected'
+%%       28422.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 81. Expected 53. 'Unwanted transaction alert was expected'
+%%       28422.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 44. Expected 40. 'Unwanted transaction alert was expected'
+%%       28422.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rresp changed from x"0" to x"3"
+%%       28432.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 477. Expected 384. 'Unwanted transaction alert was expected'
+%%       28432.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 478. Expected 384. 'Unwanted transaction alert was expected'
+%%       28432.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 479. Expected 384. 'Unwanted transaction alert was expected'
+%%       28432.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 480. Expected 384. 'Unwanted transaction alert was expected'
+%%       28432.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 481. Expected 384. 'Unwanted transaction alert was expected'
+%%       28432.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 82. Expected 53. 'Unwanted transaction alert was expected'
+%%       28432.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 44. Expected 40. 'Unwanted transaction alert was expected'
+%%       28432.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rresp changed from x"3" to x"0"
+%%       28432.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 484. Expected 384. 'Unwanted transaction alert was expected'
+%%       28432.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 485. Expected 384. 'Unwanted transaction alert was expected'
+%%       28432.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 486. Expected 384. 'Unwanted transaction alert was expected'
+%%       28432.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 487. Expected 384. 'Unwanted transaction alert was expected'
+%%       28432.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 488. Expected 384. 'Unwanted transaction alert was expected'
+%%       28432.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 83. Expected 53. 'Unwanted transaction alert was expected'
+%%       28432.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 44. Expected 40. 'Unwanted transaction alert was expected'
+%%       28432.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rlast changed from 0 to 1
+%%       28437.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 491. Expected 384. 'Unwanted transaction alert was expected'
+%%       28437.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 492. Expected 384. 'Unwanted transaction alert was expected'
+%%       28437.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 493. Expected 384. 'Unwanted transaction alert was expected'
+%%       28437.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 494. Expected 384. 'Unwanted transaction alert was expected'
+%%       28437.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 495. Expected 384. 'Unwanted transaction alert was expected'
+%%       28437.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 84. Expected 53. 'Unwanted transaction alert was expected'
+%%       28437.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 44. Expected 40. 'Unwanted transaction alert was expected'
+%%       28437.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rlast changed from 1 to 0
+%%       28437.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 498. Expected 384. 'Unwanted transaction alert was expected'
+%%       28437.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 499. Expected 384. 'Unwanted transaction alert was expected'
+%%       28437.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 500. Expected 384. 'Unwanted transaction alert was expected'
+%%       28437.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 501. Expected 384. 'Unwanted transaction alert was expected'
+%%       28437.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 502. Expected 384. 'Unwanted transaction alert was expected'
+%%       28437.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 85. Expected 53. 'Unwanted transaction alert was expected'
+%%       28437.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 44. Expected 40. 'Unwanted transaction alert was expected'
+%%       28437.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. ruser changed from x"00" to x"FF"
+%%       28442.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 505. Expected 384. 'Unwanted transaction alert was expected'
+%%       28442.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 506. Expected 384. 'Unwanted transaction alert was expected'
+%%       28442.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 507. Expected 384. 'Unwanted transaction alert was expected'
+%%       28442.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 508. Expected 384. 'Unwanted transaction alert was expected'
+%%       28442.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 509. Expected 384. 'Unwanted transaction alert was expected'
+%%       28442.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 86. Expected 53. 'Unwanted transaction alert was expected'
+%%       28442.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 44. Expected 40. 'Unwanted transaction alert was expected'
+%%       28442.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. ruser changed from x"FF" to x"00"
+%%       28442.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 512. Expected 384. 'Unwanted transaction alert was expected'
+%%       28442.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 513. Expected 384. 'Unwanted transaction alert was expected'
+%%       28442.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 514. Expected 384. 'Unwanted transaction alert was expected'
+%%       28442.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 515. Expected 384. 'Unwanted transaction alert was expected'
+%%       28442.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 516. Expected 384. 'Unwanted transaction alert was expected'
+%%       28442.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 87. Expected 53. 'Unwanted transaction alert was expected'
+%%       28442.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 44. Expected 40. 'Unwanted transaction alert was expected'
+%%       28442.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rvalid changed from 0 to 1
+%%       28447.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 519. Expected 384. 'Unwanted transaction alert was expected'
+%%       28447.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 520. Expected 384. 'Unwanted transaction alert was expected'
+%%       28447.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 521. Expected 384. 'Unwanted transaction alert was expected'
+%%       28447.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 522. Expected 384. 'Unwanted transaction alert was expected'
+%%       28447.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 523. Expected 384. 'Unwanted transaction alert was expected'
+%%       28447.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 88. Expected 53. 'Unwanted transaction alert was expected'
+%%       28447.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 44. Expected 40. 'Unwanted transaction alert was expected'
+%%       28447.0 ns  Alert  ERROR               AXI_VVC,1           Unwanted transaction detected. rvalid changed from 1 to 0
+%%       28447.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 526. Expected 384. 'Unwanted transaction alert was expected'
+%%       28447.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 527. Expected 384. 'Unwanted transaction alert was expected'
+%%       28447.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 528. Expected 384. 'Unwanted transaction alert was expected'
+%%       28447.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 529. Expected 384. 'Unwanted transaction alert was expected'
+%%       28447.0 ns  Alert  WARNING             TB seq.             check_value(int, 384) => Failed. Value was 530. Expected 384. 'Unwanted transaction alert was expected'
+%%       28447.0 ns  Alert  WARNING             TB seq.             check_value(int, 53) => Failed. Value was 89. Expected 53. 'Unwanted transaction alert was expected'
+%%       28447.0 ns  Alert  WARNING             TB seq.             check_value(int, 40) => Failed. Value was 44. Expected 40. 'Unwanted transaction alert was expected'
+%%       28448.0 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.             await_uvvm_completion() => OK. All VVCs are inactive. Condition occurred after 1 ns
+%%       28448.0 ns  Log    ID_AWAIT_UVVM_COMP  TB seq.             await_uvvm_completion()() => OK. All UVVM scoreboards are empty. Condition occurred after 0 ns
 %% 
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%       27438.0 ns  DONE   PASSED  axi_vvc_tb  Passed: 510  Affirmations Checked: 511
-%%    Expected      Failures: -40  Errors: -40  Warnings: -3  Passed: 0
+%%       28448.0 ns  DONE   FAILED  axi_vvc_tb  Total Error(s) = 530  Failures: 0  Errors: 0  Warnings: 530  Passed: 569  Affirmations Checked: 570
+%%    Expected      Failures: -44  Errors: -89  Warnings: -3  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
-%%    Default       Failures: 40  Errors: 40  Warnings: 3  Passed: 0
+%%    Default       Failures: 44  Errors: 89  Warnings: 533  Passed: 0
 %%    OSVVM         Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %% ============================================================================================================================================================================
 %% 
 %% 
 %% 
-%%       27438.0 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
+%%       28448.0 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

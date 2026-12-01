@@ -167,21 +167,23 @@
 %% 
 %%           0.0 ns  Log    ID_LOG_HDR          TB seq.             Starting simulation of TB for UART using VVCs
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_write(SBI_VVC,1, x"4", x"008"): 'NUM_DATA_BITS = 8'. [9]
+%%         112.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_write(A:x"4", x"008") completed. ' 'NUM_DATA_BITS = 8'  [9]'
 %% 
 %% 
-%%         100.0 ns  Log    ID_LOG_HDR          TB seq.             Check register defaults 
+%%         112.5 ns  Log    ID_LOG_HDR          TB seq.             Check register defaults 
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"00"): 'RX_DATA default'. [9]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"3", x"01"): 'TX_READY default'. [10]
-%%         100.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"1", x"00"): 'RX_DATA_VALID default'. [11]
-%%         112.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"00")=> OK, read data = x"00". ' 'RX_DATA default'  [9]'
-%%         122.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"3", x"01")=> OK, read data = x"1". ' 'TX_READY default'  [10]'
-%%         132.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"1", x"00")=> OK, read data = x"00". ' 'RX_DATA_VALID default'  [11]'
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"0", x"00"): 'RX_DATA default'. [11]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"3", x"01"): 'TX_READY default'. [12]
+%%         112.5 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       sbi_check(SBI_VVC,1, x"1", x"00"): 'RX_DATA_VALID default'. [13]
+%%         122.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"0", x"000")=> OK, read data = x"000". ' 'RX_DATA default'  [11]'
+%%         132.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"3", x"001")=> OK, read data = x"1". ' 'TX_READY default'  [12]'
+%%         142.5 ns  Log    ID_BFM              SBI_VVC,1           sbi_check(A:x"1", x"000")=> OK, read data = x"000". ' 'RX_DATA_VALID default'  [13]'
 %% 
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%         133.5 ns  DONE   NOCHECKS  check_register_defaults  Passed: 0
+%%         143.5 ns  DONE   NOCHECKS  check_register_defaults  Passed: 0
 %%    Expected      Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %%    Default       Failures: 0  Errors: 0  Warnings: 0  Passed: 0
@@ -190,5 +192,5 @@
 %% 
 %% 
 %% 
-%%         133.5 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
+%%         143.5 ns  Log    ID_LOG_HDR          TB seq.             SIMULATION COMPLETED
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

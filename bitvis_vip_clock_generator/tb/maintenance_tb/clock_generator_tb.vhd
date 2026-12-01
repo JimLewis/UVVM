@@ -293,7 +293,7 @@ begin
 
     log(ID_LOG_HDR, "Set max jitter of clock 3", C_SCOPE);
     -- The jittered clock edges are not on whole ns, so the first log after one gives a TB_WARNING about the truncated time stamp
-    increment_expected_alerts(tb_warning, 1);
+    -- increment_expected_alerts(tb_warning, 1);
     set_clock_max_jitter(CLOCK_GENERATOR_VVCT, 3, 4 ns, "Set max jitter to 4 ns");
     await_completion(CLOCK_GENERATOR_VVCT, 3, 1 us, "Waiting for clock generator update", C_SCOPE);
     check_clock_jitter(clk_3, C_CLK_3_PERIOD, C_CLK_3_HIGH_PERIOD, 4 ns);

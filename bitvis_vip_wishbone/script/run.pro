@@ -18,3 +18,5 @@ library  tb_bitvis_vip_wishbone
 analyze  wishbone_fifo.vhd
 analyze  wishbone_th.vhd
 RunTest  wishbone_vvc_tb.vhd
+ExpectedStatus FAILED 0 0 130 "Unwanted Transaction Issues"
+

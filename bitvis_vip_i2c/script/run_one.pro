@@ -22,7 +22,7 @@ analyze i2c_slave_dut.vhd
 analyze i2c_th.vhd
 
 analyze  i2c_vvc_tb.vhd
-simulate i2c_vvc_tb [TestName test_unwanted_activity]                                                                [generic GC_TESTCASE test_unwanted_activity]
+simulate i2c_vvc_tb [TestName test_unwanted_transaction]                                                                [generic GC_TESTCASE test_unwanted_transaction]
 if {$::osvvm::ToolVendor eq "Aldec"} {
-  ExpectedStatus FAILED -12 -12 12  "Aldec detects extra unwanted activity"
+  ExpectedStatus FAILED -12 -12 12  "Unwanted transaction issues"
 }

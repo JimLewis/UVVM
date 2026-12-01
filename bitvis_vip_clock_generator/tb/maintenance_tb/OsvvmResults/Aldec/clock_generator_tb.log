@@ -346,8 +346,8 @@
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%       14100.6 ns  DONE   FAILED  clock_generator_tb  Total Error(s) = 1  Failures: 0  Errors: 0  Warnings: -1  Passed: 4  Affirmations Checked: 4
-%%    Expected      Failures: 0  Errors: -2  Warnings: -1  Passed: 0
+%%       14100.6 ns  DONE   PASSED  clock_generator_tb  Passed: 4  Affirmations Checked: 4
+%%    Expected      Failures: 0  Errors: -2  Warnings: 0  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %%    Default       Failures: 0  Errors: 2  Warnings: 0  Passed: 0
 %%    OSVVM         Failures: 0  Errors: 0  Warnings: 0  Passed: 0

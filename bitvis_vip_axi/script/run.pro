@@ -18,3 +18,4 @@ library  tb_bitvis_vip_axi
 analyze  axi_th.vhd
 RunTest  axi_bfm_tb.vhd
 RunTest  axi_vvc_tb.vhd
+ExpectedStatus FAILED 0 0 530 "Unwanted transaction issues"

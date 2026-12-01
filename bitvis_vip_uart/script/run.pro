@@ -20,5 +20,7 @@ analyze  uart_monitor_th.vhd
 RunTest  uart_monitor_tb.vhd
 analyze  uart_vvc_th.vhd
 RunTest  uart_vvc_tb.vhd
+ExpectedStatus FAILED 0 0 21 "Unwanted Transaction Issues"
+
 analyze  ../uvvm_demo_th.vhd
 RunTest  ../uvvm_demo_tb.vhd

@@ -173,25 +173,25 @@ begin
       end loop;
       -- Number of total expected alerts: (number of signals tested individually + number of signals tested together) x 1 toggle
       if alert_config.channel /= NO_ALERT then
-        increment_expected_alerts_and_stop_limit(alert_config.channel, 4);
+        increment_expected_alerts(alert_config.channel, 4);
       end if;
       if alert_config.data /= NO_ALERT then
-        increment_expected_alerts_and_stop_limit(alert_config.data, 4);
+        increment_expected_alerts(alert_config.data, 4);
       end if;
       if alert_config.data_error /= NO_ALERT then
-        increment_expected_alerts_and_stop_limit(alert_config.data_error, 4);
+        increment_expected_alerts(alert_config.data_error, 4);
       end if;
       if alert_config.valid /= NO_ALERT then
-        increment_expected_alerts_and_stop_limit(alert_config.valid, 4);
+        increment_expected_alerts(alert_config.valid, 4);
       end if;
       if alert_config.empty /= NO_ALERT then
-        increment_expected_alerts_and_stop_limit(alert_config.empty, 4);
+        increment_expected_alerts(alert_config.empty, 4);
       end if;
       if alert_config.end_of_packet /= NO_ALERT then
-        increment_expected_alerts_and_stop_limit(alert_config.end_of_packet, 4);
+        increment_expected_alerts(alert_config.end_of_packet, 4);
       end if;
       if alert_config.start_of_packet /= NO_ALERT then
-        increment_expected_alerts_and_stop_limit(alert_config.start_of_packet, 4);
+        increment_expected_alerts(alert_config.start_of_packet, 4);
       end if;
       for i in 0 to C_NUM_VVC_SIGNALS loop
         -- Update expected alert counters
@@ -290,6 +290,7 @@ begin
 
     -- Wait for UVVM to finish initialization
     await_uvvm_initialization(VOID);
+    set_alert_stop_limit(FAILURE, 2**29);
 
     -- Override default config with settings for this testbench
     v_avl_st_bfm_config.symbol_width := C_SYMBOL_WIDTH;
@@ -403,7 +404,7 @@ begin
 
       -- Note: Error cases based on forcing master_sop_o or master_eop_o will not work in Modelsim 2020.1 because of a simulator bug in which values forced on port signals fail to propagate.
       log(ID_LOG_HDR, "Testing error case: receive() with missing start of packet");
-      increment_expected_alerts_and_stop_limit(ERROR, 1);
+      increment_expected_alerts(ERROR, 1);
       << signal i_test_harness.i_avalon_st_fifo_1.master_sop_o : std_logic >> <= force '0';
       avalon_st_transmit(AVALON_ST_VVCT, C_VVC_MASTER_1, v_data_packet, "");
       avalon_st_receive(AVALON_ST_VVCT, C_VVC_SLAVE_1, v_data_packet'length, v_data_packet(0)'length, "");
@@ -412,7 +413,7 @@ begin
       wait for 0 ns; -- Riviera Pro needs a delta cycle to use the force command again on the same signal
 
       log(ID_LOG_HDR, "Testing error case: receive() with start of packet in wrong position");
-      increment_expected_alerts_and_stop_limit(ERROR, 1);
+      increment_expected_alerts(ERROR, 1);
       << signal i_test_harness.i_avalon_st_fifo_1.master_sop_o : std_logic >> <= force '1';
       avalon_st_transmit(AVALON_ST_VVCT, C_VVC_MASTER_1, v_data_packet(0 to 2 * GC_DATA_WIDTH / C_SYMBOL_WIDTH - 1), "");
       avalon_st_receive(AVALON_ST_VVCT, C_VVC_SLAVE_1, 2 * GC_DATA_WIDTH / C_SYMBOL_WIDTH, v_data_packet(0)'length, "");
@@ -421,7 +422,7 @@ begin
       wait for 0 ns; -- Delta cycle so that the error message is printed before the next test
 
       log(ID_LOG_HDR, "Testing error case: receive() with missing end of packet");
-      increment_expected_alerts_and_stop_limit(ERROR, 1);
+      increment_expected_alerts(ERROR, 1);
       << signal i_test_harness.i_avalon_st_fifo_1.master_eop_o : std_logic >> <= force '0';
       avalon_st_transmit(AVALON_ST_VVCT, C_VVC_MASTER_1, v_data_packet, "");
       avalon_st_receive(AVALON_ST_VVCT, C_VVC_SLAVE_1, v_data_packet'length, v_data_packet(0)'length, "");
@@ -429,14 +430,14 @@ begin
       << signal i_test_harness.i_avalon_st_fifo_1.master_eop_o : std_logic >> <= release;
 
       log(ID_LOG_HDR, "Testing error case: receive() with end of packet in wrong position");
-      increment_expected_alerts_and_stop_limit(ERROR, 1);
+      increment_expected_alerts(ERROR, 1);
       avalon_st_transmit(AVALON_ST_VVCT, C_VVC_MASTER_1, v_data_packet(0 to 1 * GC_DATA_WIDTH / C_SYMBOL_WIDTH - 1), "");
       avalon_st_receive(AVALON_ST_VVCT, C_VVC_SLAVE_1, 2 * GC_DATA_WIDTH / C_SYMBOL_WIDTH, v_data_packet(0)'length, "");
       await_completion(AVALON_ST_VVCT, C_VVC_SLAVE_1, 10 us);
 
       if GC_DATA_WIDTH > C_SYMBOL_WIDTH then
         log(ID_LOG_HDR, "Testing error case: receive() with missing empty symbols");
-        increment_expected_alerts_and_stop_limit(ERROR, 1);
+        increment_expected_alerts(ERROR, 1);
         << signal i_test_harness.i_avalon_st_fifo_1.master_empty_o : std_logic_vector(C_EMPTY_WIDTH - 1 downto 0) >> <= force (others => '0');
         avalon_st_transmit(AVALON_ST_VVCT, C_VVC_MASTER_1, v_data_packet(0 to 10), "");
         avalon_st_receive(AVALON_ST_VVCT, C_VVC_SLAVE_1, 11, v_data_packet(0)'length, "");
@@ -445,18 +446,18 @@ begin
       end if;
 
       log(ID_LOG_HDR, "Testing error case: receive() timeout - no valid data");
-      increment_expected_alerts_and_stop_limit(ERROR, 1);
+      increment_expected_alerts(ERROR, 1);
       avalon_st_receive(AVALON_ST_VVCT, C_VVC_SLAVE_1, v_data_packet'length, v_data_packet(0)'length, "");
       wait for (v_avl_st_bfm_config.max_wait_cycles + 1) * C_CLK_PERIOD;
 
       log(ID_LOG_HDR, "Testing error case: expect() wrong data");
-      increment_expected_alerts_and_stop_limit(ERROR, 1);
+      increment_expected_alerts(ERROR, 1);
       avalon_st_transmit(AVALON_ST_VVCT, C_VVC_MASTER_1, v_data_packet(0 to 10), "");
       avalon_st_expect(AVALON_ST_VVCT, C_VVC_SLAVE_1, v_data_packet(10 to 20), "");
       await_completion(AVALON_ST_VVCT, C_VVC_SLAVE_1, 10 us);
 
       log(ID_LOG_HDR, "Testing error case: expect() wrong channel");
-      increment_expected_alerts_and_stop_limit(ERROR, 1);
+      increment_expected_alerts(ERROR, 1);
       avalon_st_transmit(AVALON_ST_VVCT, C_VVC_MASTER_1, std_logic_vector(to_unsigned(1, GC_CHANNEL_WIDTH)), v_data_packet, "");
       avalon_st_expect(AVALON_ST_VVCT, C_VVC_SLAVE_1, std_logic_vector(to_unsigned(5, GC_CHANNEL_WIDTH)), v_data_packet, "");
       await_completion(AVALON_ST_VVCT, C_VVC_SLAVE_1, 10 us);
@@ -491,8 +492,8 @@ begin
       await_completion(AVALON_ST_VVCT, C_VVC2VVC_SLAVE, 10 us);
 
       log(ID_LOG_HDR, "Testing error case: transmit() timeout - slave not ready");
-      increment_expected_alerts_and_stop_limit(ERROR, 1);
-      increment_expected_alerts_and_stop_limit(ERROR, 1); -- Unwanted transaction errors
+      increment_expected_alerts(ERROR, 1);
+      increment_expected_alerts(ERROR, 1); -- Unwanted transaction errors
       avalon_st_transmit(AVALON_ST_VVCT, C_VVC2VVC_MASTER, v_data_packet, "");
       wait for (v_avl_st_bfm_config.max_wait_cycles + 1) * C_CLK_PERIOD;
 
@@ -576,47 +577,47 @@ begin
       for i in 0 to v_result.data_array_length - 1 loop
         check_value(v_result.data_array(i)(v_result.data_array_word_size - 1 downto 0), v_data_stream(i), ERROR, "Checking fetch result: data_array");
       end loop;
-        
+
       log(ID_LOG_HDR, "Testing error case: receive() without specified data array length in stream mode - not allowed");
-      increment_expected_alerts_and_stop_limit(TB_ERROR, 1);
+      increment_expected_alerts(TB_ERROR, 1);
       avalon_st_receive(AVALON_ST_VVCT, C_VVC_SLAVE_1, v_data_stream(0)'length, "");
       wait for (v_avl_st_bfm_config.max_wait_cycles + 1) * C_CLK_PERIOD;
 
       log(ID_LOG_HDR, "Testing error case: receive() timeout - no valid data");
-      increment_expected_alerts_and_stop_limit(ERROR, 1);
+      increment_expected_alerts(ERROR, 1);
       avalon_st_receive(AVALON_ST_VVCT, C_VVC_SLAVE_1, v_data_stream'length, v_data_stream(0)'length, "");
       wait for (v_avl_st_bfm_config.max_wait_cycles + 1) * C_CLK_PERIOD;
 
       log(ID_LOG_HDR, "Testing error case: receive() timeout - not enough data");
-      increment_expected_alerts_and_stop_limit(ERROR, 1);
+      increment_expected_alerts(ERROR, 1);
       avalon_st_transmit(AVALON_ST_VVCT, C_VVC_MASTER_1, v_data_stream(0 to 1), "");
       avalon_st_receive(AVALON_ST_VVCT, C_VVC_SLAVE_1, v_data_stream'length, v_data_stream(0)'length, "");
       wait for (v_avl_st_bfm_config.max_wait_cycles + 100) * C_CLK_PERIOD;
 
       log(ID_LOG_HDR, "Testing error case: expect() wrong data");
-      increment_expected_alerts_and_stop_limit(ERROR, 1);
+      increment_expected_alerts(ERROR, 1);
       avalon_st_transmit(AVALON_ST_VVCT, C_VVC_MASTER_1, v_data_stream(0 to 10), "");
       avalon_st_expect(AVALON_ST_VVCT, C_VVC_SLAVE_1, v_data_stream(10 to 20), "");
       await_completion(AVALON_ST_VVCT, C_VVC_SLAVE_1, 10 us);
 
       log(ID_LOG_HDR, "Testing error case: expect() wrong channel");
-      increment_expected_alerts_and_stop_limit(ERROR, 1);
+      increment_expected_alerts(ERROR, 1);
       avalon_st_transmit(AVALON_ST_VVCT, C_VVC_MASTER_1, std_logic_vector(to_unsigned(1, GC_CHANNEL_WIDTH)), v_data_stream, "");
       avalon_st_expect(AVALON_ST_VVCT, C_VVC_SLAVE_1, std_logic_vector(to_unsigned(5, GC_CHANNEL_WIDTH)), v_data_stream, "");
       await_completion(AVALON_ST_VVCT, C_VVC_SLAVE_1, 10 us);
 
       log(ID_LOG_HDR, "Testing error case: transmit() from slave");
-      increment_expected_alerts_and_stop_limit(TB_ERROR, 1);
+      increment_expected_alerts(TB_ERROR, 1);
       avalon_st_transmit(AVALON_ST_VVCT, C_VVC_SLAVE_1, v_data_stream, "");
       wait for C_CLK_PERIOD;
 
       log(ID_LOG_HDR, "Testing error case: receive() from master");
-      increment_expected_alerts_and_stop_limit(TB_ERROR, 1);
+      increment_expected_alerts(TB_ERROR, 1);
       avalon_st_receive(AVALON_ST_VVCT, C_VVC_MASTER_1, v_data_stream'length, v_data_stream(0)'length, "");
       wait for C_CLK_PERIOD;
 
       log(ID_LOG_HDR, "Testing error case: expect() from master");
-      increment_expected_alerts_and_stop_limit(TB_ERROR, 1);
+      increment_expected_alerts(TB_ERROR, 1);
       avalon_st_expect(AVALON_ST_VVCT, C_VVC_MASTER_1, v_data_stream, "");
       wait for C_CLK_PERIOD;
 
@@ -650,8 +651,8 @@ begin
       await_completion(AVALON_ST_VVCT, C_VVC2VVC_SLAVE, 10 us);
 
       log(ID_LOG_HDR, "Testing error case: transmit() timeout - slave not ready");
-      increment_expected_alerts_and_stop_limit(ERROR, 1);
-      increment_expected_alerts_and_stop_limit(ERROR, 1); -- Unwanted transaction errors
+      increment_expected_alerts(ERROR, 1);
+      increment_expected_alerts(ERROR, 1); -- Unwanted transaction errors
       avalon_st_transmit(AVALON_ST_VVCT, C_VVC2VVC_MASTER, v_data_stream, "");
       wait for (v_avl_st_bfm_config.max_wait_cycles + 1) * C_CLK_PERIOD;
 
@@ -872,7 +873,7 @@ begin
           v_alert_config := (others => NO_ALERT);
         else
           log(ID_SEQUENCER, "Setting unwanted_transaction_severity to different values");
-          v_alert_config := (FAILURE, others => ERROR);  
+          v_alert_config := (FAILURE, others => ERROR);
         end if;
         shared_avalon_st_vvc_config(C_VVC_MASTER_1).unwanted_transaction_severity := v_alert_config;
         shared_avalon_st_vvc_config(C_VVC_SLAVE_1).unwanted_transaction_severity  := v_alert_config;

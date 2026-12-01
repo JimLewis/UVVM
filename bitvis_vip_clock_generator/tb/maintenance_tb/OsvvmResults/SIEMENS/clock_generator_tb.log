@@ -1,32 +1,32 @@
-%%           0.0 ns  Log    ID_CONSTRUCTOR      CLOCK_GENERATOR_VVC,1  VVC instantiated.
-%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  CLOCK_GENERATOR_VVC,1  Command queue instantiated and will give a warning when reaching 1000 elements in queue.
-%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  CLOCK_GENERATOR_VVC,1  Result queue instantiated and will give a warning when reaching 1000 elements in queue.
-%%           0.0 ns  Log    ID_CONSTRUCTOR      CLOCK_GENERATOR_VVC,2  VVC instantiated.
-%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  CLOCK_GENERATOR_VVC,2  Command queue instantiated and will give a warning when reaching 1000 elements in queue.
-%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  CLOCK_GENERATOR_VVC,2  Result queue instantiated and will give a warning when reaching 1000 elements in queue.
 %%           0.0 ns  Log    ID_CONSTRUCTOR      CLOCK_GENERATOR_VVC,3  VVC instantiated.
 %%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  CLOCK_GENERATOR_VVC,3  Command queue instantiated and will give a warning when reaching 1000 elements in queue.
 %%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  CLOCK_GENERATOR_VVC,3  Result queue instantiated and will give a warning when reaching 1000 elements in queue.
-%%           0.0 ns  Log    ID_CMD_INTERPRETER  CLOCK_GENERATOR_VVC,1  Interpreter: Waiting for command
-%%           0.0 ns  Log    ID_CMD_INTERPRETER  CLOCK_GENERATOR_VVC,2  Interpreter: Waiting for command
+%%           0.0 ns  Log    ID_CONSTRUCTOR      CLOCK_GENERATOR_VVC,2  VVC instantiated.
+%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  CLOCK_GENERATOR_VVC,2  Command queue instantiated and will give a warning when reaching 1000 elements in queue.
+%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  CLOCK_GENERATOR_VVC,2  Result queue instantiated and will give a warning when reaching 1000 elements in queue.
+%%           0.0 ns  Log    ID_CONSTRUCTOR      CLOCK_GENERATOR_VVC,1  VVC instantiated.
+%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  CLOCK_GENERATOR_VVC,1  Command queue instantiated and will give a warning when reaching 1000 elements in queue.
+%%           0.0 ns  Log    ID_CONSTRUCTOR_SUB  CLOCK_GENERATOR_VVC,1  Result queue instantiated and will give a warning when reaching 1000 elements in queue.
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  CLOCK_GENERATOR_VVC,3  Interpreter: Waiting for command
+%%           0.0 ns  Log    ID_CMD_INTERPRETER  CLOCK_GENERATOR_VVC,2  Interpreter: Waiting for command
+%%           0.0 ns  Log    ID_CMD_INTERPRETER  CLOCK_GENERATOR_VVC,1  Interpreter: Waiting for command
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     TB seq.             disable_log_msg(ID_UVVM_CMD_ACK).
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     TB seq.             disable_log_msg(ID_AWAIT_COMPLETION).
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     TB seq.             disable_log_msg(ID_AWAIT_COMPLETION_WAIT).
 %%           0.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       disable_log_msg(CLOCK_GENERATOR_VVC,ALL_INSTANCES, ALL_MESSAGES):. [1]
-%%           0.0 ns  Log    ID_CMD_EXECUTOR_WA  CLOCK_GENERATOR_VVC,1  Executor: Waiting for command
-%%           0.0 ns  Log    ID_CMD_EXECUTOR_WA  CLOCK_GENERATOR_VVC,2  Executor: Waiting for command
 %%           0.0 ns  Log    ID_CMD_EXECUTOR_WA  CLOCK_GENERATOR_VVC,3  Executor: Waiting for command
-%%           0.0 ns  Log    ID_CMD_INTERPRETER  CLOCK_GENERATOR_VVC,1  disable_log_msg(CLOCK_GENERATOR_VVC,ALL_INSTANCES, ALL_MESSAGES). Command received  [1]
-%%           0.0 ns  Log    ID_LOG_MSG_CTRL     CLOCK_GENERATOR_VVC,1  disable_log_msg(ALL_MESSAGES). ' [1]'
-%%           0.0 ns  Log    ID_CMD_INTERPRETER  CLOCK_GENERATOR_VVC,2  disable_log_msg(CLOCK_GENERATOR_VVC,ALL_INSTANCES, ALL_MESSAGES). Command received  [1]
-%%           0.0 ns  Log    ID_LOG_MSG_CTRL     CLOCK_GENERATOR_VVC,2  disable_log_msg(ALL_MESSAGES). ' [1]'
+%%           0.0 ns  Log    ID_CMD_EXECUTOR_WA  CLOCK_GENERATOR_VVC,2  Executor: Waiting for command
+%%           0.0 ns  Log    ID_CMD_EXECUTOR_WA  CLOCK_GENERATOR_VVC,1  Executor: Waiting for command
 %%           0.0 ns  Log    ID_CMD_INTERPRETER  CLOCK_GENERATOR_VVC,3  disable_log_msg(CLOCK_GENERATOR_VVC,ALL_INSTANCES, ALL_MESSAGES). Command received  [1]
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     CLOCK_GENERATOR_VVC,3  disable_log_msg(ALL_MESSAGES). ' [1]'
+%%           0.0 ns  Log    ID_CMD_INTERPRETER  CLOCK_GENERATOR_VVC,2  disable_log_msg(CLOCK_GENERATOR_VVC,ALL_INSTANCES, ALL_MESSAGES). Command received  [1]
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     CLOCK_GENERATOR_VVC,2  disable_log_msg(ALL_MESSAGES). ' [1]'
+%%           0.0 ns  Log    ID_CMD_INTERPRETER  CLOCK_GENERATOR_VVC,1  disable_log_msg(CLOCK_GENERATOR_VVC,ALL_INSTANCES, ALL_MESSAGES). Command received  [1]
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     CLOCK_GENERATOR_VVC,1  disable_log_msg(ALL_MESSAGES). ' [1]'
 %%           0.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       enable_log_msg(CLOCK_GENERATOR_VVC,ALL_INSTANCES, ID_CLOCK_GEN):. [2]
-%%           0.0 ns  Log    ID_LOG_MSG_CTRL     CLOCK_GENERATOR_VVC,1  enable_log_msg(ID_CLOCK_GEN). ' [2]'
-%%           0.0 ns  Log    ID_LOG_MSG_CTRL     CLOCK_GENERATOR_VVC,2  enable_log_msg(ID_CLOCK_GEN). ' [2]'
 %%           0.0 ns  Log    ID_LOG_MSG_CTRL     CLOCK_GENERATOR_VVC,3  enable_log_msg(ID_CLOCK_GEN). ' [2]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     CLOCK_GENERATOR_VVC,2  enable_log_msg(ID_CLOCK_GEN). ' [2]'
+%%           0.0 ns  Log    ID_LOG_MSG_CTRL     CLOCK_GENERATOR_VVC,1  enable_log_msg(ID_CLOCK_GEN). ' [2]'
 %%      
 %%      -----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 %%      ***  REPORT OF GLOBAL CTRL ***
@@ -303,17 +303,57 @@
 %%        8010.0 ns  Log    ID_CLOCK_GEN        CLOCK_GENERATOR_VVC,2  Clock 'Clock 2' stopped
 %%        8210.0 ns  Log    ID_SEQUENCER        CLOCK_GEN_VVC_TB    Check of clock period and clock high time PASSED.
 %% 
+%% 
+%%        8210.0 ns  Log    ID_LOG_HDR          CLOCK_GEN_VVC_TB    Set max jitter of clock 3
+%% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+%%        8210.0 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       set_clock_max_jitter(CLOCK_GENERATOR_VVC,3, 4000 ps): 'Set max jitter to 4 ns'. [39]
+%%        8250.0 ns  Log    ID_CLOCK_GEN        CLOCK_GENERATOR_VVC,3  Clock 'Clock 3' max jitter set to 4000 ps
+%%        8250.0 ns  Log    ID_AWAIT_COMPLETIO  CLOCK_GEN_VVC_TB    await_completion(CLOCK_GENERATOR_VVC,3, 1000 ns)=> CLOCK_GENERATOR_VVC,3 finished. 'Waiting for clock generator update' [40]
+%%       10289.4 ns  Log    ID_SEQUENCER        CLOCK_GEN_VVC_TB    Check of clock jitter PASSED.
+%% 
+%% 
+%%       10289.4 ns  Log    ID_LOG_HDR          CLOCK_GEN_VVC_TB    Restart clock 3 with jitter, check that the first rising edge is not delayed
+%% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+%%       10289.4 ns  Log    ID_UVVM_SEND_CMD    CLOCK_GEN_VVC_TB    stop_clock(CLOCK_GENERATOR_VVC,3): 'Stop clock 3'. [41]
+%%       10300.6 ns  Log    ID_CLOCK_GEN        CLOCK_GENERATOR_VVC,3  Clock 'Clock 3' stopped
+%%       10300.6 ns  Log    ID_AWAIT_COMPLETIO  CLOCK_GEN_VVC_TB    await_completion(CLOCK_GENERATOR_VVC,3, 1000 ns)=> CLOCK_GENERATOR_VVC,3 finished. 'Waiting for clock generator update' [42]
+%%       10740.6 ns  Log    ID_SEQUENCER        CLOCK_GEN_VVC_TB    Check of clock of clock not running PASSED.
+%%       10740.6 ns  Log    ID_UVVM_SEND_CMD    CLOCK_GEN_VVC_TB    start_clock(CLOCK_GENERATOR_VVC,3): 'Start clock 3'. [43]
+%%       10740.6 ns  Log    ID_CLOCK_GEN        CLOCK_GENERATOR_VVC,3  Clock 'Clock 3' started
+%%       10740.6 ns  Log    ID_AWAIT_COMPLETIO  CLOCK_GEN_VVC_TB    await_completion(CLOCK_GENERATOR_VVC,3, 1000 ns)=> CLOCK_GENERATOR_VVC,3 finished. 'Waiting for clock generator update' [44]
+%%       10740.6 ns  Log    PASSED              CLOCK_GEN_VVC_TB    check_value(sl, 1) => OK. Value was 1. 'Check that clock 3 starts with a rising edge'
+%%       12779.4 ns  Log    ID_SEQUENCER        CLOCK_GEN_VVC_TB    Check of clock jitter PASSED.
+%% 
+%% 
+%%       12779.4 ns  Log    ID_LOG_HDR          CLOCK_GEN_VVC_TB    Set max jitter of clock 3 to 0 ns
+%% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+%%       12779.4 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       set_clock_max_jitter(CLOCK_GENERATOR_VVC,3, 0 ps): 'Set max jitter to 0 ns'. [45]
+%%       12820.4 ns  Log    ID_CLOCK_GEN        CLOCK_GENERATOR_VVC,3  Clock 'Clock 3' max jitter set to 0 ps
+%%       12820.4 ns  Log    ID_AWAIT_COMPLETIO  CLOCK_GEN_VVC_TB    await_completion(CLOCK_GENERATOR_VVC,3, 1000 ns)=> CLOCK_GENERATOR_VVC,3 finished. 'Waiting for clock generator update' [46]
+%%       13060.6 ns  Log    ID_SEQUENCER        CLOCK_GEN_VVC_TB    Check of clock period and clock high time PASSED.
+%% 
+%% 
+%%       13060.6 ns  Log    ID_LOG_HDR          CLOCK_GEN_VVC_TB    Set clock 3 max jitter to same as clock high time, expect tb_error
+%% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+%%       13060.6 ns  Log    ID_UVVM_SEND_CMD    TB seq.(uvvm)       set_clock_max_jitter(CLOCK_GENERATOR_VVC,3, 12000 ps): 'Set max jitter to clock high time'. [47]
+%%       13100.6 ns  Alert  ERROR               CLOCK_GENERATOR_VVC,3  Clock 3: clock max jitter must be less than clock high time and clock low time; clock high time: 12000
+%%:                                                                    ps, clock low time: 28000 ps, clock max jitter: 12000 ps
+%%       13100.6 ns  Log    ID_CLOCK_GEN        CLOCK_GENERATOR_VVC,3  Clock 'Clock 3' max jitter set to 12000 ps
+%%       13100.6 ns  Log    ID_AWAIT_COMPLETIO  CLOCK_GEN_VVC_TB    await_completion(CLOCK_GENERATOR_VVC,3, 1000 ns)=> CLOCK_GENERATOR_VVC,3 finished. 'Waiting for clock generator update' [48]
+%%       13100.6 ns  Log    ID_UVVM_SEND_CMD    CLOCK_GEN_VVC_TB    stop_clock(CLOCK_GENERATOR_VVC,3): 'Stop clock 3'. [49]
+%%       13112.6 ns  Log    ID_CLOCK_GEN        CLOCK_GENERATOR_VVC,3  Clock 'Clock 3' stopped
+%% 
 %% ============================================================================================================================================================================
 %%  *** INTERMEDIATE SUMMARY OF ALL ALERTS ***
 %% ============================================================================================================================================================================
-%%        9210.0 ns  DONE   PASSED  clock_generator_tb  Passed: 3  Affirmations Checked: 3
-%%    Expected      Failures: 0  Errors: -1  Warnings: 0  Passed: 0
+%%       14100.6 ns  DONE   PASSED  clock_generator_tb  Passed: 4  Affirmations Checked: 4
+%%    Expected      Failures: 0  Errors: -2  Warnings: 0  Passed: 0
 %%    VHDL Asserts  Failures: 0  Errors: 0  Warnings: 0  Passed: 0
-%%    Default       Failures: 0  Errors: 1  Warnings: 0  Passed: 0
+%%    Default       Failures: 0  Errors: 2  Warnings: 0  Passed: 0
 %%    OSVVM         Failures: 0  Errors: 0  Warnings: 0  Passed: 0
 %% ============================================================================================================================================================================
 %% 
 %% 
 %% 
-%%        9210.0 ns  Log    ID_LOG_HDR          CLOCK_GEN_VVC_TB    SIMULATION COMPLETED
+%%       14100.6 ns  Log    ID_LOG_HDR          CLOCK_GEN_VVC_TB    SIMULATION COMPLETED
 %% ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

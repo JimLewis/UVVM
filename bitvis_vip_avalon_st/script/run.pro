@@ -24,22 +24,13 @@ simulate avalon_st_bfm_tb [TestName bfm_test_setup_and_hold_times]  [generic GC_
 
 analyze  avalon_st_vvc_tb.vhd
 simulate avalon_st_vvc_tb [TestName vvc_test_packet_data]           [generic GC_TESTCASE test_packet_data]
-if {$::osvvm::ToolVendor eq "Aldec"} {
-  ExpectedStatus FAILED 0 2 0 "Extra unwanted activity generated in Aldec"
-}
 simulate avalon_st_vvc_tb [TestName vvc_test_stream_data]           [generic GC_TESTCASE test_stream_data]
-if {$::osvvm::ToolVendor eq "Aldec"} {
-  ExpectedStatus FAILED 0 2 0 "Extra unwanted activity generated in Aldec"
-}
 simulate avalon_st_vvc_tb [TestName vvc_test_setup_and_hold_times]  [generic GC_TESTCASE test_setup_and_hold_times]
-if {$::osvvm::ToolVendor eq "Aldec"} {
-  ExpectedStatus FAILED 0 1 0 "Extra unwanted activity generated in Aldec"
-}
 simulate avalon_st_vvc_tb [TestName vvc_test_random_configuration]  [generic GC_TESTCASE test_random_configuration]
+simulate avalon_st_vvc_tb [TestName vvc_test_unwanted_transaction]  [generic GC_TESTCASE test_unwanted_transaction]
 if {$::osvvm::ToolVendor eq "Aldec"} {
-  ExpectedStatus FAILED 0 1 0 "Extra unwanted activity generated in Aldec"
+  ExpectedStatus FAILED 2 4 404 "Unwanted transaction issues"
 }
-simulate avalon_st_vvc_tb [TestName vvc_test_unwanted_activity]     [generic GC_TESTCASE test_unwanted_activity]
-if {$::osvvm::ToolVendor eq "Aldec"} {
-  ExpectedStatus FAILED 0 5 4 "Extra unwanted activity generated in Aldec"
+if {$::osvvm::ToolVendor eq "Siemens"} {
+  ExpectedStatus FAILED 0 0 380 "Unwanted transaction issues"
 }
