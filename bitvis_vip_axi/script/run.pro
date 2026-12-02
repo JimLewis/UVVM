@@ -17,5 +17,9 @@ ChangeWorkingDirectory ../tb/maintenance_tb
 library  tb_bitvis_vip_axi
 analyze  axi_th.vhd
 RunTest  axi_bfm_tb.vhd
+if {$::osvvm::ToolVendor eq "Siemens"} {
+  ExpectedStatus STOPLIMIT 0 1 0 "Minor log file ordering differences - need separate check files"
+}
+
 RunTest  axi_vvc_tb.vhd
 ExpectedStatus FAILED 0 0 530 "Unwanted transaction issues"
